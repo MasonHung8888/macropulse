@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-11-28T18:17:24Z",
+  "updated_at": "2026-11-29T03:08:09Z",
   "timezone": "UTC",
   "tw_m1b_m2": {
     "labels": [
@@ -1005,7 +1005,7 @@
       "realtime": false,
       "validation": {
         "status": "valid",
-        "age_days": 1
+        "age_days": 2
       }
     },
     "nasdaq": {
@@ -1016,7 +1016,7 @@
       "realtime": false,
       "validation": {
         "status": "valid",
-        "age_days": 1
+        "age_days": 2
       }
     },
     "taiex": {
@@ -1027,7 +1027,7 @@
       "realtime": false,
       "validation": {
         "status": "valid",
-        "age_days": 1
+        "age_days": 2
       }
     },
     "nikkei": {
@@ -1045,7 +1045,7 @@
       "realtime": false,
       "validation": {
         "status": "valid",
-        "age_days": 1
+        "age_days": 2
       }
     },
     "wti": {
@@ -1056,7 +1056,7 @@
       "realtime": false,
       "validation": {
         "status": "valid",
-        "age_days": 1
+        "age_days": 2
       }
     },
     "copper": {
@@ -1074,7 +1074,7 @@
       "realtime": false,
       "validation": {
         "status": "valid",
-        "age_days": 1
+        "age_days": 2
       }
     },
     "vix9d": {
@@ -3495,7 +3495,7 @@
     "TWD": 32.98
   },
   "crypto": {
-    "btc_price": 59388,
+    "btc_price": 59355,
     "stablecoin_market_cap_b": 243.2
   },
   "macro_indicators": {
@@ -3512,7 +3512,7 @@
       "evidence": "official_observation",
       "validation": {
         "status": "valid",
-        "age_days": 58,
+        "age_days": 59,
         "freshness_limit_days": 150,
         "expected_range": [
           -10,
@@ -3533,7 +3533,7 @@
       "evidence": "official_observation",
       "validation": {
         "status": "valid",
-        "age_days": 58,
+        "age_days": 59,
         "freshness_limit_days": 150,
         "expected_range": [
           -10,
@@ -3554,7 +3554,7 @@
       "evidence": "official_observation",
       "validation": {
         "status": "valid",
-        "age_days": 58,
+        "age_days": 59,
         "freshness_limit_days": 150,
         "expected_range": [
           0,
@@ -3575,7 +3575,7 @@
       "evidence": "official_observation",
       "validation": {
         "status": "valid",
-        "age_days": 58,
+        "age_days": 59,
         "freshness_limit_days": 150,
         "expected_range": [
           -2,
@@ -3596,7 +3596,7 @@
       "evidence": "official_observation",
       "validation": {
         "status": "valid",
-        "age_days": 58,
+        "age_days": 59,
         "freshness_limit_days": 150,
         "expected_range": [
           -50,
@@ -3617,7 +3617,7 @@
       "evidence": "official_observation",
       "validation": {
         "status": "valid",
-        "age_days": 58,
+        "age_days": 59,
         "freshness_limit_days": 150,
         "expected_range": [
           -30,
@@ -3638,7 +3638,7 @@
       "evidence": "official_observation",
       "validation": {
         "status": "valid",
-        "age_days": 58,
+        "age_days": 59,
         "freshness_limit_days": 150,
         "expected_range": [
           -5000,
@@ -3659,7 +3659,7 @@
       "evidence": "official_observation",
       "validation": {
         "status": "valid",
-        "age_days": 3,
+        "age_days": 4,
         "freshness_limit_days": 14,
         "expected_range": [
           -5,
@@ -3680,7 +3680,7 @@
       "evidence": "official_observation",
       "validation": {
         "status": "valid",
-        "age_days": 3,
+        "age_days": 4,
         "freshness_limit_days": 14,
         "expected_range": [
           -5,
@@ -3701,7 +3701,7 @@
       "evidence": "official_observation",
       "validation": {
         "status": "valid",
-        "age_days": 1,
+        "age_days": 2,
         "freshness_limit_days": 14,
         "expected_range": [
           -10,
@@ -3727,7 +3727,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 696,
+            "age_days": 697,
             "freshness_limit_days": 1200,
             "expected_range": [
               -30,
@@ -3748,7 +3748,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 1062,
+            "age_days": 1063,
             "freshness_limit_days": 1200,
             "expected_range": [
               -20,
@@ -3769,7 +3769,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 696,
+            "age_days": 697,
             "freshness_limit_days": 1200,
             "expected_range": [
               0,
@@ -3795,7 +3795,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 696,
+            "age_days": 697,
             "freshness_limit_days": 1200,
             "expected_range": [
               -30,
@@ -3816,7 +3816,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 696,
+            "age_days": 697,
             "freshness_limit_days": 1200,
             "expected_range": [
               -20,
@@ -3837,7 +3837,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 696,
+            "age_days": 697,
             "freshness_limit_days": 1200,
             "expected_range": [
               0,
@@ -3863,7 +3863,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 696,
+            "age_days": 697,
             "freshness_limit_days": 1200,
             "expected_range": [
               -30,
@@ -3884,7 +3884,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 696,
+            "age_days": 697,
             "freshness_limit_days": 1200,
             "expected_range": [
               -20,
@@ -3905,7 +3905,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 696,
+            "age_days": 697,
             "freshness_limit_days": 1200,
             "expected_range": [
               0,
@@ -3931,7 +3931,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 696,
+            "age_days": 697,
             "freshness_limit_days": 1200,
             "expected_range": [
               -30,
@@ -3952,7 +3952,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 696,
+            "age_days": 697,
             "freshness_limit_days": 1200,
             "expected_range": [
               -20,
@@ -3973,7 +3973,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 696,
+            "age_days": 697,
             "freshness_limit_days": 1200,
             "expected_range": [
               0,
@@ -4165,7 +4165,7 @@
   },
   "corporate_bonds": {
     "as_of": "2026-11-26",
-    "updated_at": "2026-11-28T18:17:39Z",
+    "updated_at": "2026-11-29T03:08:22Z",
     "frequency": "daily_business_day",
     "source": "ICE Data Indices, LLC via FRED",
     "source_url": "https://fred.stlouisfed.org/categories/32348",
@@ -4614,13 +4614,13 @@
         "currency": "USD",
         "identifier": "XS2854422818",
         "isin": "XS2854422818",
-        "market_price": 88.73,
-        "market_yield": 10.04,
-        "spread_bps": 539,
-        "quote_date": "2026-11-27",
-        "quote_source": "Markets Insider (FSE)",
-        "quote_url": "https://markets.businessinsider.com/bonds/softbank_group_corpdl-notes_202424-31-Bond-2031-xs2854422818",
-        "quote_status": "價格 88.73 · FSE · 2026-11-27",
+        "market_price": null,
+        "market_yield": null,
+        "spread_bps": null,
+        "quote_date": null,
+        "quote_source": "Markets Insider",
+        "quote_url": null,
+        "quote_status": "公開報價暫無更新",
         "history": [
           {
             "date": "2026-11-26",
@@ -4710,13 +4710,13 @@
         "currency": "USD",
         "identifier": "11135FBY6",
         "isin": "US11135FBY60",
-        "market_price": 96.84,
-        "market_yield": 5.88,
-        "spread_bps": 123,
-        "quote_date": "2026-11-27",
-        "quote_source": "Markets Insider (BMN)",
-        "quote_url": "https://markets.businessinsider.com/bonds/broadcom_incdl-notes_202424-31-Bond-2031-us11135fby60",
-        "quote_status": "價格 96.84 · BMN · 2026-11-27",
+        "market_price": null,
+        "market_yield": null,
+        "spread_bps": null,
+        "quote_date": null,
+        "quote_source": "Markets Insider",
+        "quote_url": null,
+        "quote_status": "公開報價暫無更新",
         "history": [
           {
             "date": "2026-11-26",
@@ -4742,13 +4742,13 @@
         "currency": "USD",
         "identifier": "67066GAR5",
         "isin": "US67066GAR56",
-        "market_price": 95.87,
-        "market_yield": 5.52,
-        "spread_bps": 87,
-        "quote_date": "2026-11-27",
-        "quote_source": "Markets Insider (BMN)",
-        "quote_url": "https://markets.businessinsider.com/bonds/nvidia_corpdl-notes_202626-31-Bond-2031-us67066gar56",
-        "quote_status": "價格 95.87 · BMN · 2026-11-27",
+        "market_price": null,
+        "market_yield": null,
+        "spread_bps": null,
+        "quote_date": null,
+        "quote_source": "Markets Insider",
+        "quote_url": null,
+        "quote_status": "公開報價暫無更新",
         "history": [
           {
             "date": "2026-11-26",
@@ -4774,13 +4774,13 @@
         "currency": "USD",
         "identifier": "30303MAF9",
         "isin": "US30303MAF95",
-        "market_price": 96.24,
-        "market_yield": 5.51,
-        "spread_bps": 86,
-        "quote_date": "2026-11-27",
-        "quote_source": "Markets Insider (BMN)",
-        "quote_url": "https://markets.businessinsider.com/bonds/meta_platforms_incdl-notes_202626-31-Bond-2031-us30303maf95",
-        "quote_status": "價格 96.24 · BMN · 2026-11-27",
+        "market_price": null,
+        "market_yield": null,
+        "spread_bps": null,
+        "quote_date": null,
+        "quote_source": "Markets Insider",
+        "quote_url": null,
+        "quote_status": "公開報價暫無更新",
         "history": [
           {
             "date": "2026-11-26",
@@ -4806,13 +4806,13 @@
         "currency": "USD",
         "identifier": "02079KCQ8",
         "isin": "US02079KCQ85",
-        "market_price": 98.16,
-        "market_yield": 5.28,
-        "spread_bps": 63,
-        "quote_date": "2026-11-27",
-        "quote_source": "Markets Insider (BMN)",
-        "quote_url": "https://markets.businessinsider.com/bonds/alphabet_incdl-notes_202626-31-Bond-2031-us02079kcq85",
-        "quote_status": "價格 98.16 · BMN · 2026-11-27",
+        "market_price": null,
+        "market_yield": null,
+        "spread_bps": null,
+        "quote_date": null,
+        "quote_source": "Markets Insider",
+        "quote_url": null,
+        "quote_status": "公開報價暫無更新",
         "history": [
           {
             "date": "2026-11-26",
@@ -4870,13 +4870,13 @@
         "currency": "USD",
         "identifier": "023135EC6",
         "isin": "US023135EC69",
-        "market_price": 97.54,
-        "market_yield": 5.34,
-        "spread_bps": 69,
-        "quote_date": "2026-11-27",
-        "quote_source": "Markets Insider (BMN)",
-        "quote_url": "https://markets.businessinsider.com/bonds/amazoncom_incdl-notes_202626-31-Bond-2031-us023135ec69",
-        "quote_status": "價格 97.54 · BMN · 2026-11-27",
+        "market_price": null,
+        "market_yield": null,
+        "spread_bps": null,
+        "quote_date": null,
+        "quote_source": "Markets Insider",
+        "quote_url": null,
+        "quote_status": "公開報價暫無更新",
         "history": [
           {
             "date": "2026-11-26",
@@ -4961,7 +4961,7 @@
   },
   "data_quality": {
     "status": "valid",
-    "validated_at": "2026-11-28T18:18:03Z",
+    "validated_at": "2026-11-29T03:08:46Z",
     "errors": [],
     "warnings": [
       "市場價格為來源最新日線，不是券商即時報價",

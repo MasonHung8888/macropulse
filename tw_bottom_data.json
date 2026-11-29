@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T18:18:11Z",
+  "updated_at": "2026-11-29T03:08:53Z",
   "market_date": "20261127",
   "market_status": "築底階段 (訊號增加，具性價比)",
   "model_score": {
@@ -19,7 +19,7 @@
         "actual": "收盤 39308.08 (5MA 38717.91, 10MA 38937.68, 量價: 量縮止跌 (弱勢整理沉澱))",
         "threshold": "不再破波段新低、站回 5MA/10MA、成交量由價跌量增轉為量縮或帶量長下影",
         "status": "pass",
-        "date": "2026-11-28"
+        "date": "2026-11-29"
       },
       {
         "id": "semi_turn_strong",
@@ -29,7 +29,7 @@
         "actual": "半導體指數跌幅 +1.09% vs 大盤 +0.40%，台積電 2180 (5MA 2147)",
         "threshold": "半導體類跌幅顯著小於大盤 (相對強弱走揚)、台積電率先站上短期均線",
         "status": "neutral",
-        "date": "2026-11-28"
+        "date": "2026-11-29"
       },
       {
         "id": "foreign_flow",
@@ -55731,6 +55731,6 @@
   "_quality_metadata": {
     "engine_version": "2.0-verified",
     "fallback_used": false,
-    "timestamp": "2026-11-28 18:18:11"
+    "timestamp": "2026-11-29 03:08:55"
   }
 }
