@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T03:54:20Z",
+  "updated_at": "2026-11-29T08:52:45Z",
   "as_of": "2026-11-27",
   "summary": {
     "stress_score": 56.7,
@@ -1135,7 +1135,7 @@
       "market_yield": 18.71,
       "spread_bps": 1397,
       "quote_date": "2026-11-27",
-      "quote_source": "Markets Insider (FFMFO)",
+      "quote_source": "Markets Insider (FSE)",
       "quote_url": "https://markets.businessinsider.com/bonds/coreweave_incdl-notes_202626-31_regs-Bond-2031-usu2069eac40",
       "quote_status": "公開報價",
       "history": [
@@ -2586,7 +2586,7 @@
         "data": [
           0.8482,
           0.8465,
-          0.8447,
+          0.8446,
           0.8437,
           0.8454,
           0.8474,
@@ -2679,9 +2679,9 @@
       },
       {
         "name": "銅金比 (×1000)",
-        "latest": 1.517,
-        "d1_pct": 0.62,
-        "chg_30d_pct": -7.46,
+        "latest": 1.526,
+        "d1_pct": 1.27,
+        "chg_30d_pct": -6.86,
         "as_of": "2026-11-27",
         "labels": [
           "2026-07-23",
@@ -2865,7 +2865,7 @@
           1.5419,
           1.5048,
           1.5074,
-          1.5167
+          1.5265
         ],
         "desc": "實體經濟景氣與工業需求溫度計，同步領先長端美債殖利率"
       },
@@ -3154,15 +3154,6 @@
       "auto_classified": true
     },
     {
-      "title": "30 Day Federal Funds Futures - CME Group",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0xc0wydHpWbWxwYU02RVo0YjVzN1NNallsRGdmV05fN2VXUkh1VHJZUXZYQnIzYUdaMDdyOGRpYUlnOTZtSWoxT1dXZkRSVnN3LUxZZmgyNW1tam96ZG9qZHZDTmxjbFM0eVZUNjhUTURtTDZSUVdncm5tLTRuZw?oc=5",
-      "published_at": "Thu, 26 Nov 2026 22:37:55 GMT",
-      "source": "CME Group",
-      "sentiment": "中性",
-      "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
-      "auto_classified": true
-    },
-    {
       "title": "The 10-Year Treasury Yield Just Did Something It Hasn’t Done Since 2007, and History Has a Blunt Message for Stock Investors - The Motley Fool",
       "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPdU9UV1BKSzRaOHJZM3U2YzROMnRHZ1V2ZWc0Rl9WRUItZXk0TjBFQTJQZmJkaG5EdzFCNjRlN0s4ekxaMTNncC0yRE50RnUwS21PN2NLRzNwcjg5Sjg2UkVldUUyWGFWY0lwXzR1aHdrVk9pUW5fUEcxdnR1S1BKZG1pQnBrSFBELWdjVmRIYXhzdGVNc3ZJZUJmWTA4NGVzTV9FVEVzeDZodm0wakpNTFdwT2NHZTE1TzRQazZOSnpBb2o2ZV9tano5U1kzTWV0ZUVybTQyaHhBS3lfOG9OZGM1YVVOVFY1TGdZbE5BVG9JVVQ4ZFVUMw?oc=5",
       "published_at": "Tue, 24 Nov 2026 17:23:01 GMT",
@@ -3205,6 +3196,15 @@
       "source": "The Dark Side Of The Boom",
       "sentiment": "利多",
       "reason": "自動初判：標題出現殖利率回落或買盤支撐訊號（rally），有利債市估值。",
+      "auto_classified": true
+    },
+    {
+      "title": "Fidelity Limited Term Bond ETF Q3 2026 Commentary - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQVJLNWJxb0VOd1lkYVpXRTJTRzBMLXkzOExhV21maEFRbXdrazFMaHNUTlQ0VWZHQm9qOXh6VFd5V0VDQ2ZFSjY0eF9KRUNoR3Y1RlY2TlVvdEV0Y0lGQnJKUmI3cUpxdDdVbmVrQVdRWE1DbXRGc29TUkg2dXdJT2FfakxnZzhkV25nUjNaVmc0WWhw?oc=5",
+      "published_at": "Sat, 28 Nov 2026 06:05:00 GMT",
+      "source": "Seeking Alpha",
+      "sentiment": "中性",
+      "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
       "auto_classified": true
     }
   ]
