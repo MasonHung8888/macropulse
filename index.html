@@ -3397,7 +3397,7 @@
 
       <!-- Color Legend + Selected Info -->
       <div class="flex flex-wrap items-center justify-between gap-3 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl px-4 py-2.5 text-xs">
-        <div class="flex items-center gap-1.5">
+        <div class="flex flex-wrap items-center gap-1.5">
           <span class="text-slate-500 dark:text-slate-400 mr-1">漲跌幅色階：</span>
           <span class="px-2 py-0.5 rounded bg-[#dc2626] text-white font-medium">-3%+</span>
           <span class="px-2 py-0.5 rounded bg-[#991b1b] text-white font-medium">-2%</span>
@@ -4109,7 +4109,7 @@
                 <i data-lucide="trending-up" class="w-4 h-4 text-purple-500"></i>
                 <h3 class="font-bold text-sm text-slate-900 dark:text-white">CBOE 波動率期限結構曲線 (Term Structure)</h3>
               </div>
-              <div class="flex items-center gap-1.5">
+              <div class="flex flex-wrap items-center gap-1.5">
                 <span id="vol-curve-badge" class="px-2 py-0.5 rounded text-[11px] font-bold bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 border border-emerald-500/30">
                   陡峭正價差 (Steep Contango)
                 </span>
@@ -4273,7 +4273,7 @@
                 輸入目前投資組合市值與 Beta，模擬遭遇黑天鵝或流動性踩踏時的最大可能回撤，並計算最優選擇權或反向 ETF 避險口數
               </p>
             </div>
-            <div class="flex items-center gap-1.5">
+            <div class="flex flex-wrap items-center gap-1.5">
               <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-purple-200 dark:bg-purple-900/60 text-purple-800 dark:text-purple-200">
                 動態避險演算
               </span>
@@ -4887,7 +4887,7 @@
               <label for="bt-op1">因子 1 條件</label>
               <span id="bt-th1-val" class="text-blue-600 dark:text-blue-400 font-semibold tabular-nums">&gt; 0.00</span>
             </div>
-            <div class="flex items-center gap-1.5">
+            <div class="flex flex-wrap items-center gap-1.5">
               <select id="bt-op1" class="w-20 shrink-0 rounded-lg border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-2 py-2 text-xs font-medium">
                 <option value="gt">&gt;</option>
                 <option value="lt">&lt;</option>
@@ -4922,7 +4922,7 @@
               <label for="bt-op2">因子 2 條件</label>
               <span id="bt-th2-val" class="text-blue-600 dark:text-blue-400 font-semibold tabular-nums">&gt; 0.20</span>
             </div>
-            <div class="flex items-center gap-1.5">
+            <div class="flex flex-wrap items-center gap-1.5">
               <select id="bt-op2" class="w-20 shrink-0 rounded-lg border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-2 py-2 text-xs font-medium">
                 <option value="gt">&gt;</option>
                 <option value="lt">&lt;</option>
@@ -4955,7 +4955,7 @@
           </div>
           <div>
             <label for="bt-trend-th" class="block text-xs font-medium text-slate-500 dark:text-slate-400 mb-1">總經做多濾網條件</label>
-            <div class="flex items-center gap-1.5">
+            <div class="flex flex-wrap items-center gap-1.5">
               <select id="bt-trend-op" class="w-20 shrink-0 rounded-lg border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-2 py-2 text-xs font-medium">
                 <option value="gt">&gt;</option>
                 <option value="lt">&lt;</option>
@@ -10435,7 +10435,7 @@
         return `
           <tr class="hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors">
             <td class="py-2.5 px-2.5 font-bold">
-              <div class="flex items-center gap-1.5">
+              <div class="flex flex-wrap items-center gap-1.5">
                 <span class="text-slate-900 dark:text-white">${s.name}</span>
                 <span class="text-[10px] text-slate-400 font-mono">${s.code}</span>
                 <span class="text-[9px] font-bold px-1 rounded border ${ratingColor}">${s.rating}</span>
@@ -16194,11 +16194,11 @@
       const slotsEl = document.getElementById('builder-slots');
       slotsEl.innerHTML = state.builder.slots.map((slot, idx) => `
         <div class="p-3 rounded-lg bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 space-y-2">
-          <div class="flex items-center justify-between gap-2">
-            <select data-sidx="${idx}" class="bld-slot-key flex-1 rounded border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-2 py-1 text-xs">
+          <div class="flex items-center justify-between gap-2 min-w-0">
+            <select data-sidx="${idx}" class="bld-slot-key flex-1 min-w-0 rounded border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-2 py-1 text-xs">
               ${keys.map(k => `<option value="${k}" ${k === slot.key ? 'selected' : ''}>${SERIES_DB[k].name}</option>`).join('')}
             </select>
-            <span id="bld-wval-${idx}" class="text-xs font-bold tabular-nums w-12 text-right ${slot.weight >= 0 ? 'text-emerald-500' : 'text-rose-500'}">${slot.weight > 0 ? '+' : ''}${slot.weight}%</span>
+            <span id="bld-wval-${idx}" class="text-xs font-bold tabular-nums w-12 shrink-0 text-right ${slot.weight >= 0 ? 'text-emerald-500' : 'text-rose-500'}">${slot.weight > 0 ? '+' : ''}${slot.weight}%</span>
           </div>
           <input data-sidx="${idx}" type="range" min="-100" max="100" step="10" value="${slot.weight}" class="bld-slot-weight w-full accent-indigo-600" />
         </div>
@@ -16884,7 +16884,7 @@
           <div>
             <div class="flex items-start justify-between gap-2">
               <div>
-                <div class="flex items-center gap-1.5">
+                <div class="flex flex-wrap items-center gap-1.5">
                   <span class="text-base">${item.flag}</span>
                   <span class="font-mono font-bold text-sm text-slate-900 dark:text-white">${item.ticker}</span>
                   <span class="text-xs text-slate-500 dark:text-slate-400 font-medium">${item.name}</span>
@@ -17193,7 +17193,7 @@
                   <div class="flex items-center gap-2">
                     <span class="text-xl">${item.flag}</span>
                     <div>
-                      <div class="flex items-center gap-1.5">
+                      <div class="flex flex-wrap items-center gap-1.5">
                         <span class="font-mono font-bold text-base text-slate-900 dark:text-white">${item.ticker}</span>
                         <span class="text-xs px-2 py-0.5 rounded-full font-medium ${item.category === 'US_AI' ? 'bg-purple-500/10 text-purple-600 dark:text-purple-400 border border-purple-500/20' : 'bg-blue-500/10 text-blue-600 dark:text-blue-400 border border-blue-500/20'}">${item.categoryLabel}</span>
                       </div>
@@ -17274,7 +17274,7 @@
                 <div class="mt-1">${formatCountdownBadge(item.date)}</div>
               </td>
               <td class="px-4 py-3 whitespace-nowrap">
-                <div class="flex items-center gap-1.5">
+                <div class="flex flex-wrap items-center gap-1.5">
                   <span>${item.flag}</span>
                   <span class="font-mono font-bold">${item.ticker}</span>
                 </div>
