@@ -16519,14 +16519,14 @@
       const btn = document.getElementById('bw-refresh-btn');
       if (BOND_WAR_ROOM_DATA && !force) {
         const updatedMs = Date.parse(BOND_WAR_ROOM_DATA.updated_at || '');
-        if (Number.isFinite(updatedMs) && (Date.now() - updatedMs) < 6 * 3600 * 1000) {
+        if (Number.isFinite(updatedMs) && (Date.now() - updatedMs) < 15 * 60 * 1000) {
           renderBondWarRoom();
           return;
         }
       }
       if (btn) btn.disabled = true;
       try {
-        const res = await fetch('bond_war_room_data.json?t=' + Date.now());
+        const res = await fetch('bond_war_room_data.json?t=' + Date.now(), { cache: 'no-store' });
         if (res.ok) {
           BOND_WAR_ROOM_DATA = await res.json();
           renderBondWarRoom();
@@ -18134,9 +18134,14 @@
       const initialTab = validTabs.includes(hashTab) ? hashTab : 'dashboard';
       switchTab(initialTab);
       syncLivePublicData(false);
-      // 頁面保持開啟時定期檢查 GitHub Pages 是否已有較新的資料包。
+      // 頁面保持開啟時每 15 分鐘定期檢查 GitHub Pages 是否已有較新的資料包。
       window.setInterval(() => {
-        if (!document.hidden) syncLivePublicData(false);
+        if (!document.hidden) {
+          syncLivePublicData(false);
+          loadBondWarRoom(false);
+          loadTaiwanBottomData(false);
+          loadTechEarningsData();
+        }
       }, 15 * 60 * 1000);
     });
   </script>
