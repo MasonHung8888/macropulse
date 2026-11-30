@@ -72,6 +72,12 @@
         "ytm": 18.71,
         "spread_bps": 1397,
         "price": 73.15
+      },
+      {
+        "date": "2026-11-30",
+        "ytm": 18.5,
+        "spread_bps": 1376,
+        "price": 74.28
       }
     ],
     "SoftBank Group": [
@@ -80,6 +86,12 @@
         "ytm": 10.04,
         "spread_bps": 530,
         "price": 88.73
+      },
+      {
+        "date": "2026-11-30",
+        "ytm": 10.19,
+        "spread_bps": 545,
+        "price": 88.87
       }
     ],
     "Oracle": [
@@ -88,6 +100,12 @@
         "ytm": 8.26,
         "spread_bps": 342,
         "price": 83.76
+      },
+      {
+        "date": "2026-11-30",
+        "ytm": 8.34,
+        "spread_bps": 350,
+        "price": 83.95
       }
     ],
     "SpaceX": [
@@ -96,6 +114,12 @@
         "ytm": 7.33,
         "spread_bps": 259,
         "price": 92.11
+      },
+      {
+        "date": "2026-11-30",
+        "ytm": 7.33,
+        "spread_bps": 259,
+        "price": 92.16
       }
     ],
     "Broadcom": [
@@ -104,6 +128,12 @@
         "ytm": 5.88,
         "spread_bps": 114,
         "price": 96.84
+      },
+      {
+        "date": "2026-11-30",
+        "ytm": 5.88,
+        "spread_bps": 114,
+        "price": 96.95
       }
     ],
     "NVIDIA": [
@@ -112,6 +142,12 @@
         "ytm": 5.52,
         "spread_bps": 78,
         "price": 95.87
+      },
+      {
+        "date": "2026-11-30",
+        "ytm": 5.53,
+        "spread_bps": 79,
+        "price": 95.85
       }
     ],
     "Meta": [
@@ -120,6 +156,12 @@
         "ytm": 5.51,
         "spread_bps": 77,
         "price": 96.24
+      },
+      {
+        "date": "2026-11-30",
+        "ytm": 5.51,
+        "spread_bps": 77,
+        "price": 96.21
       }
     ],
     "Alphabet": [
@@ -128,6 +170,12 @@
         "ytm": 5.28,
         "spread_bps": 54,
         "price": 98.16
+      },
+      {
+        "date": "2026-11-30",
+        "ytm": 5.31,
+        "spread_bps": 57,
+        "price": 98.14
       }
     ],
     "Microsoft": [
@@ -136,6 +184,12 @@
         "ytm": 5.05,
         "spread_bps": 31,
         "price": 100.36
+      },
+      {
+        "date": "2026-11-30",
+        "ytm": 5.09,
+        "spread_bps": 35,
+        "price": 100.33
       }
     ],
     "Amazon": [
@@ -144,6 +198,12 @@
         "ytm": 5.34,
         "spread_bps": 60,
         "price": 97.54
+      },
+      {
+        "date": "2026-11-30",
+        "ytm": 5.38,
+        "spread_bps": 64,
+        "price": 97.59
       }
     ],
     "AMD": [
