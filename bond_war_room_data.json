@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-01T11:03:45Z",
+  "updated_at": "2026-12-01T12:01:01Z",
   "as_of": "2026-11-30",
   "summary": {
-    "stress_score": 54.7,
+    "stress_score": 54.2,
     "regime": "挑客戶（信用分層、只針對弱借款人收費）",
     "regime_key": "selective_credit",
-    "conclusion": "壓力分數 55/100：銀行準備金與 SOFR-IORB 仍屬平穩，但高收益／CCC 級高風險借款人融資成本偏高，屬於信用分層而非系統性危機。",
+    "conclusion": "壓力分數 54/100：銀行準備金與 SOFR-IORB 仍屬平穩，但高收益／CCC 級高風險借款人融資成本偏高，屬於信用分層而非系統性危機。",
     "signals": [
       {
         "key": "ccc_yield",
@@ -13,7 +13,7 @@
         "value": 18.7,
         "unit": "%",
         "score": 100.0,
-        "weight": 0.198,
+        "weight": 0.1899,
         "status": "警戒",
         "note": "CCC 級有效殖利率 18.70%，高於 15% 顯示弱信用借款人融資成本明顯承壓。"
       },
@@ -23,7 +23,7 @@
         "value": 42,
         "unit": " bps",
         "score": 53.9,
-        "weight": 0.1683,
+        "weight": 0.17,
         "status": "注意",
         "note": "近 30 日 HY OAS 變動 +42 bps，信用利差正在明顯走寬。"
       },
@@ -33,7 +33,7 @@
         "value": 8,
         "unit": " bps",
         "score": 33.7,
-        "weight": 0.1188,
+        "weight": 0.12,
         "status": "平穩",
         "note": "近 30 日 IG OAS 變動 +8 bps，投資級信用極為穩健（僅弱信用承壓）。"
       },
@@ -43,7 +43,7 @@
         "value": 8.0,
         "unit": " bps",
         "score": 65.0,
-        "weight": 0.1584,
+        "weight": 0.16,
         "status": "注意",
         "note": "回購利率與準備金利率差 +8.0 bps，貨幣市場資金趨緊。"
       },
@@ -53,7 +53,7 @@
         "value": 2.964,
         "unit": " 兆$",
         "score": 44.4,
-        "weight": 0.1386,
+        "weight": 0.14,
         "status": "注意",
         "note": "銀行準備金 $2.96 兆美元（30日 -0.1%），準備金水位安全。"
       },
@@ -63,7 +63,7 @@
         "value": 94.37,
         "unit": "",
         "score": 35.2,
-        "weight": 0.1188,
+        "weight": 0.12,
         "status": "注意",
         "note": "MOVE 指數報 94.4，公債市場波動維持溫和。"
       },
@@ -73,7 +73,7 @@
         "value": -12,
         "unit": " bps",
         "score": 11.8,
-        "weight": 0.099,
+        "weight": 0.1,
         "status": "平穩",
         "note": "10Y 美債近 30 日變動 -12 bps，長端殖利率走勢平穩。"
       }
@@ -1131,7 +1131,7 @@
       "coupon": 9.75,
       "currency": "USD",
       "identifier": "21873SAG3",
-      "market_price": 75.77,
+      "market_price": 76.19,
       "market_yield": 17.8,
       "spread_bps": 1304,
       "quote_date": "2026-12-01",
@@ -1155,7 +1155,7 @@
           "date": "2026-12-01",
           "ytm": 17.8,
           "spread_bps": 1304,
-          "price": 75.77
+          "price": 76.19
         }
       ],
       "source_url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000183/ex411.htm"
@@ -1166,7 +1166,7 @@
       "coupon": 7.0,
       "currency": "USD",
       "identifier": "XS2854422818",
-      "market_price": 89.05,
+      "market_price": 89.02,
       "market_yield": 10.18,
       "spread_bps": 542,
       "quote_date": "2026-12-01",
@@ -1190,7 +1190,7 @@
           "date": "2026-12-01",
           "ytm": 10.18,
           "spread_bps": 542,
-          "price": 89.05
+          "price": 89.02
         }
       ],
       "source_url": "https://group.softbank/en/ir/stock/bond"
@@ -1201,7 +1201,7 @@
       "coupon": 4.8,
       "currency": "USD",
       "identifier": "68389XDK8",
-      "market_price": 83.99,
+      "market_price": 83.72,
       "market_yield": 8.34,
       "spread_bps": 350,
       "quote_date": "2026-12-01",
@@ -1225,7 +1225,7 @@
           "date": "2026-12-01",
           "ytm": 8.34,
           "spread_bps": 350,
-          "price": 83.99
+          "price": 83.72
         }
       ],
       "source_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312525220445/d31817dex41.htm"
@@ -1236,7 +1236,7 @@
       "coupon": 5.35,
       "currency": "USD",
       "identifier": "84615QAA1",
-      "market_price": 91.85,
+      "market_price": 91.84,
       "market_yield": 7.33,
       "spread_bps": 257,
       "quote_date": "2026-12-01",
@@ -1260,7 +1260,7 @@
           "date": "2026-12-01",
           "ytm": 7.33,
           "spread_bps": 257,
-          "price": 91.85
+          "price": 91.84
         }
       ],
       "source_url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-Announces-Pricing-of-25-Billion-Inaugural-Bond-Issuance-2026-33VwNgsx3O/default.aspx"
@@ -1271,7 +1271,7 @@
       "coupon": 5.15,
       "currency": "USD",
       "identifier": "11135FBY6",
-      "market_price": 96.63,
+      "market_price": 96.62,
       "market_yield": 5.88,
       "spread_bps": 112,
       "quote_date": "2026-12-01",
@@ -1295,7 +1295,7 @@
           "date": "2026-12-01",
           "ytm": 5.88,
           "spread_bps": 112,
-          "price": 96.63
+          "price": 96.62
         }
       ],
       "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000114036124033072/ny20032136x6_ex4-2.htm"
@@ -1393,7 +1393,7 @@
       "coupon": 4.5,
       "currency": "USD",
       "identifier": "67066GAR5",
-      "market_price": 95.55,
+      "market_price": 95.56,
       "market_yield": 5.55,
       "spread_bps": 79,
       "quote_date": "2026-12-01",
@@ -1417,7 +1417,7 @@
           "date": "2026-12-01",
           "ytm": 5.55,
           "spread_bps": 79,
-          "price": 95.55
+          "price": 95.56
         }
       ],
       "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000119312526275783/d48176dex42.htm"
@@ -1428,7 +1428,7 @@
       "coupon": 4.55,
       "currency": "USD",
       "identifier": "30303MAF9",
-      "market_price": 96.1,
+      "market_price": 95.89,
       "market_yield": 5.51,
       "spread_bps": 75,
       "quote_date": "2026-12-01",
@@ -1452,7 +1452,7 @@
           "date": "2026-12-01",
           "ytm": 5.51,
           "spread_bps": 75,
-          "price": 96.1
+          "price": 95.89
         }
       ],
       "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526201738/d109954d424b2.htm"
@@ -1463,7 +1463,7 @@
       "coupon": 4.8,
       "currency": "USD",
       "identifier": "023135EC6",
-      "market_price": 97.34,
+      "market_price": 97.38,
       "market_yield": 5.42,
       "spread_bps": 66,
       "quote_date": "2026-12-01",
@@ -1487,7 +1487,7 @@
           "date": "2026-12-01",
           "ytm": 5.42,
           "spread_bps": 66,
-          "price": 97.34
+          "price": 97.38
         }
       ],
       "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926081334/tm2619352d3_fwp.htm"
@@ -1562,7 +1562,7 @@
       "coupon": 5.2,
       "currency": "USD",
       "identifier": "594918DB7",
-      "market_price": 100.12,
+      "market_price": 100.14,
       "market_yield": 5.12,
       "spread_bps": 36,
       "quote_date": "2026-12-01",
@@ -1586,7 +1586,7 @@
           "date": "2026-12-01",
           "ytm": 5.12,
           "spread_bps": 36,
-          "price": 100.12
+          "price": 100.14
         }
       ],
       "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526442618/d150456d424b2.htm"
@@ -2223,9 +2223,9 @@
     "vix": {
       "label": "VIX 股市波動",
       "symbol": "^VIX",
-      "latest": 20.81,
-      "d1_pct": -5.24,
-      "chg_30d_pct": 20.22,
+      "latest": 20.34,
+      "d1_pct": -7.38,
+      "chg_30d_pct": 17.5,
       "as_of": "2026-12-01",
       "labels": [
         "2026-07-29",
@@ -2409,7 +2409,7 @@
         26.8,
         23.81,
         21.96,
-        20.81
+        20.34
       ],
       "source": "Yahoo Finance"
     },
@@ -2729,7 +2729,7 @@
         ],
         "data": [
           0.8465,
-          0.8447,
+          0.8446,
           0.8437,
           0.8454,
           0.8474,
@@ -2823,9 +2823,9 @@
       },
       {
         "name": "銅金比 (×1000)",
-        "latest": 1.524,
-        "d1_pct": 2.35,
-        "chg_30d_pct": -8.0,
+        "latest": 1.526,
+        "d1_pct": 2.48,
+        "chg_30d_pct": -7.88,
         "as_of": "2026-12-01",
         "labels": [
           "2026-07-27",
@@ -3009,7 +3009,7 @@
           1.5074,
           1.5167,
           1.4894,
-          1.5244
+          1.5264
         ],
         "desc": "實體經濟景氣與工業需求溫度計，同步領先長端美債殖利率"
       },
@@ -3351,24 +3351,6 @@
       "auto_classified": true
     },
     {
-      "title": "US Treasury Buys $6 Billion of Bonds as Bitcoin Battles 24-Year-High Yields - BeInCrypto",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kQmY4ZVBOYWlyckVocTQyQVhPb0MtSjZrbDFFbll1X1JhXzRnQU9hTi1JZXdlVVRHM2xWNXVCSENveHB3d2ZNcF9ZRXFhcXpZODJjMklGVjB2c0lzRnYyZVRRRl8zMW13NWFnRDI3UjU?oc=5",
-      "published_at": "Sat, 28 Nov 2026 22:49:23 GMT",
-      "source": "BeInCrypto",
-      "sentiment": "中性",
-      "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
-      "auto_classified": true
-    },
-    {
-      "title": "Amid an AI-driven sell-off, market trading logic has shifted from hedging against inflation to guarding against an economic slowdown. Inflation-linked bonds have underperformed traditional government bonds by the widest margin in nearly four years. - Moomoo",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMjFlc2lXN0tVZ19hTjlWNDNMUVMzZnZ5c0dFRWF3SGdTdXd3V2hETDhpVGNFNzRFTHgyeE9zdTdENEZtVm4zTTZxVHBZT0djT3VxYk1NU043SWlXS1R3cGt6TE9Za0tUMVVTd2VobzRPVzBmVDdNS1IyajFscS1maTB0ZHp3SzdhcDF4djNvRDhjRFh5Nko1NGYtUQ?oc=5",
-      "published_at": "Mon, 30 Nov 2026 13:34:45 GMT",
-      "source": "Moomoo",
-      "sentiment": "利空",
-      "reason": "自動初判：標題出現利率彈升、利差擴大或鷹派風險訊號（sell-off, inflation），增加債市壓力。",
-      "auto_classified": true
-    },
-    {
       "title": "Mizuho's Dominic Konstam: Peak Yields May Come With a Price — And Wall Street Could Pay the Bill - The Dark Side Of The Boom",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQd2h6RzA4V3RpNG1zVGFuLS1wMENTT0lTRl95YWtHOGhVWS1JU0JUbEp4eDc2RHYwcHowN0luQmMycjMzQmMyXzY3OFY3NmctajVTdjhjT3RSTXFSa0Z4NU90V0NBOUN0NnRuY29leGo1T0ltRldNS1NzN1d3ZFJkWWljakRrdw?oc=5",
       "published_at": "Mon, 30 Nov 2026 07:02:50 GMT",
@@ -3382,6 +3364,24 @@
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMkozVzg0TEMzUEpIdjU1NkNkaDdJQWFkR0FZYi1NdERfc3dvczVPM3FwUVFmZVY0Y05KVU1lRWxpVDdELU1fQ3pKSlVjSmhoM2IybnhBQ0J3cmF1VEpfV2FYZTlkdndFdFRDenFQVWJaQnd5OW5KQm53XzJLRmJTZmwydmJxYWZlcWJwNGh0VHZKeHM0X290Z0pYT3VRN3BpMWc?oc=5",
       "published_at": "Mon, 30 Nov 2026 14:00:00 GMT",
       "source": "Seeking Alpha",
+      "sentiment": "中性",
+      "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
+      "auto_classified": true
+    },
+    {
+      "title": "What Is the NFCI? Why Bitcoin Can Rally Even When Interest Rates for BINANCE:BTCUSDT by forexcitypro_leemeenal - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVldGTXpadzEzMFEySUdpcXJjTmJLY1J6M1MxSWF3MFJxVW1CbmNUV1YxYXVVY19kUWdEOVFST1Z1dmVOd01USTZqX0luZk1ocHJMcm9SSEYyRktycGFWR1ktbFJZN1drR1BqM1YwUkhHcS1JbUw4STd6b3gzMnhGVzlMc2xuWHNjR1A4STA3YTYyRjhyMEFRZ1RsQ2RJUTJzdldaU2o5YWUzd2dyX2JBQnZjVG54UQ?oc=5",
+      "published_at": "Tue, 24 Nov 2026 12:49:25 GMT",
+      "source": "TradingView",
+      "sentiment": "利多",
+      "reason": "自動初判：標題出現殖利率回落或買盤支撐訊號（rally），有利債市估值。",
+      "auto_classified": true
+    },
+    {
+      "title": "A turning point for the US market: The Fed's interest rate decision on December 9, the AI bubble, and the future of global markets? - Moomoo",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSm95R09nZndFVDNBRkdLV3o4dF9SU09GV1BCaHhCcTcyQUhEQy1TbkVYd0taQ2FmXzR1b3FLV0NCcFNlMmhXenBvWU1kb1ZqdUUxY2FqX0pfb2hQY045SUcxOFc4Z2pSc2tES0lMbW1vMEVDSzF3bUZ6N2IwSzQ1dmpnWXo1Vm9DM0lIM2k0UVg0WFgwN1hqQTdUeWE?oc=5",
+      "published_at": "Sun, 29 Nov 2026 11:59:40 GMT",
+      "source": "Moomoo",
       "sentiment": "中性",
       "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
       "auto_classified": true
