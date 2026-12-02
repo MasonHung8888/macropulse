@@ -76,6 +76,9 @@
         <button data-tab="bondwar" class="nav-btn px-2.5 py-1.5 rounded-lg text-xs font-medium transition-colors flex items-center gap-1.5 text-amber-600 dark:text-amber-400">
           <i data-lucide="shield-alert" class="w-3.5 h-3.5"></i>美債戰情室
         </button>
+        <button data-tab="aicompute" class="nav-btn px-2.5 py-1.5 rounded-lg text-xs font-medium transition-colors flex items-center gap-1.5 text-cyan-600 dark:text-cyan-400">
+          <i data-lucide="cpu" class="w-3.5 h-3.5"></i>AI 算力風險
+        </button>
         <button data-tab="heatmap" class="nav-btn px-2.5 py-1.5 rounded-lg text-xs font-medium transition-colors flex items-center gap-1.5">
           <i data-lucide="grid-2x2" class="w-3.5 h-3.5"></i>市場熱力圖
         </button>
@@ -132,6 +135,7 @@
       <button data-tab="money" class="nav-btn text-left px-3 py-2 rounded-lg text-sm font-medium flex items-center gap-2"><i data-lucide="coins" class="w-4 h-4"></i>資金動能 ＆ 景氣燈號</button>
       <button data-tab="trader" class="nav-btn text-left px-3 py-2 rounded-lg text-sm font-medium flex items-center gap-2"><i data-lucide="radar" class="w-4 h-4"></i>操盤人必看</button>
       <button data-tab="bondwar" class="nav-btn text-left px-3 py-2 rounded-lg text-sm font-medium flex items-center gap-2 text-amber-600 dark:text-amber-400"><i data-lucide="shield-alert" class="w-4 h-4"></i>美債戰情室</button>
+      <button data-tab="aicompute" class="nav-btn text-left px-3 py-2 rounded-lg text-sm font-medium flex items-center gap-2 text-cyan-600 dark:text-cyan-400"><i data-lucide="cpu" class="w-4 h-4"></i>AI 算力風險</button>
       <button data-tab="heatmap" class="nav-btn text-left px-3 py-2 rounded-lg text-sm font-medium flex items-center gap-2"><i data-lucide="grid-2x2" class="w-4 h-4"></i>市場熱力圖</button>
       <button data-tab="toolbox" class="nav-btn text-left px-3 py-2 rounded-lg text-sm font-medium flex items-center gap-2"><i data-lucide="line-chart" class="w-4 h-4"></i>研究工具箱</button>
       <button data-tab="backtest" class="nav-btn text-left px-3 py-2 rounded-lg text-sm font-medium flex items-center gap-2"><i data-lucide="flask-conical" class="w-4 h-4"></i>量化回測</button>
@@ -5637,6 +5641,86 @@
             <button id="bw-modal-close" type="button" class="p-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-500 dark:text-slate-400"><i data-lucide="x" class="w-4 h-4"></i></button>
           </div>
           <div class="h-64"><canvas id="bwBondHistChart"></canvas></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB: AI COMPUTE PRICE & INDUSTRY RISK DASHBOARD (PHASE 1) -->
+    <section id="tab-aicompute" class="tab-panel hidden space-y-6">
+      <div class="rounded-2xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 p-4 sm:p-6 space-y-6 text-slate-900 dark:text-slate-100">
+        <!-- Header -->
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-200 dark:border-slate-800 pb-4">
+          <div>
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="px-2 py-0.5 text-[11px] font-bold uppercase tracking-wider rounded bg-cyan-500/20 text-cyan-700 dark:text-cyan-300 border border-cyan-500/40">AI Compute Radar · Phase 1</span>
+              <span id="ac-asof-badge" class="text-xs text-slate-500 dark:text-slate-400 font-mono">載入中...</span>
+            </div>
+            <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white mt-1">AI 全球算力價格與產業風險監控儀表板</h2>
+            <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">追蹤 NVIDIA / AMD GPU 租賃單價（USD/GPU/Hour）；不同平台與合約類型分開儲存，無公開報價標示 N/A</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <button id="ac-refresh-btn" type="button" class="px-3 py-1.5 rounded-lg bg-cyan-500/15 border border-cyan-500/40 text-cyan-700 dark:text-cyan-300 hover:bg-cyan-500/25 text-xs font-semibold flex items-center gap-1.5 transition-colors">
+              <i data-lucide="refresh-cw" class="w-3.5 h-3.5"></i>手動更新
+            </button>
+            <button id="ac-export-csv-btn" type="button" class="px-3 py-1.5 rounded-lg bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 text-xs font-semibold flex items-center gap-1.5 transition-colors">
+              <i data-lucide="download" class="w-3.5 h-3.5"></i>匯出 CSV
+            </button>
+          </div>
+        </div>
+
+        <!-- Source Health -->
+        <div class="flex flex-wrap items-center gap-2 text-xs" id="ac-source-health"></div>
+
+        <!-- Section 1: 12 GPU Cards -->
+        <div class="space-y-3">
+          <div class="flex items-center justify-between">
+            <h3 class="text-sm font-bold text-slate-900 dark:text-white">一、GPU 算力即時報價卡片（USD / GPU / Hour）</h3>
+            <span class="text-[11px] text-slate-500 dark:text-slate-400">多卡整機皆已按實測 GPU 數換算單卡價</span>
+          </div>
+          <div id="ac-gpu-cards" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3"></div>
+        </div>
+
+        <!-- Section 2: Interactive Historical Trend Chart -->
+        <div class="bg-white dark:bg-slate-900/90 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 sm:p-5 space-y-4 shadow-sm dark:shadow-none">
+          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+            <div>
+              <h3 class="text-base font-bold text-slate-900 dark:text-white">二、GPU 歷史租賃價格與移動平均趨勢</h3>
+              <p class="text-xs text-slate-500 dark:text-slate-400">每日累積真實資料庫 · 支援標準化指數 (基準=100) 與獨立 MA7/MA30/MA60/MA90 疊加</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-1.5" id="ac-range-btns">
+              <button data-range="7" class="ac-range-btn px-2.5 py-1 rounded text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">7日</button>
+              <button data-range="30" class="ac-range-btn px-2.5 py-1 rounded text-xs font-semibold bg-cyan-600 text-white">30日</button>
+              <button data-range="60" class="ac-range-btn px-2.5 py-1 rounded text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">60日</button>
+              <button data-range="90" class="ac-range-btn px-2.5 py-1 rounded text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">90日</button>
+              <button data-range="180" class="ac-range-btn px-2.5 py-1 rounded text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">180日</button>
+              <button data-range="365" class="ac-range-btn px-2.5 py-1 rounded text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">1年</button>
+              <button data-range="all" class="ac-range-btn px-2.5 py-1 rounded text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">全部</button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 text-xs">
+            <select id="ac-filter-source" class="rounded-lg border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 px-2.5 py-1.5">
+              <option value="ALL">來源：全部獨立分源</option>
+            </select>
+            <select id="ac-filter-ctype" class="rounded-lg border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 px-2.5 py-1.5">
+              <option value="ALL">合約：全部類型</option>
+            </select>
+            <select id="ac-filter-ma" class="rounded-lg border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 px-2.5 py-1.5">
+              <option value="none">移動平均線：關閉</option>
+              <option value="7">疊加 MA7（單一 GPU）</option>
+              <option value="30">疊加 MA30（單一 GPU）</option>
+              <option value="60">疊加 MA60（單一 GPU）</option>
+              <option value="90">疊加 MA90（單一 GPU）</option>
+            </select>
+            <label class="flex items-center gap-2 px-2.5 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 cursor-pointer">
+              <input id="ac-normalize-toggle" type="checkbox" class="rounded text-cyan-600" />
+              <span>標準化指數（起始 = 100）</span>
+            </label>
+          </div>
+
+          <div id="ac-gpu-checkboxes" class="flex flex-wrap gap-2 text-xs"></div>
+
+          <div class="h-72 sm:h-80"><canvas id="acPriceChart"></canvas></div>
         </div>
       </div>
     </section>
@@ -11568,6 +11652,7 @@
       if (tabId === 'backtest') renderBacktest();
       if (tabId === 'etf') renderEtfTab();
       if (tabId === 'bondwar') loadBondWarRoom(false);
+      if (tabId === 'aicompute') loadAiComputeData(false);
       if (tabId === 'calendar') renderCalendar();
       if (tabId === 'mydash') renderMyDashboard();
     }
@@ -16821,6 +16906,227 @@
       });
     }
 
+    let AI_COMPUTE_DATA = null;
+    let AC_SELECTED_RANGE = '30';
+    let AC_SELECTED_GPUS = new Set(['NVIDIA B300', 'NVIDIA B200', 'NVIDIA H200', 'NVIDIA H100', 'NVIDIA A100', 'AMD MI300X']);
+
+    async function loadAiComputeData(force = false) {
+      const btn = document.getElementById('ac-refresh-btn');
+      if (AI_COMPUTE_DATA && !force) {
+        const updatedMs = Date.parse(AI_COMPUTE_DATA.updated_at || '');
+        if (Number.isFinite(updatedMs) && (Date.now() - updatedMs) < 15 * 60 * 1000) {
+          renderAiComputeTab();
+          return;
+        }
+      }
+      if (btn) btn.disabled = true;
+      try {
+        const res = await fetch('ai_compute_data.json?t=' + Date.now(), { cache: 'no-store' });
+        if (res.ok) {
+          AI_COMPUTE_DATA = await res.json();
+          renderAiComputeTab();
+          if (force) showToast('已更新 AI 算力價格最新數據！');
+        }
+      } catch (err) {
+        console.warn('載入 ai_compute_data.json 失敗', err);
+        if (force) showToast('AI 算力資料暫時無法載入');
+      } finally {
+        if (btn) btn.disabled = false;
+      }
+    }
+
+    function renderAiComputeTab() {
+      const d = AI_COMPUTE_DATA;
+      if (!d) return;
+      const asofEl = document.getElementById('ac-asof-badge');
+      if (asofEl) asofEl.textContent = `基準日：${d.as_of || '—'} · 更新 ${(d.updated_at || '').slice(0, 19).replace('T', ' ')} (${d.timezone || 'Asia/Taipei'})`;
+
+      const healthEl = document.getElementById('ac-source-health');
+      if (healthEl) {
+        healthEl.innerHTML = (d.source_health || []).map(h => {
+          const ok = h.status === 'ok' && (h.records_count || 0) > 0;
+          const cls = ok ? 'bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border-emerald-500/30' : 'bg-amber-500/15 text-amber-700 dark:text-amber-300 border-amber-500/30';
+          return `<span class="px-2.5 py-1 rounded-full border font-medium ${cls}">${h.source}：${ok ? `${h.records_count} 筆` : '暫無報價/異常'}</span>`;
+        }).join('');
+      }
+
+      const fmtPct = v => (v === null || v === undefined) ? '<span class="text-slate-400">N/A</span>' : `<span class="${v > 0 ? 'text-emerald-600 dark:text-emerald-400' : v < 0 ? 'text-rose-600 dark:text-rose-400' : 'text-slate-500'}">${v >= 0 ? '+' : ''}${v}%</span>`;
+      const fmtNum = (v, prefix = '$') => (v === null || v === undefined) ? 'N/A' : `${prefix}${Number(v).toFixed(2)}`;
+
+      const cardsEl = document.getElementById('ac-gpu-cards');
+      if (cardsEl) {
+        cardsEl.innerHTML = (d.gpu_cards || []).map(c => {
+          const active = c.status === 'active' && Number.isFinite(c.latest_price);
+          return `<div class="bg-white dark:bg-slate-900/90 border border-slate-200 dark:border-slate-800 rounded-xl p-3.5 space-y-2 shadow-sm dark:shadow-none">
+            <div class="flex items-start justify-between gap-2">
+              <div>
+                <div class="text-xs font-bold text-slate-900 dark:text-white">${c.gpu_model}</div>
+                <div class="text-[11px] text-slate-500 dark:text-slate-400">${c.arch || ''} · ${c.vram_gb ? c.vram_gb + 'GB' : ''}</div>
+              </div>
+              <span class="text-[10px] font-bold px-2 py-0.5 rounded-full border ${active ? 'bg-cyan-500/15 text-cyan-700 dark:text-cyan-300 border-cyan-500/30' : 'bg-slate-200 dark:bg-slate-800 text-slate-500 border-slate-300 dark:border-slate-700'}">${active ? c.source : 'N/A'}</span>
+            </div>
+            <div class="flex items-baseline justify-between">
+              <div class="text-2xl font-extrabold tabular-nums text-slate-900 dark:text-white">${active ? '$' + Number(c.latest_price).toFixed(2) : 'N/A'}<span class="text-xs font-normal text-slate-500 ml-1">/hr</span></div>
+              <div class="text-[11px] text-slate-500">${c.contract_type || '—'} · ${c.region || '—'}</div>
+            </div>
+            <div class="grid grid-cols-3 gap-1.5 text-[11px] pt-1 border-t border-slate-100 dark:border-slate-800/80 tabular-nums">
+              <div>24H ${fmtPct(c.chg_24h_pct)}</div>
+              <div>7D ${fmtPct(c.chg_7d_pct)}</div>
+              <div>30D ${fmtPct(c.chg_30d_pct)}</div>
+              <div>60D ${fmtPct(c.chg_60d_pct)}</div>
+              <div>90D ${fmtPct(c.chg_90d_pct)}</div>
+              <div>180D ${fmtPct(c.chg_180d_pct)}</div>
+            </div>
+            <div class="text-[11px] text-slate-500 dark:text-slate-400 flex flex-wrap justify-between gap-1 pt-1 border-t border-slate-100 dark:border-slate-800/80">
+              <span>MA7: ${fmtNum(c.ma7)} / MA30: ${fmtNum(c.ma30)}</span>
+              <span>供給: ${c.available_gpus ?? 'N/A'} · 出租率: ${c.utilization_pct !== null && c.utilization_pct !== undefined ? c.utilization_pct + '%' : 'N/A'}</span>
+            </div>
+            <div class="text-[10px] text-slate-400 flex justify-between">
+              <span>52W: ${fmtNum(c.low_52w)}–${fmtNum(c.high_52w)}</span>
+              <span>離高點: ${c.drawdown_ath_pct !== null && c.drawdown_ath_pct !== undefined ? c.drawdown_ath_pct + '%' : 'N/A'}</span>
+            </div>
+          </div>`;
+        }).join('');
+      }
+
+      // Populate filters once
+      const srcSel = document.getElementById('ac-filter-source');
+      const ctSel = document.getElementById('ac-filter-ctype');
+      const allSeries = d.series || [];
+      if (srcSel && srcSel.options.length <= 1) {
+        [...new Set(allSeries.map(s => s.source))].sort().forEach(s => {
+          const opt = document.createElement('option');
+          opt.value = s; opt.textContent = `來源：${s}`;
+          srcSel.appendChild(opt);
+        });
+      }
+      if (ctSel && ctSel.options.length <= 1) {
+        [...new Set(allSeries.map(s => s.contract_type))].sort().forEach(c => {
+          const opt = document.createElement('option');
+          opt.value = c; opt.textContent = `合約：${c}`;
+          ctSel.appendChild(opt);
+        });
+      }
+
+      const cbWrap = document.getElementById('ac-gpu-checkboxes');
+      if (cbWrap && cbWrap.children.length === 0) {
+        const models = [...new Set(allSeries.map(s => s.gpu_model))];
+        cbWrap.innerHTML = models.map(m => `
+          <label class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 cursor-pointer">
+            <input type="checkbox" class="ac-gpu-cb rounded text-cyan-600" value="${m}" ${AC_SELECTED_GPUS.has(m) ? 'checked' : ''} />
+            <span>${m}</span>
+          </label>
+        `).join('');
+        cbWrap.querySelectorAll('.ac-gpu-cb').forEach(cb => {
+          cb.addEventListener('change', () => {
+            if (cb.checked) AC_SELECTED_GPUS.add(cb.value);
+            else AC_SELECTED_GPUS.delete(cb.value);
+            renderAiComputeChart();
+          });
+        });
+      }
+
+      renderAiComputeChart();
+    }
+
+    function renderAiComputeChart() {
+      const d = AI_COMPUTE_DATA;
+      const canvas = document.getElementById('acPriceChart');
+      if (!d || !canvas) return;
+      const srcVal = document.getElementById('ac-filter-source')?.value || 'ALL';
+      const ctVal = document.getElementById('ac-filter-ctype')?.value || 'ALL';
+      const maVal = document.getElementById('ac-filter-ma')?.value || 'none';
+      const norm = document.getElementById('ac-normalize-toggle')?.checked;
+
+      let filtered = (d.series || []).filter(s =>
+        AC_SELECTED_GPUS.has(s.gpu_model) &&
+        (srcVal === 'ALL' || s.source === srcVal) &&
+        (ctVal === 'ALL' || s.contract_type === ctVal)
+      );
+      if (srcVal === 'ALL') {
+        // 預設每個 GPU 顯示主來源，避免混合不同來源造成誤導
+        const seen = new Set();
+        const prio = ['RunPod (Secure)', 'Azure Cloud', 'Lambda', 'RunPod (Community)', 'Vast.ai'];
+        filtered.sort((a, b) => prio.indexOf(a.source) - prio.indexOf(b.source));
+        filtered = filtered.filter(s => {
+          if (seen.has(s.gpu_model)) return false;
+          seen.add(s.gpu_model);
+          return true;
+        });
+      }
+
+      const allDates = [...new Set(filtered.flatMap(s => s.dates))].sort();
+      const daysLimit = AC_SELECTED_RANGE === 'all' ? allDates.length : Number(AC_SELECTED_RANGE || 30);
+      const labels = allDates.slice(-daysLimit);
+      const palette = ['#06b6d4', '#f59e0b', '#10b981', '#f43f5e', '#8b5cf6', '#3b82f6', '#ec4899', '#84cc16'];
+
+      const datasets = filtered.map((s, idx) => {
+        const map = {};
+        s.dates.forEach((dt, i) => { map[dt] = s.prices[i]; });
+        let vals = labels.map(dt => map[dt] ?? null);
+        if (norm) {
+          const base = vals.find(v => v !== null && v > 0);
+          vals = vals.map(v => (v !== null && base) ? Number((v / base * 100).toFixed(2)) : null);
+        }
+        return {
+          label: `${s.gpu_model} (${s.source})`,
+          data: vals,
+          borderColor: palette[idx % palette.length],
+          backgroundColor: palette[idx % palette.length],
+          tension: 0.25,
+          pointRadius: labels.length <= 5 ? 5 : 2,
+          spanGaps: true,
+        };
+      });
+
+      if (maVal !== 'none' && filtered.length === 1) {
+        const w = Number(maVal);
+        const raw = datasets[0].data;
+        const maSeries = raw.map((_, i) => {
+          const slice = raw.slice(Math.max(0, i - w + 1), i + 1).filter(v => v !== null);
+          return slice.length >= w ? Number((slice.reduce((a, b) => a + b, 0) / slice.length).toFixed(3)) : null;
+        });
+        datasets.push({
+          label: `MA${w}`,
+          data: maSeries,
+          borderColor: '#94a3b8',
+          borderDash: [5, 4],
+          pointRadius: 0,
+          tension: 0.2,
+        });
+      }
+
+      if (charts.acPrice) charts.acPrice.destroy();
+      charts.acPrice = new Chart(canvas.getContext('2d'), {
+        type: 'line',
+        data: { labels, datasets },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { labels: { color: textColor() } } },
+          scales: {
+            x: { ticks: { color: textColor(), maxTicksLimit: 8 }, grid: { color: gridColor() } },
+            y: { ticks: { color: textColor(), callback: v => norm ? `${v}` : `$${v}` }, grid: { color: gridColor() } }
+          }
+        }
+      });
+    }
+
+    function exportAiComputeCsv() {
+      if (!AI_COMPUTE_DATA?.series?.length) return;
+      const lines = ['gpu_model,source,contract_type,region,date,price_usd_gpu_hr'];
+      AI_COMPUTE_DATA.series.forEach(s => {
+        s.dates.forEach((dt, i) => {
+          lines.push(`"${s.gpu_model}","${s.source}","${s.contract_type}","${s.region}",${dt},${s.prices[i]}`);
+        });
+      });
+      const blob = new Blob([lines.join('\n')], { type: 'text/csv;charset=utf-8;' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = `ai_compute_prices_${AI_COMPUTE_DATA.as_of || 'latest'}.csv`;
+      a.click();
+    }
+
     async function loadTechEarningsData() {
       try {
         const res = await fetch('tech_earnings_data.json?t=' + Date.now());
@@ -17550,6 +17856,7 @@
         if (state.activeTab === 'backtest') renderBacktest();
         if (state.activeTab === 'trader') renderTraderTab();
         if (state.activeTab === 'bondwar') renderBondWarRoom();
+        if (state.activeTab === 'aicompute') renderAiComputeTab();
       });
 
       // 台股專屬分頁按鈕事件
@@ -18128,9 +18435,24 @@
       const bwModal = document.getElementById('bw-bond-modal');
       if (bwModal) bwModal.addEventListener('click', e => { if (e.target === bwModal) bwModal.classList.add('hidden'); });
       loadBondWarRoom(false);
+      loadAiComputeData(false);
+      document.getElementById('ac-refresh-btn')?.addEventListener('click', () => loadAiComputeData(true));
+      document.getElementById('ac-export-csv-btn')?.addEventListener('click', exportAiComputeCsv);
+      ['ac-filter-source', 'ac-filter-ctype', 'ac-filter-ma', 'ac-normalize-toggle'].forEach(id => {
+        document.getElementById(id)?.addEventListener('change', renderAiComputeChart);
+      });
+      document.querySelectorAll('.ac-range-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          AC_SELECTED_RANGE = btn.dataset.range;
+          document.querySelectorAll('.ac-range-btn').forEach(b => {
+            b.className = 'ac-range-btn px-2.5 py-1 rounded text-xs font-semibold ' + (b === btn ? 'bg-cyan-600 text-white' : 'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300');
+          });
+          renderAiComputeChart();
+        });
+      });
       loadTechEarningsData();
       const hashTab = (window.location.hash || '').slice(1);
-      const validTabs = ['dashboard', 'taiwan', 'money', 'trader', 'bondwar', 'heatmap', 'toolbox', 'backtest', 'builder', 'calendar', 'etf', 'mydash', 'import'];
+      const validTabs = ['dashboard', 'taiwan', 'money', 'trader', 'bondwar', 'aicompute', 'heatmap', 'toolbox', 'backtest', 'builder', 'calendar', 'etf', 'mydash', 'import'];
       const initialTab = validTabs.includes(hashTab) ? hashTab : 'dashboard';
       switchTab(initialTab);
       syncLivePublicData(false);
