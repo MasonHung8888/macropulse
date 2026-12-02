@@ -457,7 +457,8 @@ def export_json(conn: sqlite3.Connection, now_iso: str, today_date: str) -> dict
         dates = primary["dates"]
         prices = primary["prices"]
         latest = prices[-1]
-        prev_day = prices[-2] if len(prices) >= 2 else None
+        yesterday = (datetime.strptime(dates[-1], "%Y-%m-%d") - timedelta(days=1)).strftime("%Y-%m-%d")
+        prev_day = prices[-2] if len(prices) >= 2 and dates[-2] == yesterday else None
 
         def _val_days_ago(days: int) -> float | None:
             cutoff = (datetime.strptime(dates[-1], "%Y-%m-%d") - timedelta(days=days)).strftime("%Y-%m-%d")
@@ -514,11 +515,12 @@ def export_json(conn: sqlite3.Connection, now_iso: str, today_date: str) -> dict
             "region": c["region"],
             "price": c["latest_price"],
             "quote_date": c["latest_date"],
+            "quote_time": c["quote_time"],
             "gpu_count": c["gpu_count"],
         } for c in sorted(cands, key=lambda x: x["latest_price"])]
         min_p = quotes[0]["price"]
         max_p = quotes[-1]["price"]
-        spread_pct = round((max_p - min_p) / min_p * 100, 1) if min_p > 0 and len(quotes) > 1 else 0.0
+        spread_pct = None  # Public offers differ in configuration and purchase terms.
         platform_comparison.append({
             "gpu_model": m_name,
             "quotes": quotes,
@@ -553,7 +555,7 @@ def export_json(conn: sqlite3.Connection, now_iso: str, today_date: str) -> dict
             else:
                 idx = sorted_p_dates.index(dt)
                 p_prev = pmap[sorted_p_dates[idx - 1]] if idx > 0 else None
-                chg = round((p_cur - p_prev) / p_prev * 100, 2) if p_prev else 0.0
+                chg = _pct_change(p_cur, p_prev)
                 cells.append({"date": dt, "pct": chg, "price": p_cur})
         heatmap_rows.append({"gpu_model": m_name, "cells": cells})
 

@@ -5660,7 +5660,7 @@
           </div>
           <div class="flex flex-wrap items-center gap-2">
             <button id="ac-refresh-btn" type="button" class="px-3 py-1.5 rounded-lg bg-cyan-500/15 border border-cyan-500/40 text-cyan-700 dark:text-cyan-300 hover:bg-cyan-500/25 text-xs font-semibold flex items-center gap-1.5 transition-colors">
-              <i data-lucide="refresh-cw" class="w-3.5 h-3.5"></i>手動更新
+              <i data-lucide="refresh-cw" class="w-3.5 h-3.5"></i>重新讀取雲端快照
             </button>
             <button id="ac-export-csv-btn" type="button" class="px-3 py-1.5 rounded-lg bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 text-xs font-semibold flex items-center gap-1.5 transition-colors">
               <i data-lucide="download" class="w-3.5 h-3.5"></i>匯出 CSV
@@ -5670,11 +5670,15 @@
 
         <!-- Source Health -->
         <div class="flex flex-wrap items-center gap-2 text-xs" id="ac-source-health"></div>
+        <div class="rounded-xl border border-cyan-500/30 p-3 text-xs leading-relaxed">
+          <p>平台公開報價依排程擷取。超過 6 小時的觀測標為過期；成交價、庫存及最低租用卡數請向平台確認。</p>
+          <p class="mt-1">來源：<a class="underline" href="https://www.runpod.io/pricing">RunPod</a> · <a class="underline" href="https://vast.ai/">Vast.ai</a> · <a class="underline" href="https://learn.microsoft.com/en-us/rest/api/cost-management/retail-prices/azure-retail-prices">Azure</a> · <a class="underline" href="https://lambda.ai/pricing">Lambda</a></p>
+        </div>
 
         <!-- Section 1: 12 GPU Cards -->
         <div class="space-y-3">
           <div class="flex items-center justify-between">
-            <h3 class="text-sm font-bold text-slate-900 dark:text-white">一、GPU 算力即時報價卡片（USD / GPU / Hour）</h3>
+            <h3 class="text-sm font-bold text-slate-900 dark:text-white">一、GPU 最新可用公開報價（USD / GPU / Hour）</h3>
             <span class="text-[11px] text-slate-500 dark:text-slate-400">多卡整機皆已按實測 GPU 數換算單卡價</span>
           </div>
           <div id="ac-gpu-cards" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3"></div>
@@ -5740,7 +5744,7 @@
         <div class="bg-white dark:bg-slate-900/90 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 sm:p-5 space-y-3 shadow-sm dark:shadow-none">
           <div>
             <h3 class="text-base font-bold text-slate-900 dark:text-white">四、跨平台 GPU 價格比較（嚴格標示合約條件）</h3>
-            <p class="text-xs text-slate-500 dark:text-slate-400">分開比較 RunPod Secure/Community、Vast.ai、Azure Cloud 等市場報價差異，不混合計算平均</p>
+            <p class="text-xs text-slate-500 dark:text-slate-400">逐筆查看平台、合約、地區與觀測日期。最低與最高價僅代表已收錄報價的範圍；比較前請確認 GPU 版本、整機規格與租用條件。</p>
           </div>
           <div class="overflow-x-auto">
             <table class="w-full text-xs text-left">
@@ -5750,7 +5754,7 @@
                   <th class="p-2.5">各平台報價明細（來源 · 合約類型 · 地區 · 單價）</th>
                   <th class="p-2.5 text-right">最低價</th>
                   <th class="p-2.5 text-right">最高價</th>
-                  <th class="p-2.5 text-right">價差 %</th>
+                  <th class="p-2.5 text-right">比較條件</th>
                 </tr>
               </thead>
               <tbody id="ac-platform-body" class="divide-y divide-slate-200 dark:divide-slate-800/70"></tbody>
@@ -16997,7 +17001,9 @@
         if (res.ok) {
           AI_COMPUTE_DATA = await res.json();
           renderAiComputeTab();
-          if (force) showToast('已更新 AI 算力價格最新數據！');
+          if (force) showToast('已重新讀取雲端報價快照');
+        } else {
+          throw new Error('HTTP ' + res.status);
         }
       } catch (err) {
         console.warn('載入 ai_compute_data.json 失敗', err);
@@ -17005,6 +17011,13 @@
       } finally {
         if (btn) btn.disabled = false;
       }
+    }
+
+    function gpuQuoteFreshness(quoteTime) {
+      const time = Date.parse(quoteTime);
+      const age = Date.now() - time;
+      if (!Number.isFinite(time) || age < 0) return '時間未驗證';
+      return age > 6 * 3600000 ? '已過期' : '6 小時內';
     }
 
     function renderAiComputeTab() {
@@ -17054,9 +17067,10 @@
               <span>供給: ${c.available_gpus ?? 'N/A'} · 出租率: ${c.utilization_pct !== null && c.utilization_pct !== undefined ? c.utilization_pct + '%' : 'N/A'}</span>
             </div>
             <div class="text-[10px] text-slate-400 flex justify-between">
-              <span>52W: ${fmtNum(c.low_52w)}–${fmtNum(c.high_52w)}</span>
+              <span>近一年已觀測區間：${fmtNum(c.low_52w)}–${fmtNum(c.high_52w)}</span>
               <span>離高點: ${c.drawdown_ath_pct !== null && c.drawdown_ath_pct !== undefined ? c.drawdown_ath_pct + '%' : 'N/A'}</span>
             </div>
+            ${active ? `<div class="text-[11px] text-slate-500">觀測 ${String(c.quote_time || '無').replace('T', ' ')} · ${gpuQuoteFreshness(c.quote_time)}</div>` : ''}
           </div>`;
         }).join('');
       }
@@ -17130,14 +17144,14 @@
       if (pBody) {
         pBody.innerHTML = (d.platform_comparison || []).map(p => {
           const pills = (p.quotes || []).length
-            ? p.quotes.map(q => `<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 mr-1.5 mb-1"><b>${q.source}</b> <span class="text-slate-500">(${q.contract_type} · ${q.region})</span> <span class="font-mono font-bold text-cyan-700 dark:text-cyan-300">$${Number(q.price).toFixed(2)}</span></span>`).join('')
+            ? p.quotes.map(q => `<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 mr-1.5 mb-1"><b>${q.source}</b> <span class="text-slate-500">(${q.contract_type} · ${q.region} · ${q.quote_date || "日期缺漏"} · ${gpuQuoteFreshness(q.quote_time)})</span> <span class="font-mono font-bold text-cyan-700 dark:text-cyan-300">$${Number(q.price).toFixed(2)}</span></span>`).join('')
             : '<span class="text-slate-400">無公開報價</span>';
           return `<tr>
             <td class="p-2.5 font-semibold whitespace-nowrap text-slate-900 dark:text-white">${p.gpu_model}</td>
             <td class="p-2.5">${pills}</td>
             <td class="p-2.5 text-right font-mono">${p.min_price !== null ? '$' + Number(p.min_price).toFixed(2) : 'N/A'}</td>
             <td class="p-2.5 text-right font-mono">${p.max_price !== null ? '$' + Number(p.max_price).toFixed(2) : 'N/A'}</td>
-            <td class="p-2.5 text-right font-mono">${p.spread_pct !== null ? p.spread_pct + '%' : 'N/A'}</td>
+            <td class="p-2.5 text-right text-slate-500">條件不同</td>
           </tr>`;
         }).join('');
       }
