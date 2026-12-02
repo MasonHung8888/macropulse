@@ -5685,7 +5685,7 @@
           <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
             <div>
               <h3 class="text-base font-bold text-slate-900 dark:text-white">二、GPU 歷史租賃價格與移動平均趨勢</h3>
-              <p class="text-xs text-slate-500 dark:text-slate-400">每日累積真實資料庫 · 支援標準化指數 (基準=100) 與獨立 MA7/MA30/MA60/MA90 疊加</p>
+              <p class="text-xs text-slate-500 dark:text-slate-400">自啟用日起每日累積公開報價；不回填或模擬啟用前歷史 · 支援標準化指數與 MA7/MA30/MA60/MA90</p>
             </div>
             <div class="flex flex-wrap items-center gap-1.5" id="ac-range-btns">
               <button data-range="7" class="ac-range-btn px-2.5 py-1 rounded text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">7日</button>
@@ -5719,6 +5719,8 @@
           </div>
 
           <div id="ac-gpu-checkboxes" class="flex flex-wrap gap-2 text-xs"></div>
+
+          <div id="ac-chart-status" class="text-xs rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 px-3 py-2 text-slate-600 dark:text-slate-300"></div>
 
           <div class="h-72 sm:h-80"><canvas id="acPriceChart"></canvas></div>
         </div>
@@ -17219,6 +17221,7 @@
       const daysLimit = AC_SELECTED_RANGE === 'all' ? allDates.length : Number(AC_SELECTED_RANGE || 30);
       const labels = allDates.slice(-daysLimit);
       const palette = ['#06b6d4', '#f59e0b', '#10b981', '#f43f5e', '#8b5cf6', '#3b82f6', '#ec4899', '#84cc16'];
+      const statusEl = document.getElementById('ac-chart-status');
 
       const datasets = filtered.map((s, idx) => {
         const map = {};
@@ -17241,11 +17244,24 @@
 
       if (maVal !== 'none' && filtered.length === 1) {
         const w = Number(maVal);
-        const raw = datasets[0].data;
-        const maSeries = raw.map((_, i) => {
-          const slice = raw.slice(Math.max(0, i - w + 1), i + 1).filter(v => v !== null);
-          return slice.length >= w ? Number((slice.reduce((a, b) => a + b, 0) / slice.length).toFixed(3)) : null;
+        const selected = filtered[0];
+        const sourcePrices = selected.prices.map(Number);
+        const sourceMa = sourcePrices.map((_, i) => {
+          if (i + 1 < w) return null;
+          const window = sourcePrices.slice(i - w + 1, i + 1);
+          return Number((window.reduce((a, b) => a + b, 0) / w).toFixed(3));
         });
+        const maByDate = {};
+        selected.dates.forEach((dt, i) => { maByDate[dt] = sourceMa[i]; });
+        let maSeries = labels.map(dt => maByDate[dt] ?? null);
+        if (norm) {
+          const visiblePrices = labels.map(dt => {
+            const idx = selected.dates.indexOf(dt);
+            return idx >= 0 ? Number(selected.prices[idx]) : null;
+          });
+          const base = visiblePrices.find(v => v !== null && v > 0);
+          maSeries = maSeries.map(v => (v !== null && base) ? Number((v / base * 100).toFixed(2)) : null);
+        }
         datasets.push({
           label: `MA${w}`,
           data: maSeries,
@@ -17254,6 +17270,22 @@
           pointRadius: 0,
           tension: 0.2,
         });
+        if (statusEl) {
+          const count = sourcePrices.length;
+          statusEl.className = `text-xs rounded-lg border px-3 py-2 ${count >= w ? 'border-emerald-300 dark:border-emerald-800 bg-emerald-50 dark:bg-emerald-950/30 text-emerald-700 dark:text-emerald-300' : 'border-amber-300 dark:border-amber-800 bg-amber-50 dark:bg-amber-950/30 text-amber-700 dark:text-amber-300'}`;
+          statusEl.textContent = count >= w
+            ? `${selected.gpu_model} · ${selected.source}：共 ${count} 筆實際觀測，MA${w} 已依觀測序列計算。`
+            : `${selected.gpu_model} · ${selected.source}：目前只有 ${count} 筆實際觀測，至少需要 ${w} 筆才能計算 MA${w}；系統不會補造歷史值。`;
+        }
+      } else if (statusEl) {
+        const counts = filtered.map(s => Number(s.observation_count || s.prices?.length || 0));
+        const maxCount = counts.length ? Math.max(...counts) : 0;
+        statusEl.className = 'text-xs rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 px-3 py-2 text-slate-600 dark:text-slate-300';
+        statusEl.textContent = filtered.length === 0
+          ? '目前篩選條件沒有可用的真實報價序列。'
+          : maVal !== 'none'
+            ? '移動平均線只在單一 GPU、單一來源序列時顯示，請縮小篩選條件。'
+            : `目前顯示 ${filtered.length} 條獨立報價序列；最長序列 ${maxCount} 筆。均線請先選擇單一 GPU 與來源。`;
       }
 
       if (charts.acPrice) charts.acPrice.destroy();

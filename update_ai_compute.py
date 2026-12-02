@@ -424,6 +424,8 @@ def export_json(conn: sqlite3.Connection, now_iso: str, today_date: str) -> dict
             "available_gpus": pts[-1][3],
             "utilization_pct": pts[-1][4],
             "gpu_count": pts[-1][5],
+            "observation_count": len(prices),
+            "first_date": dates[0],
         }
         series_list.append(entry)
         series_by_model.setdefault(model, []).append(entry)
