@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T17:42:25Z",
+  "updated_at": "2026-12-02T18:24:29Z",
   "as_of": "2026-11-30",
   "summary": {
     "stress_score": 51.3,
@@ -1371,7 +1371,7 @@
       "coupon": 4.5,
       "currency": "USD",
       "identifier": "24703DBS9",
-      "market_price": 95.08,
+      "market_price": 95.12,
       "market_yield": 5.81,
       "spread_bps": 105,
       "quote_date": "2026-12-02",
@@ -1395,7 +1395,7 @@
           "date": "2026-12-02",
           "ytm": 5.81,
           "spread_bps": 105,
-          "price": 95.08
+          "price": 95.12
         }
       ],
       "source_url": "https://markets.businessinsider.com/bonds/dell_intern_llc-bond-2031-us24703dbs99"
@@ -1447,7 +1447,7 @@
       "coupon": 4.393,
       "currency": "USD",
       "identifier": "007903BF3",
-      "market_price": 91.59,
+      "market_price": 91.99,
       "market_yield": 5.6,
       "spread_bps": 75,
       "quote_date": "2026-12-02",
@@ -1471,7 +1471,7 @@
           "date": "2026-12-02",
           "ytm": 5.6,
           "spread_bps": 75,
-          "price": 91.59
+          "price": 91.99
         }
       ],
       "source_url": "https://markets.businessinsider.com/bonds/advanced_micro_devices_incdl-notes_202222-32-Bond-2032-us007903bf39"
@@ -1564,7 +1564,7 @@
       "coupon": 2.5,
       "currency": "USD",
       "identifier": "872898AC5",
-      "market_price": 87.4,
+      "market_price": 87.38,
       "market_yield": 5.49,
       "spread_bps": 73,
       "quote_date": "2026-12-02",
@@ -1588,7 +1588,7 @@
           "date": "2026-12-02",
           "ytm": 5.49,
           "spread_bps": 73,
-          "price": 87.4
+          "price": 87.38
         }
       ],
       "source_url": "https://markets.businessinsider.com/bonds/tsmc_arizona_corp-bond-2031-us872898ac52"
@@ -1728,9 +1728,9 @@
     "sp500": {
       "label": "S&P 500",
       "symbol": "^GSPC",
-      "latest": 7419.45,
-      "d1_pct": 0.21,
-      "chg_30d_pct": -3.8,
+      "latest": 7420.36,
+      "d1_pct": 0.22,
+      "chg_30d_pct": -3.79,
       "as_of": "2026-12-02",
       "labels": [
         "2026-07-28",
@@ -1914,16 +1914,16 @@
         7297.49,
         7344.73,
         7404.2,
-        7419.45
+        7420.36
       ],
       "source": "Yahoo Finance"
     },
     "nasdaq": {
       "label": "Nasdaq",
       "symbol": "^IXIC",
-      "latest": 24731.72,
-      "d1_pct": -0.28,
-      "chg_30d_pct": -6.41,
+      "latest": 24743.15,
+      "d1_pct": -0.23,
+      "chg_30d_pct": -6.36,
       "as_of": "2026-12-02",
       "labels": [
         "2026-07-28",
@@ -2107,16 +2107,16 @@
         24129.5,
         24479.21,
         24800.05,
-        24731.72
+        24743.15
       ],
       "source": "Yahoo Finance"
     },
     "sox": {
       "label": "費城半導體",
       "symbol": "^SOX",
-      "latest": 9721.62,
-      "d1_pct": -1.63,
-      "chg_30d_pct": -13.84,
+      "latest": 9732.25,
+      "d1_pct": -1.53,
+      "chg_30d_pct": -13.75,
       "as_of": "2026-12-02",
       "labels": [
         "2026-07-28",
@@ -2300,16 +2300,16 @@
         9186.71,
         9438.71,
         9883.19,
-        9721.62
+        9732.25
       ],
       "source": "Yahoo Finance"
     },
     "vix": {
       "label": "VIX 股市波動",
       "symbol": "^VIX",
-      "latest": 18.61,
-      "d1_pct": -3.37,
-      "chg_30d_pct": 11.57,
+      "latest": 18.41,
+      "d1_pct": -4.41,
+      "chg_30d_pct": 10.37,
       "as_of": "2026-12-02",
       "labels": [
         "2026-07-30",
@@ -2493,7 +2493,7 @@
         23.81,
         21.96,
         19.26,
-        18.61
+        18.41
       ],
       "source": "Yahoo Finance"
     },
@@ -2907,9 +2907,9 @@
       },
       {
         "name": "銅金比 (×1000)",
-        "latest": 1.538,
-        "d1_pct": 1.46,
-        "chg_30d_pct": -6.63,
+        "latest": 1.54,
+        "d1_pct": 1.6,
+        "chg_30d_pct": -6.51,
         "as_of": "2026-12-02",
         "labels": [
           "2026-07-28",
@@ -3093,7 +3093,7 @@
           1.5167,
           1.4894,
           1.5161,
-          1.5383
+          1.5403
         ],
         "desc": "實體經濟景氣與工業需求溫度計，同步領先長端美債殖利率"
       },
@@ -3419,19 +3419,19 @@
       "auto_classified": true
     },
     {
-      "title": "U.S. Debt Refinancing Wall Raises Stakes for the Fed's Inflation Fight - StoneX",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMlpIS0hWVGctLTlzRzJUT2tXUGpnT1lKOUhrUHdoNUFXV0UteEZfS3lHODc2U25DS2YzVGx4NDdVQVk0OGo3YXkwRkNHcnlpaGlHZTZUQXhWQ1pjZ0ptWVp6VDVyWXVzZWJVbGphOGk0X1U2bzF3RmlqVDYxVUx3c0tGMEVYLTVzV1FDSmdQSC1yVlI1NEFfMDNETnNERzBWVVBxRFJCUWdEVXkx?oc=5",
-      "published_at": "Mon, 30 Nov 2026 12:36:00 GMT",
-      "source": "StoneX",
-      "sentiment": "利空",
-      "reason": "自動初判：標題出現利率彈升、利差擴大或鷹派風險訊號（inflation），增加債市壓力。",
-      "auto_classified": true
-    },
-    {
       "title": "US banks tap Fed repo facility for $65 billion as month-end funding pressure weighs - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOC05bDB2dHBFMkhuRW1IcTNTSWx3WnNYYVlEcGl4VDJhZmlGaU9CanVxU3FCN1oyNGFaUzZuV1piZ09QSXA2MFFuVGQ3R0RrME56QmhvRkdmN0dWSE5lUllEZk44S3c3cl8zUmdVN2toWFNvZXJKZzN6SGk0dDVaZnc5LXVZNHYtS3NDYjVMNA?oc=5",
       "published_at": "Tue, 01 Dec 2026 10:59:56 GMT",
       "source": "Yahoo Finance",
+      "sentiment": "中性",
+      "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
+      "auto_classified": true
+    },
+    {
+      "title": "US Treasury Buys $6 Billion of Bonds as Bitcoin Battles 24-Year-High Yields - BeInCrypto",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kQmY4ZVBOYWlyckVocTQyQVhPb0MtSjZrbDFFbll1X1JhXzRnQU9hTi1JZXdlVVRHM2xWNXVCSENveHB3d2ZNcF9ZRXFhcXpZODJjMklGVjB2c0lzRnYyZVRRRl8zMW13NWFnRDI3UjU?oc=5",
+      "published_at": "Sat, 28 Nov 2026 22:49:23 GMT",
+      "source": "BeInCrypto",
       "sentiment": "中性",
       "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
       "auto_classified": true
