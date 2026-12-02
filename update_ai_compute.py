@@ -99,8 +99,31 @@ def init_db(conn: sqlite3.Connection) -> None:
             occurred_at TEXT NOT NULL,
             error_msg TEXT NOT NULL
         );
+        CREATE TABLE IF NOT EXISTS alerts (
+            id INTEGER PRIMARY KEY AUTOINCREMENT,
+            alert_key TEXT UNIQUE NOT NULL,
+            rule_id TEXT NOT NULL,
+            severity TEXT NOT NULL,
+            gpu_model TEXT,
+            message TEXT NOT NULL,
+            triggered_at TEXT NOT NULL,
+            alert_date TEXT NOT NULL,
+            acknowledged INTEGER NOT NULL DEFAULT 0
+        );
+        CREATE TABLE IF NOT EXISTS alert_settings (
+            key TEXT PRIMARY KEY,
+            value REAL NOT NULL,
+            label TEXT NOT NULL
+        );
         """
     )
+    default_thresholds = [
+        ("b200_b300_7d_drop_pct", -10.0, "B200/B300 七日租金下跌觸發門檻 (%)"),
+        ("b200_b300_30d_drop_pct", -20.0, "B200/B300 三十日租金下跌觸發門檻 (%)"),
+        ("multi_market_drop_count", 2.0, "同步降價獨立市場數門檻 (個)"),
+    ]
+    for k, v, lbl in default_thresholds:
+        conn.execute("INSERT OR IGNORE INTO alert_settings (key, value, label) VALUES (?, ?, ?)", (k, v, lbl))
     for item in GPU_CATALOG:
         conn.execute(
             "INSERT OR IGNORE INTO gpu_models (model, vendor, arch, vram_gb) VALUES (?, ?, ?, ?)",
@@ -475,8 +498,135 @@ def export_json(conn: sqlite3.Connection, now_iso: str, today_date: str) -> dict
             "quotes_count": len(candidates),
         })
 
+    # Phase 2: 跨平台價格比較 (嚴格分離來源與合約條件)
+    platform_comparison = []
+    for cat in GPU_CATALOG:
+        m_name = cat["model"]
+        cands = series_by_model.get(m_name, [])
+        if not cands:
+            platform_comparison.append({"gpu_model": m_name, "quotes": [], "min_price": None, "max_price": None, "spread_pct": None})
+            continue
+        quotes = [{
+            "source": c["source"],
+            "contract_type": c["contract_type"],
+            "region": c["region"],
+            "price": c["latest_price"],
+            "quote_date": c["latest_date"],
+            "gpu_count": c["gpu_count"],
+        } for c in sorted(cands, key=lambda x: x["latest_price"])]
+        min_p = quotes[0]["price"]
+        max_p = quotes[-1]["price"]
+        spread_pct = round((max_p - min_p) / min_p * 100, 1) if min_p > 0 and len(quotes) > 1 else 0.0
+        platform_comparison.append({
+            "gpu_model": m_name,
+            "quotes": quotes,
+            "min_price": min_p,
+            "max_price": max_p,
+            "spread_pct": spread_pct,
+        })
+
+    # Phase 2: 算力價格漲跌熱力圖 (縱軸 GPU，橫軸近 14 個觀測日)
+    all_obs_dates = sorted({d for s in series_list for d in s["dates"]})[-14:]
+    heatmap_rows = []
+    for cat in GPU_CATALOG:
+        m_name = cat["model"]
+        cands = series_by_model.get(m_name, [])
+        primary = None
+        for p_src in priority_sources:
+            primary = next((c for c in cands if c["source"] == p_src), None)
+            if primary:
+                break
+        if not primary and cands:
+            primary = cands[0]
+        if not primary:
+            heatmap_rows.append({"gpu_model": m_name, "cells": [{"date": dt, "pct": None, "price": None} for dt in all_obs_dates]})
+            continue
+        pmap = dict(zip(primary["dates"], primary["prices"]))
+        sorted_p_dates = primary["dates"]
+        cells = []
+        for dt in all_obs_dates:
+            p_cur = pmap.get(dt)
+            if p_cur is None:
+                cells.append({"date": dt, "pct": None, "price": None})
+            else:
+                idx = sorted_p_dates.index(dt)
+                p_prev = pmap[sorted_p_dates[idx - 1]] if idx > 0 else None
+                chg = round((p_cur - p_prev) / p_prev * 100, 2) if p_prev else 0.0
+                cells.append({"date": dt, "pct": chg, "price": p_cur})
+        heatmap_rows.append({"gpu_model": m_name, "cells": cells})
+
+    # Phase 2: 算力供需趨勢 (誠實呈現實測可出租/出租率，無可靠資料顯示 None -> N/A)
+    supply_demand = []
+    for card in gpu_cards:
+        m_name = card["gpu_model"]
+        cands = series_by_model.get(m_name, [])
+        spot_c = [c["latest_price"] for c in cands if "spot" in c["contract_type"]]
+        ondem_c = [c["latest_price"] for c in cands if "demand" in c["contract_type"]]
+        supply_demand.append({
+            "gpu_model": m_name,
+            "available_gpus": card["available_gpus"],
+            "utilization_pct": card["utilization_pct"],
+            "idle_gpus": None,
+            "lead_time_weeks": None,
+            "spot_price": min(spot_c) if spot_c else None,
+            "on_demand_price": min(ondem_c) if ondem_c else None,
+            "long_term_price": None,
+            "secondary_market_price": None,
+        })
+
+    # Phase 2: 自動警報引擎（去重 + 讀取 SQLite 門檻）
+    thresh_rows = conn.execute("SELECT key, value, label FROM alert_settings").fetchall()
+    thresholds = {r[0]: r[1] for r in thresh_rows}
+    t_7d = thresholds.get("b200_b300_7d_drop_pct", -10.0)
+    t_30d = thresholds.get("b200_b300_30d_drop_pct", -20.0)
+    t_multi = int(thresholds.get("multi_market_drop_count", 2))
+
+    def _emit_alert(rule_id: str, severity: str, gpu_model: str, message: str):
+        akey = f"{rule_id}:{gpu_model}:{today_date}"
+        conn.execute(
+            """
+            INSERT OR IGNORE INTO alerts (alert_key, rule_id, severity, gpu_model, message, triggered_at, alert_date)
+            VALUES (?, ?, ?, ?, ?, ?, ?)
+            """,
+            (akey, rule_id, severity, gpu_model, message, now_iso, today_date),
+        )
+
+    for card in gpu_cards:
+        m = card["gpu_model"]
+        if m in ("NVIDIA B200", "NVIDIA B300"):
+            if card["chg_7d_pct"] is not None and card["chg_7d_pct"] <= t_7d:
+                _emit_alert("b200_b300_7d_drop", "high", m, f"{m} 七日租金下跌 {card['chg_7d_pct']}%（門檻 {t_7d}%）")
+            if card["chg_30d_pct"] is not None and card["chg_30d_pct"] <= t_30d:
+                _emit_alert("b200_b300_30d_drop", "critical", m, f"{m} 三十日租金下跌 {card['chg_30d_pct']}%（門檻 {t_30d}%）")
+        if card["latest_price"] is not None and card["ma30"] is not None and card["ma90"] is not None:
+            if card["latest_price"] < card["ma30"] and card["latest_price"] < card["ma90"]:
+                _emit_alert("below_ma30_ma90", "medium", m, f"{m} 最新租金 ${card['latest_price']} 跌破 MA30(${card['ma30']}) 及 MA90(${card['ma90']})")
+        # 兩個以上獨立市場同步降價
+        cands = series_by_model.get(m, [])
+        drop_sources = [c["source"] for c in cands if len(c["prices"]) >= 2 and c["prices"][-1] < c["prices"][-2]]
+        if len(set(drop_sources)) >= t_multi:
+            _emit_alert("multi_market_drop", "high", m, f"{m} 在 {len(set(drop_sources))} 個獨立市場同步降價（{', '.join(sorted(set(drop_sources)))}）")
+        # 出租率持續下降（最近 3 筆遞減）
+        vast_entry = next((c for c in cands if c["source"] == "Vast.ai"), None)
+        if vast_entry:
+            u_rows = conn.execute(
+                "SELECT utilization_pct FROM gpu_prices WHERE gpu_model = ? AND source = 'Vast.ai' AND utilization_pct IS NOT NULL ORDER BY quote_date DESC LIMIT 3",
+                (m,),
+            ).fetchall()
+            if len(u_rows) == 3 and u_rows[0][0] < u_rows[1][0] < u_rows[2][0]:
+                _emit_alert("util_declining", "medium", m, f"{m} Vast.ai 出租率連續 3 期下滑（最新 {u_rows[0][0]}%）")
+
+    conn.commit()
+    alert_rows = conn.execute(
+        "SELECT alert_key, rule_id, severity, gpu_model, message, triggered_at, alert_date FROM alerts ORDER BY id DESC LIMIT 50"
+    ).fetchall()
+    alerts_list = [
+        {"alert_key": r[0], "rule_id": r[1], "severity": r[2], "gpu_model": r[3], "message": r[4], "triggered_at": r[5], "alert_date": r[6]}
+        for r in alert_rows
+    ]
+
     payload = {
-        "phase": 1,
+        "phase": 2,
         "updated_at": now_iso,
         "as_of": today_date,
         "timezone": "Asia/Taipei",
@@ -484,6 +634,11 @@ def export_json(conn: sqlite3.Connection, now_iso: str, today_date: str) -> dict
         "source_health": source_health,
         "gpu_cards": gpu_cards,
         "series": series_list,
+        "heatmap": {"dates": all_obs_dates, "rows": heatmap_rows},
+        "platform_comparison": platform_comparison,
+        "supply_demand": supply_demand,
+        "alerts": alerts_list,
+        "alert_settings": [{"key": r[0], "value": r[1], "label": r[2]} for r in thresh_rows],
     }
     tmp = OUTPUT_JSON + ".tmp"
     with open(tmp, "w", encoding="utf-8") as f:

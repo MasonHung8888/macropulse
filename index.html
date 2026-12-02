@@ -5722,6 +5722,76 @@
 
           <div class="h-72 sm:h-80"><canvas id="acPriceChart"></canvas></div>
         </div>
+
+        <!-- Section 3: GPU Price Change Heatmap -->
+        <div class="bg-white dark:bg-slate-900/90 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 sm:p-5 space-y-3 shadow-sm dark:shadow-none">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <div>
+              <h3 class="text-base font-bold text-slate-900 dark:text-white">三、各 GPU 價格漲跌熱力圖</h3>
+              <p class="text-xs text-slate-500 dark:text-slate-400">紅色：價格下降（營收承壓）· 綠色：價格上升（供需趨緊）· 灰色：缺少資料</p>
+            </div>
+          </div>
+          <div id="ac-heatmap-wrap" class="overflow-x-auto"></div>
+        </div>
+
+        <!-- Section 4: Cross-Platform Comparison -->
+        <div class="bg-white dark:bg-slate-900/90 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 sm:p-5 space-y-3 shadow-sm dark:shadow-none">
+          <div>
+            <h3 class="text-base font-bold text-slate-900 dark:text-white">四、跨平台 GPU 價格比較（嚴格標示合約條件）</h3>
+            <p class="text-xs text-slate-500 dark:text-slate-400">分開比較 RunPod Secure/Community、Vast.ai、Azure Cloud 等市場報價差異，不混合計算平均</p>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-xs text-left">
+              <thead class="bg-slate-100 dark:bg-slate-950 text-slate-600 dark:text-slate-400 border-b border-slate-200 dark:border-slate-800">
+                <tr>
+                  <th class="p-2.5">GPU 型號</th>
+                  <th class="p-2.5">各平台報價明細（來源 · 合約類型 · 地區 · 單價）</th>
+                  <th class="p-2.5 text-right">最低價</th>
+                  <th class="p-2.5 text-right">最高價</th>
+                  <th class="p-2.5 text-right">價差 %</th>
+                </tr>
+              </thead>
+              <tbody id="ac-platform-body" class="divide-y divide-slate-200 dark:divide-slate-800/70"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Section 5: Supply & Demand Utilization -->
+        <div class="bg-white dark:bg-slate-900/90 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 sm:p-5 space-y-3 shadow-sm dark:shadow-none">
+          <div>
+            <h3 class="text-base font-bold text-slate-900 dark:text-white">五、GPU 供需、出租率與合約結構</h3>
+            <p class="text-xs text-slate-500 dark:text-slate-400">可出租數與出租率來自 Vast.ai 實測市場；交貨等待時間與二手價無可靠公開來源時顯示 N/A</p>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-xs text-left">
+              <thead class="bg-slate-100 dark:bg-slate-950 text-slate-600 dark:text-slate-400 border-b border-slate-200 dark:border-slate-800">
+                <tr>
+                  <th class="p-2.5">GPU 型號</th>
+                  <th class="p-2.5 text-right">可出租數量</th>
+                  <th class="p-2.5 text-right">出租率</th>
+                  <th class="p-2.5 text-right">短期現貨價</th>
+                  <th class="p-2.5 text-right">隨需雲端價</th>
+                  <th class="p-2.5 text-right">長期合約價</th>
+                  <th class="p-2.5 text-right">交貨等待</th>
+                  <th class="p-2.5 text-right">二手市場價</th>
+                </tr>
+              </thead>
+              <tbody id="ac-supply-body" class="divide-y divide-slate-200 dark:divide-slate-800/70"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Alerts & Threshold Settings -->
+        <div class="bg-white dark:bg-slate-900/90 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 sm:p-5 space-y-4 shadow-sm dark:shadow-none">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <div>
+              <h3 class="text-base font-bold text-slate-900 dark:text-white">自動警報紀錄與門檻設定</h3>
+              <p class="text-xs text-slate-500 dark:text-slate-400">相同事件同日自動去重；可調整自訂門檻（儲存於瀏覽器即時預警）</p>
+            </div>
+          </div>
+          <div id="ac-alert-settings" class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-xs"></div>
+          <div id="ac-alerts-list" class="space-y-2 text-xs"></div>
+        </div>
       </div>
     </section>
 
@@ -17027,6 +17097,96 @@
       }
 
       renderAiComputeChart();
+      renderAiComputePhase2();
+    }
+
+    function renderAiComputePhase2() {
+      const d = AI_COMPUTE_DATA;
+      if (!d) return;
+
+      // 3. Heatmap (Red=drop, Green=rise, Gray=missing)
+      const hmWrap = document.getElementById('ac-heatmap-wrap');
+      if (hmWrap && d.heatmap) {
+        const dates = d.heatmap.dates || [];
+        const rows = d.heatmap.rows || [];
+        const header = dates.map(dt => `<th class="p-2 text-center font-mono text-[11px]">${dt.slice(5)}</th>`).join('');
+        const body = rows.map(r => {
+          const cells = (r.cells || []).map(c => {
+            if (c.pct === null || c.pct === undefined) {
+              return '<td class="p-1.5 text-center"><span class="inline-block w-14 py-1 rounded bg-slate-200 dark:bg-slate-800 text-slate-500 text-[11px]">N/A</span></td>';
+            }
+            const cls = c.pct < 0 ? 'bg-rose-600 text-white' : c.pct > 0 ? 'bg-emerald-600 text-white' : 'bg-slate-300 dark:bg-slate-700 text-slate-800 dark:text-slate-200';
+            return `<td class="p-1.5 text-center"><span class="inline-block w-14 py-1 rounded font-mono text-[11px] font-semibold ${cls}" title="$${c.price}/hr">${c.pct >= 0 ? '+' : ''}${c.pct}%</span></td>`;
+          }).join('');
+          return `<tr class="border-b border-slate-100 dark:border-slate-800/70"><td class="p-2 font-semibold whitespace-nowrap text-slate-800 dark:text-slate-200">${r.gpu_model}</td>${cells}</tr>`;
+        }).join('');
+        hmWrap.innerHTML = `<table class="w-full text-xs"><thead><tr class="bg-slate-100 dark:bg-slate-950 text-slate-600 dark:text-slate-400"><th class="p-2 text-left">GPU 型號</th>${header}</tr></thead><tbody>${body}</tbody></table>`;
+      }
+
+      // 4. Platform Comparison
+      const pBody = document.getElementById('ac-platform-body');
+      if (pBody) {
+        pBody.innerHTML = (d.platform_comparison || []).map(p => {
+          const pills = (p.quotes || []).length
+            ? p.quotes.map(q => `<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 mr-1.5 mb-1"><b>${q.source}</b> <span class="text-slate-500">(${q.contract_type} · ${q.region})</span> <span class="font-mono font-bold text-cyan-700 dark:text-cyan-300">$${Number(q.price).toFixed(2)}</span></span>`).join('')
+            : '<span class="text-slate-400">無公開報價</span>';
+          return `<tr>
+            <td class="p-2.5 font-semibold whitespace-nowrap text-slate-900 dark:text-white">${p.gpu_model}</td>
+            <td class="p-2.5">${pills}</td>
+            <td class="p-2.5 text-right font-mono">${p.min_price !== null ? '$' + Number(p.min_price).toFixed(2) : 'N/A'}</td>
+            <td class="p-2.5 text-right font-mono">${p.max_price !== null ? '$' + Number(p.max_price).toFixed(2) : 'N/A'}</td>
+            <td class="p-2.5 text-right font-mono">${p.spread_pct !== null ? p.spread_pct + '%' : 'N/A'}</td>
+          </tr>`;
+        }).join('');
+      }
+
+      // 5. Supply & Demand
+      const sBody = document.getElementById('ac-supply-body');
+      if (sBody) {
+        const fmtP = v => v !== null && v !== undefined ? '$' + Number(v).toFixed(2) : '<span class="text-slate-400">N/A</span>';
+        sBody.innerHTML = (d.supply_demand || []).map(s => `<tr>
+          <td class="p-2.5 font-semibold whitespace-nowrap text-slate-900 dark:text-white">${s.gpu_model}</td>
+          <td class="p-2.5 text-right tabular-nums">${s.available_gpus !== null && s.available_gpus !== undefined ? s.available_gpus : '<span class="text-slate-400">N/A</span>'}</td>
+          <td class="p-2.5 text-right tabular-nums">${s.utilization_pct !== null && s.utilization_pct !== undefined ? s.utilization_pct + '%' : '<span class="text-slate-400">N/A</span>'}</td>
+          <td class="p-2.5 text-right font-mono">${fmtP(s.spot_price)}</td>
+          <td class="p-2.5 text-right font-mono">${fmtP(s.on_demand_price)}</td>
+          <td class="p-2.5 text-right font-mono">${fmtP(s.long_term_price)}</td>
+          <td class="p-2.5 text-right text-slate-400">${s.lead_time_weeks ?? 'N/A'}</td>
+          <td class="p-2.5 text-right font-mono">${fmtP(s.secondary_market_price)}</td>
+        </tr>`).join('');
+      }
+
+      // Alerts & Threshold Settings
+      const setWrap = document.getElementById('ac-alert-settings');
+      let userThresh = {};
+      try { userThresh = JSON.parse(localStorage.getItem('ac_alert_thresholds') || '{}'); } catch (e) {}
+      if (setWrap) {
+        setWrap.innerHTML = (d.alert_settings || []).map(s => {
+          const val = userThresh[s.key] !== undefined ? userThresh[s.key] : s.value;
+          return `<label class="p-2.5 rounded-lg bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 space-y-1 block">
+            <span class="text-[11px] text-slate-600 dark:text-slate-400 block">${s.label}</span>
+            <input type="number" step="0.5" data-ac-thresh="${s.key}" value="${val}" class="w-full rounded border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-2 py-1 font-mono text-xs" />
+          </label>`;
+        }).join('');
+        setWrap.querySelectorAll('input[data-ac-thresh]').forEach(inp => {
+          inp.addEventListener('change', () => {
+            userThresh[inp.dataset.acThresh] = Number(inp.value);
+            try { localStorage.setItem('ac_alert_thresholds', JSON.stringify(userThresh)); } catch (e) {}
+            showToast('已更新自訂警報門檻');
+          });
+        });
+      }
+
+      const alWrap = document.getElementById('ac-alerts-list');
+      if (alWrap) {
+        const alerts = d.alerts || [];
+        alWrap.innerHTML = alerts.length
+          ? alerts.map(a => `<div class="p-2.5 rounded-lg border ${a.severity === 'critical' || a.severity === 'high' ? 'bg-rose-500/10 border-rose-500/30 text-rose-700 dark:text-rose-300' : 'bg-amber-500/10 border-amber-500/30 text-amber-700 dark:text-amber-300'} flex items-center justify-between gap-2">
+              <span><b>[${a.severity.toUpperCase()}]</b> ${a.message}</span>
+              <span class="font-mono text-[11px] opacity-80 shrink-0">${a.alert_date}</span>
+            </div>`).join('')
+          : '<div class="p-3 rounded-lg bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-slate-500 dark:text-slate-400">目前無觸發警報；系統已啟動 5 項價格、均線、跨市場同步降價與出租率下滑自動偵測。</div>';
+      }
     }
 
     function renderAiComputeChart() {
