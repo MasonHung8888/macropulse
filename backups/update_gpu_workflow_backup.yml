@@ -1,0 +1,88 @@
+name: Update Macro & Market Data
+on:
+  schedule:
+    - cron: '30 22 * * *'          # 台灣時間 06:30 (美股收盤結算必跑一次)
+    - cron: '30 23 * * *'          # 台灣時間 07:30 (美國債市戰情室每日自動更新)
+    - cron: '17 1,4,7,10,13,15,17,19,21 * * *' # 台北時間白天每 3 小時 + 美股盤中夜間 (23:17, 01:17, 03:17, 05:17)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: macro-data-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      PYTHONUNBUFFERED: '1'
+      FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+          cache: pip
+      - name: Install dependencies
+        run: pip install --disable-pip-version-check -r requirements.txt
+      - name: Update macro and market data
+        id: macro
+        continue-on-error: true
+        timeout-minutes: 25
+        run: python update_macro_data.py
+      - name: Update Taiwan market data
+        id: taiwan
+        continue-on-error: true
+        timeout-minutes: 12
+        run: python update_tw_bottom_data.py
+      - name: Update technology earnings data
+        id: earnings
+        continue-on-error: true
+        timeout-minutes: 8
+        run: python update_tech_earnings.py
+      - name: Update US bond war room data
+        id: bondwar
+        continue-on-error: true
+        timeout-minutes: 8
+        run: python update_bond_war_room.py
+      - name: Audit production data integrity
+        id: audit
+        run: |
+          python audit_data_integrity.py
+          python test_full_regression.py
+      - name: Send 07:30 morning brief (if secrets configured)
+        if: steps.audit.outcome == 'success' && (github.event.schedule == '30 23 * * *' || github.event_name == 'workflow_dispatch')
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: python send_morning_brief.py
+      - name: Commit updated JSON
+        if: always() && steps.audit.outcome == 'success'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add macro_live_data.json tw_bottom_data.json tw_bottom_prev.json tech_earnings_data.json bond_war_room_data.json bond_war_room_archive.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: auto-update macro, taiwan bottom and tech earnings data"
+            git pull --rebase origin main
+            git push
+          fi
+      - name: Verify all data pipelines
+        if: always()
+        env:
+          MACRO_RESULT: ${{ steps.macro.outcome }}
+          TAIWAN_RESULT: ${{ steps.taiwan.outcome }}
+          EARNINGS_RESULT: ${{ steps.earnings.outcome }}
+          BONDWAR_RESULT: ${{ steps.bondwar.outcome }}
+          AUDIT_RESULT: ${{ steps.audit.outcome }}
+        run: |
+          echo "macro=$MACRO_RESULT taiwan=$TAIWAN_RESULT earnings=$EARNINGS_RESULT bondwar=$BONDWAR_RESULT audit=$AUDIT_RESULT"
+          test "$MACRO_RESULT" = success
+          test "$TAIWAN_RESULT" = success
+          test "$EARNINGS_RESULT" = success
+          test "$BONDWAR_RESULT" = success
+          test "$AUDIT_RESULT" = success

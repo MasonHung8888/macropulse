@@ -28,6 +28,11 @@ jobs:
           cache: pip
       - name: Install dependencies
         run: pip install --disable-pip-version-check -r requirements.txt
+      - name: Update AI compute GPU pricing data
+        id: aicompute
+        continue-on-error: true
+        timeout-minutes: 8
+        run: python update_ai_compute.py
       - name: Update macro and market data
         id: macro
         continue-on-error: true
@@ -65,7 +70,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add macro_live_data.json tw_bottom_data.json tw_bottom_prev.json tech_earnings_data.json bond_war_room_data.json bond_war_room_archive.json
+          git add macro_live_data.json tw_bottom_data.json tw_bottom_prev.json tech_earnings_data.json bond_war_room_data.json bond_war_room_archive.json ai_compute_data.json data/ai_compute.db
           if ! git diff --staged --quiet; then
             git commit -m "chore: auto-update macro, taiwan bottom and tech earnings data"
             git pull --rebase origin main
@@ -78,11 +83,13 @@ jobs:
           TAIWAN_RESULT: ${{ steps.taiwan.outcome }}
           EARNINGS_RESULT: ${{ steps.earnings.outcome }}
           BONDWAR_RESULT: ${{ steps.bondwar.outcome }}
+          AICOMPUTE_RESULT: ${{ steps.aicompute.outcome }}
           AUDIT_RESULT: ${{ steps.audit.outcome }}
         run: |
-          echo "macro=$MACRO_RESULT taiwan=$TAIWAN_RESULT earnings=$EARNINGS_RESULT bondwar=$BONDWAR_RESULT audit=$AUDIT_RESULT"
+          echo "macro=$MACRO_RESULT taiwan=$TAIWAN_RESULT earnings=$EARNINGS_RESULT bondwar=$BONDWAR_RESULT aicompute=$AICOMPUTE_RESULT audit=$AUDIT_RESULT"
           test "$MACRO_RESULT" = success
           test "$TAIWAN_RESULT" = success
           test "$EARNINGS_RESULT" = success
           test "$BONDWAR_RESULT" = success
+          test "$AICOMPUTE_RESULT" = success
           test "$AUDIT_RESULT" = success
