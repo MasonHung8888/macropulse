@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-02T16:36:01Z",
+  "updated_at": "2026-12-02T17:42:25Z",
   "as_of": "2026-11-30",
   "summary": {
-    "stress_score": 51.4,
+    "stress_score": 51.3,
     "regime": "挑客戶（信用分層、只針對弱借款人收費）",
     "regime_key": "selective_credit",
     "conclusion": "壓力分數 51/100：銀行準備金與 SOFR-IORB 仍屬平穩，但高收益／CCC 級高風險借款人融資成本偏高，屬於信用分層而非系統性危機。",
@@ -60,12 +60,12 @@
       {
         "key": "move_index",
         "label": "MOVE 美債波動指數",
-        "value": 91.44,
+        "value": 91.34,
         "unit": "",
-        "score": 29.9,
+        "score": 29.7,
         "weight": 0.12,
         "status": "平穩",
-        "note": "MOVE 指數報 91.4，公債市場波動維持溫和。"
+        "note": "MOVE 指數報 91.3，公債市場波動維持溫和。"
       },
       {
         "key": "us10y_mom",
@@ -1213,7 +1213,7 @@
       "coupon": 4.8,
       "currency": "USD",
       "identifier": "68389XDK8",
-      "market_price": 83.65,
+      "market_price": 83.59,
       "market_yield": 8.34,
       "spread_bps": 350,
       "quote_date": "2026-12-02",
@@ -1243,7 +1243,7 @@
           "date": "2026-12-02",
           "ytm": 8.34,
           "spread_bps": 350,
-          "price": 83.65
+          "price": 83.59
         }
       ],
       "source_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312525220445/d31817dex41.htm"
@@ -1254,7 +1254,7 @@
       "coupon": 5.35,
       "currency": "USD",
       "identifier": "84615QAA1",
-      "market_price": 92.01,
+      "market_price": 92.22,
       "market_yield": 7.37,
       "spread_bps": 261,
       "quote_date": "2026-12-02",
@@ -1284,7 +1284,7 @@
           "date": "2026-12-02",
           "ytm": 7.37,
           "spread_bps": 261,
-          "price": 92.01
+          "price": 92.22
         }
       ],
       "source_url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-Announces-Pricing-of-25-Billion-Inaugural-Bond-Issuance-2026-33VwNgsx3O/default.aspx"
@@ -1330,7 +1330,7 @@
       "coupon": 5.15,
       "currency": "USD",
       "identifier": "11135FBY6",
-      "market_price": 96.51,
+      "market_price": 96.56,
       "market_yield": 5.88,
       "spread_bps": 112,
       "quote_date": "2026-12-02",
@@ -1360,7 +1360,7 @@
           "date": "2026-12-02",
           "ytm": 5.88,
           "spread_bps": 112,
-          "price": 96.51
+          "price": 96.56
         }
       ],
       "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000114036124033072/ny20032136x6_ex4-2.htm"
@@ -1406,7 +1406,7 @@
       "coupon": 4.5,
       "currency": "USD",
       "identifier": "67066GAR5",
-      "market_price": 95.55,
+      "market_price": 95.56,
       "market_yield": 5.63,
       "spread_bps": 87,
       "quote_date": "2026-12-02",
@@ -1436,7 +1436,7 @@
           "date": "2026-12-02",
           "ytm": 5.63,
           "spread_bps": 87,
-          "price": 95.55
+          "price": 95.56
         }
       ],
       "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000119312526275783/d48176dex42.htm"
@@ -1482,7 +1482,7 @@
       "coupon": 4.55,
       "currency": "USD",
       "identifier": "30303MAF9",
-      "market_price": 95.91,
+      "market_price": 95.66,
       "market_yield": 5.56,
       "spread_bps": 80,
       "quote_date": "2026-12-02",
@@ -1512,7 +1512,7 @@
           "date": "2026-12-02",
           "ytm": 5.56,
           "spread_bps": 80,
-          "price": 95.91
+          "price": 95.66
         }
       ],
       "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526201738/d109954d424b2.htm"
@@ -1599,7 +1599,7 @@
       "coupon": 4.875,
       "currency": "USD",
       "identifier": "02079KCQ8",
-      "market_price": 97.77,
+      "market_price": 97.81,
       "market_yield": 5.41,
       "spread_bps": 65,
       "quote_date": "2026-12-02",
@@ -1629,7 +1629,7 @@
           "date": "2026-12-02",
           "ytm": 5.41,
           "spread_bps": 65,
-          "price": 97.77
+          "price": 97.81
         }
       ],
       "source_url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526342390/d171253dex46.htm"
@@ -1640,7 +1640,7 @@
       "coupon": 5.2,
       "currency": "USD",
       "identifier": "594918DB7",
-      "market_price": 99.83,
+      "market_price": 99.82,
       "market_yield": 5.2,
       "spread_bps": 44,
       "quote_date": "2026-12-02",
@@ -1670,7 +1670,7 @@
           "date": "2026-12-02",
           "ytm": 5.2,
           "spread_bps": 44,
-          "price": 99.83
+          "price": 99.82
         }
       ],
       "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526442618/d150456d424b2.htm"
@@ -1728,9 +1728,9 @@
     "sp500": {
       "label": "S&P 500",
       "symbol": "^GSPC",
-      "latest": 7402.79,
-      "d1_pct": -0.02,
-      "chg_30d_pct": -4.02,
+      "latest": 7419.45,
+      "d1_pct": 0.21,
+      "chg_30d_pct": -3.8,
       "as_of": "2026-12-02",
       "labels": [
         "2026-07-28",
@@ -1914,16 +1914,16 @@
         7297.49,
         7344.73,
         7404.2,
-        7402.79
+        7419.45
       ],
       "source": "Yahoo Finance"
     },
     "nasdaq": {
       "label": "Nasdaq",
       "symbol": "^IXIC",
-      "latest": 24618.43,
-      "d1_pct": -0.73,
-      "chg_30d_pct": -6.84,
+      "latest": 24731.72,
+      "d1_pct": -0.28,
+      "chg_30d_pct": -6.41,
       "as_of": "2026-12-02",
       "labels": [
         "2026-07-28",
@@ -2107,16 +2107,16 @@
         24129.5,
         24479.21,
         24800.05,
-        24618.43
+        24731.72
       ],
       "source": "Yahoo Finance"
     },
     "sox": {
       "label": "費城半導體",
       "symbol": "^SOX",
-      "latest": 9623.49,
-      "d1_pct": -2.63,
-      "chg_30d_pct": -14.71,
+      "latest": 9721.62,
+      "d1_pct": -1.63,
+      "chg_30d_pct": -13.84,
       "as_of": "2026-12-02",
       "labels": [
         "2026-07-28",
@@ -2300,16 +2300,16 @@
         9186.71,
         9438.71,
         9883.19,
-        9623.49
+        9721.62
       ],
       "source": "Yahoo Finance"
     },
     "vix": {
       "label": "VIX 股市波動",
       "symbol": "^VIX",
-      "latest": 18.79,
-      "d1_pct": -2.44,
-      "chg_30d_pct": 12.65,
+      "latest": 18.61,
+      "d1_pct": -3.37,
+      "chg_30d_pct": 11.57,
       "as_of": "2026-12-02",
       "labels": [
         "2026-07-30",
@@ -2493,16 +2493,16 @@
         23.81,
         21.96,
         19.26,
-        18.79
+        18.61
       ],
       "source": "Yahoo Finance"
     },
     "move": {
       "label": "MOVE 債市波動",
       "symbol": "^MOVE",
-      "latest": 91.44,
-      "d1_pct": 0.98,
-      "chg_30d_pct": -9.73,
+      "latest": 91.34,
+      "d1_pct": 0.87,
+      "chg_30d_pct": -9.83,
       "as_of": "2026-12-02",
       "labels": [
         "2026-07-24",
@@ -2686,7 +2686,7 @@
         95.3,
         94.37,
         90.55,
-        91.44
+        91.34
       ],
       "source": "Yahoo Finance"
     },
@@ -2715,9 +2715,9 @@
     "cross_ratios": [
       {
         "name": "HYG / IEF 信用風險偏好",
-        "latest": 0.843,
-        "d1_pct": 0.14,
-        "chg_30d_pct": 0.37,
+        "latest": 0.844,
+        "d1_pct": 0.18,
+        "chg_30d_pct": 0.4,
         "as_of": "2026-12-02",
         "labels": [
           "2026-07-28",
@@ -2901,15 +2901,15 @@
           0.8358,
           0.8362,
           0.8422,
-          0.8434
+          0.8437
         ],
         "desc": "上升代表資金追逐高收益債（Risk-On），下降代表信用避險"
       },
       {
         "name": "銅金比 (×1000)",
-        "latest": 1.537,
-        "d1_pct": 1.37,
-        "chg_30d_pct": -6.71,
+        "latest": 1.538,
+        "d1_pct": 1.46,
+        "chg_30d_pct": -6.63,
         "as_of": "2026-12-02",
         "labels": [
           "2026-07-28",
@@ -3093,15 +3093,15 @@
           1.5167,
           1.4894,
           1.5161,
-          1.5369
+          1.5383
         ],
         "desc": "實體經濟景氣與工業需求溫度計，同步領先長端美債殖利率"
       },
       {
         "name": "TLT / SPY 股債輪動比",
         "latest": 0.108,
-        "d1_pct": 0.0,
-        "chg_30d_pct": -0.55,
+        "d1_pct": -0.19,
+        "chg_30d_pct": -0.74,
         "as_of": "2026-12-02",
         "labels": [
           "2026-07-28",
@@ -3285,7 +3285,7 @@
           0.1116,
           0.1112,
           0.1081,
-          0.1081
+          0.1079
         ],
         "desc": "上升代表長債跑贏美股（防禦避險），下降代表風險資產領漲"
       }
@@ -3455,9 +3455,9 @@
       "auto_classified": true
     },
     {
-      "title": "The Fed Isn't Coming To Save Us This Time - Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcU9JaEFlY1hpeFRjM1E1a3RfRzN2RHJMVk1XallyRG1FeEFid0QxcXFVd3QzcF90WWNfMms0QnA2dEVRUy02Vk91WWdoTTVrWHh6WkpvT2I2bnlQQ2NlazVMa19Uc18zck81clY1bWhoSWVJQ2J5WmpsUzN2LWtQZGUyQV9ldlpu?oc=5",
-      "published_at": "Tue, 01 Dec 2026 14:15:00 GMT",
+      "title": "Hartford Sustainable Municipal Bond Fund Q3 2026 Commentary - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMkozVzg0TEMzUEpIdjU1NkNkaDdJQWFkR0FZYi1NdERfc3dvczVPM3FwUVFmZVY0Y05KVU1lRWxpVDdELU1fQ3pKSlVjSmhoM2IybnhBQ0J3cmF1VEpfV2FYZTlkdndFdFRDenFQVWJaQnd5OW5KQm53XzJLRmJTZmwydmJxYWZlcWJwNGh0VHZKeHM0X290Z0pYT3VRN3BpMWc?oc=5",
+      "published_at": "Mon, 30 Nov 2026 14:00:00 GMT",
       "source": "Seeking Alpha",
       "sentiment": "中性",
       "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",

@@ -178,7 +178,7 @@
         "date": "2026-12-02",
         "ytm": 8.34,
         "spread_bps": 350,
-        "price": 83.65
+        "price": 83.59
       }
     ],
     "SpaceX": [
@@ -204,7 +204,7 @@
         "date": "2026-12-02",
         "ytm": 7.37,
         "spread_bps": 261,
-        "price": 92.01
+        "price": 92.22
       }
     ],
     "Broadcom": [
@@ -230,7 +230,7 @@
         "date": "2026-12-02",
         "ytm": 5.88,
         "spread_bps": 112,
-        "price": 96.51
+        "price": 96.56
       }
     ],
     "NVIDIA": [
@@ -256,7 +256,7 @@
         "date": "2026-12-02",
         "ytm": 5.63,
         "spread_bps": 87,
-        "price": 95.55
+        "price": 95.56
       }
     ],
     "Meta": [
@@ -282,7 +282,7 @@
         "date": "2026-12-02",
         "ytm": 5.56,
         "spread_bps": 80,
-        "price": 95.91
+        "price": 95.66
       }
     ],
     "Alphabet": [
@@ -308,7 +308,7 @@
         "date": "2026-12-02",
         "ytm": 5.41,
         "spread_bps": 65,
-        "price": 97.77
+        "price": 97.81
       }
     ],
     "Microsoft": [
@@ -334,7 +334,7 @@
         "date": "2026-12-02",
         "ytm": 5.2,
         "spread_bps": 44,
-        "price": 99.83
+        "price": 99.82
       }
     ],
     "Amazon": [
