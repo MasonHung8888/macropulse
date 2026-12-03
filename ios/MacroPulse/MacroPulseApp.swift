@@ -1,5 +1,6 @@
 import SwiftUI
 import WebKit
+import Charts
 
 @main
 struct MacroPulseApp: App {
@@ -17,6 +18,8 @@ struct MacroPulseApp: App {
                 WebsiteView()
                     .tabItem { Label("完整網站", systemImage: "globe") }
             }
+            .tint(.cyan)
+            .preferredColorScheme(.dark)
             .task { await store.refresh() }
         }
     }
@@ -86,8 +89,18 @@ final class MarketStore: ObservableObject {
         }
         let marketDate = String(format: "%04d-%@-%@", rocYear + 1911,
                                 String(rawDate.dropFirst(3).prefix(2)), String(rawDate.suffix(2)))
+        let history: [[String: Any]] = rows.compactMap { row in
+            guard let raw = row["Date"], raw.count == 7,
+                  let year = Int(raw.prefix(3)),
+                  let value = Double(row["TAIEX"] ?? ""), value > 0 else { return nil }
+            let date = String(format: "%04d-%@-%@", year + 1911,
+                              String(raw.dropFirst(3).prefix(2)), String(raw.suffix(2)))
+            return ["date": date, "close": value]
+        }
         return ["indices": ["twse": ["taiex": ["close": close]]],
-                "market_date": marketDate, "source": "TWSE FMTQIK"]
+                "market_date": marketDate, "history": history,
+                "change": Double(latest["Change"] ?? "") ?? 0,
+                "source": "TWSE FMTQIK", "fetched_at": ISO8601DateFormatter().string(from: Date())]
     }
 
     private func fetchAzureGPU() async throws -> [String: Any] {
@@ -165,19 +178,35 @@ final class MarketStore: ObservableObject {
 struct DataCard: View {
     let quote: Quote
     var body: some View {
-        VStack(alignment: .leading, spacing: 7) {
+        VStack(alignment: .leading, spacing: 10) {
             HStack {
                 Text(quote.title).font(.headline)
                 Spacer()
-                Text(quote.status).font(.caption).foregroundStyle(quote.status == "近期快照" ? .green : .orange)
+                Text(quote.status).font(.caption)
+                    .foregroundStyle(quote.status == "資料不足" ? .orange : .cyan)
             }
-            Text(quote.value).font(.title2.bold()).monospacedDigit()
+            Text(quote.value).font(.system(size: 30, weight: .bold, design: .rounded))
+                .foregroundStyle(.cyan).monospacedDigit()
             Text(quote.source).font(.caption).foregroundStyle(.secondary)
             Text("觀測 \(quote.observed)").font(.caption2).foregroundStyle(.secondary)
         }
         .frame(maxWidth: .infinity, alignment: .leading)
         .padding()
-        .background(.regularMaterial, in: RoundedRectangle(cornerRadius: 16))
+        .background(Color(red: 0.08, green: 0.13, blue: 0.22),
+                    in: RoundedRectangle(cornerRadius: 20))
+        .overlay(RoundedRectangle(cornerRadius: 20)
+            .stroke(Color.cyan.opacity(0.18), lineWidth: 1))
+    }
+}
+
+struct SectionHeading: View {
+    let title: String
+    let subtitle: String
+    var body: some View {
+        VStack(alignment: .leading, spacing: 4) {
+            Text(title).font(.title2.bold())
+            Text(subtitle).font(.subheadline).foregroundStyle(.secondary)
+        }.frame(maxWidth: .infinity, alignment: .leading)
     }
 }
 
@@ -187,21 +216,40 @@ struct DashboardView: View {
         NavigationStack {
             ScrollView {
                 VStack(alignment: .leading, spacing: 14) {
+                    SectionHeading(title: "市場觀測", subtitle: "手機直接向官方來源擷取")
                     if !store.errors.isEmpty {
                         ForEach(store.errors, id: \.self) { Text($0).foregroundStyle(.orange).font(.caption) }
                     }
+                    let indexValue = MarketStore.field(store.taiwan, "indices.twse.taiex.close")
+                    DataCard(quote: Quote(id: "taiex", title: "台股加權指數",
+                                          value: MarketStore.text(indexValue),
+                                          source: "臺灣證券交易所 · 每日收盤",
+                                          observed: MarketStore.text(store.taiwan["market_date"]),
+                                          status: "交易日快照"))
                     DataCard(quote: Quote(id: "gdp", title: "美國名目 GDP",
                                           value: "\(MarketStore.text(store.macro["gdp_trillion"])) 兆美元",
                                           source: "世界銀行 NY.GDP.MKTP.CD · 年資料",
                                           observed: MarketStore.text(store.macro["observation_year"]),
                                           status: "官方年度統計"))
-                    Text("資料由手機直接向世界銀行取得。觀測年度與手機抓取時間分開顯示。")
+                    Text("觀測日期、發布頻率與手機抓取時間分開呈現，避免把年度 GDP 當成即時數據。")
                         .font(.footnote).foregroundStyle(.secondary)
                     Text("手機抓取 \(MarketStore.text(store.macro["fetched_at"]))")
                         .font(.caption).foregroundStyle(.secondary)
+                    SectionHeading(title: "算力成本", subtitle: "Azure 官方零售價格 · eastus")
+                    let cards = store.gpu["gpu_cards"] as? [[String: Any]] ?? []
+                    ForEach(cards.prefix(2).indices, id: \.self) { index in
+                        let item = cards[index]
+                        DataCard(quote: Quote(id: "gpu-\(index)",
+                                              title: MarketStore.text(item["gpu_model"]),
+                                              value: "$\(MarketStore.text(item["latest_price"])) / GPU 小時",
+                                              source: MarketStore.text(item["source"]),
+                                              observed: MarketStore.text(item["quote_time"]),
+                                              status: "官方零售定價"))
+                    }
                 }.padding()
             }
             .navigationTitle("MacroPulse")
+            .background(Color(red: 0.035, green: 0.07, blue: 0.13))
             .toolbar { Button("更新") { Task { await store.refresh() } }.disabled(store.loading) }
             .overlay { if store.loading && store.macro.isEmpty { ProgressView() } }
         }
@@ -214,6 +262,7 @@ struct TaiwanView: View {
         NavigationStack {
             ScrollView {
                 VStack(spacing: 12) {
+                    SectionHeading(title: "加權指數", subtitle: "證交所每日市場成交資訊")
                     let value = MarketStore.field(store.taiwan, "indices.twse.taiex.close")
                     DataCard(quote: Quote(id: "taiex", title: "台股加權指數",
                                           value: MarketStore.text(value), source: "台灣市場最新可用交易日收盤價",
@@ -221,8 +270,25 @@ struct TaiwanView: View {
                                           status: value == nil || value is NSNull ? "資料不足" : "交易日快照"))
                     Text("來源：TWSE FMTQIK · 每日市場成交資訊")
                         .font(.footnote).frame(maxWidth: .infinity, alignment: .leading)
+                    let history = store.taiwan["history"] as? [[String: Any]] ?? []
+                    if history.count > 1 {
+                        SectionHeading(title: "本月走勢", subtitle: "實際交易日收盤價")
+                        Chart(history.indices, id: \.self) { index in
+                            LineMark(x: .value("日期", index),
+                                     y: .value("指數", history[index]["close"] as? Double ?? 0))
+                                .foregroundStyle(.blue)
+                                .interpolationMethod(.catmullRom)
+                        }
+                        .frame(height: 220)
+                        .padding()
+                        .background(Color(red: 0.08, green: 0.13, blue: 0.22),
+                                    in: RoundedRectangle(cornerRadius: 20))
+                    }
+                    Text("今日變動 \(MarketStore.text(store.taiwan["change"])) 點 · 於 \(MarketStore.text(store.taiwan["fetched_at"])) 擷取")
+                        .font(.caption).foregroundStyle(.secondary)
                 }.padding()
             }.navigationTitle("台股")
+                .background(Color(red: 0.035, green: 0.07, blue: 0.13))
         }
     }
 }
@@ -233,6 +299,7 @@ struct GPUView: View {
         NavigationStack {
             ScrollView {
                 LazyVStack(spacing: 12) {
+                    SectionHeading(title: "GPU 租賃成本", subtitle: "雲端定價與機型比較")
                     Text("手機直接查詢 Azure 官方零售價格 API。單位 USD／GPU／小時，依 SKU 的 GPU 數換算。價格生效日與抓取時間不同。")
                         .font(.footnote).foregroundStyle(.secondary)
                     let cards = store.gpu["gpu_cards"] as? [[String: Any]] ?? []
@@ -246,8 +313,11 @@ struct GPUView: View {
                             observed: MarketStore.text(item["quote_time"]),
                             status: "官方零售定價"))
                     }
+                    Text("Azure 顯示整台虛擬機價格按 GPU 數換算的參考單價。實際最低租用單位與使用費用以 Azure 為準。")
+                        .font(.caption).foregroundStyle(.secondary)
                 }.padding()
             }.navigationTitle("GPU 報價")
+                .background(Color(red: 0.035, green: 0.07, blue: 0.13))
         }
     }
 }
