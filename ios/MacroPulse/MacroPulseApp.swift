@@ -106,11 +106,13 @@ final class MarketStore: ObservableObject {
             "Standard_ND96amsr_A100_v4": ("NVIDIA A100", 8),
             "Standard_ND96isr_MI300X_v5": ("AMD MI300X", 8)]
         let fetchedAt = ISO8601DateFormatter().string(from: Date())
-        let cards: [[String: Any]] = items.compactMap { item in
+        let candidates: [[String: Any]] = items.compactMap { item in
             guard let sku = item["armSkuName"] as? String,
                   let (model, count) = skuMap[sku],
                   let price = item["retailPrice"] as? NSNumber,
                   price.doubleValue > 0,
+                  item["currencyCode"] as? String == "USD",
+                  item["unitOfMeasure"] as? String == "1 Hour",
                   let product = item["productName"] as? String,
                   !product.contains("Windows"),
                   !(item["skuName"] as? String ?? "").contains("Spot") else { return nil }
@@ -119,6 +121,18 @@ final class MarketStore: ObservableObject {
                     "region": "eastus", "quote_time": item["effectiveStartDate"] as? String ?? "未提供",
                     "fetched_at": fetchedAt, "sku": sku,
                     "gpu_count": Int(count)]
+        }
+        var bestByModel: [String: [String: Any]] = [:]
+        for card in candidates {
+            guard let model = card["gpu_model"] as? String,
+                  let price = card["latest_price"] as? Double else { continue }
+            if let previous = bestByModel[model],
+               let previousPrice = previous["latest_price"] as? Double,
+               previousPrice <= price { continue }
+            bestByModel[model] = card
+        }
+        let cards = bestByModel.values.sorted {
+            ($0["gpu_model"] as? String ?? "") < ($1["gpu_model"] as? String ?? "")
         }
         guard !cards.isEmpty else { throw URLError(.cannotParseResponse) }
         return ["gpu_cards": cards, "updated_at": fetchedAt]
