@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T21:41:38Z",
+  "updated_at": "2026-12-03T22:14:12Z",
   "as_of": "2026-12-02",
   "summary": {
     "stress_score": 52.7,
@@ -148,8 +148,8 @@
         5.19
       ]
     },
-    "spread_2s10s": 0.21,
-    "spread_2s10s_bps": 21,
+    "spread_2s10s": 0.22,
+    "spread_2s10s_bps": 22,
     "is_inverted": false,
     "history": {
       "labels": [
@@ -1225,7 +1225,7 @@
       "coupon": 4.8,
       "currency": "USD",
       "identifier": "68389XDK8",
-      "market_price": 83.37,
+      "market_price": 83.7,
       "market_yield": 8.41,
       "spread_bps": 342,
       "quote_date": "2026-12-03",
@@ -1261,7 +1261,7 @@
           "date": "2026-12-03",
           "ytm": 8.41,
           "spread_bps": 342,
-          "price": 83.37
+          "price": 83.7
         }
       ],
       "source_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312525220445/d31817dex41.htm"
@@ -1272,7 +1272,7 @@
       "coupon": 5.35,
       "currency": "USD",
       "identifier": "84615QAA1",
-      "market_price": 92.48,
+      "market_price": 92.34,
       "market_yield": 7.37,
       "spread_bps": 246,
       "quote_date": "2026-12-03",
@@ -1308,7 +1308,7 @@
           "date": "2026-12-03",
           "ytm": 7.37,
           "spread_bps": 246,
-          "price": 92.48
+          "price": 92.34
         }
       ],
       "source_url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-Announces-Pricing-of-25-Billion-Inaugural-Bond-Issuance-2026-33VwNgsx3O/default.aspx"
@@ -1319,7 +1319,7 @@
       "coupon": 5.875,
       "currency": "USD",
       "identifier": "595112CB7",
-      "market_price": 99.43,
+      "market_price": 99.34,
       "market_yield": 5.91,
       "spread_bps": 92,
       "quote_date": "2026-12-03",
@@ -1349,7 +1349,7 @@
           "date": "2026-12-03",
           "ytm": 5.91,
           "spread_bps": 92,
-          "price": 99.43
+          "price": 99.34
         }
       ],
       "source_url": "https://markets.businessinsider.com/bonds/micron_technology_incdl-notes_202323-33-bond-2033-us595112cb74"
@@ -1360,7 +1360,7 @@
       "coupon": 5.15,
       "currency": "USD",
       "identifier": "11135FBY6",
-      "market_price": 97.0,
+      "market_price": 96.93,
       "market_yield": 5.88,
       "spread_bps": 97,
       "quote_date": "2026-12-03",
@@ -1396,7 +1396,7 @@
           "date": "2026-12-03",
           "ytm": 5.88,
           "spread_bps": 97,
-          "price": 97.0
+          "price": 96.93
         }
       ],
       "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000114036124033072/ny20032136x6_ex4-2.htm"
@@ -1407,7 +1407,7 @@
       "coupon": 4.5,
       "currency": "USD",
       "identifier": "24703DBS9",
-      "market_price": 95.26,
+      "market_price": 95.19,
       "market_yield": 5.81,
       "spread_bps": 90,
       "quote_date": "2026-12-03",
@@ -1437,7 +1437,7 @@
           "date": "2026-12-03",
           "ytm": 5.81,
           "spread_bps": 90,
-          "price": 95.26
+          "price": 95.19
         }
       ],
       "source_url": "https://markets.businessinsider.com/bonds/dell_intern_llc-bond-2031-us24703dbs99"
@@ -1448,7 +1448,7 @@
       "coupon": 4.5,
       "currency": "USD",
       "identifier": "67066GAR5",
-      "market_price": 95.48,
+      "market_price": 95.53,
       "market_yield": 5.64,
       "spread_bps": 73,
       "quote_date": "2026-12-03",
@@ -1484,7 +1484,7 @@
           "date": "2026-12-03",
           "ytm": 5.64,
           "spread_bps": 73,
-          "price": 95.48
+          "price": 95.53
         }
       ],
       "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000119312526275783/d48176dex42.htm"
@@ -1495,7 +1495,7 @@
       "coupon": 4.393,
       "currency": "USD",
       "identifier": "007903BF3",
-      "market_price": 92.14,
+      "market_price": 92.2,
       "market_yield": 5.61,
       "spread_bps": 62,
       "quote_date": "2026-12-03",
@@ -1525,7 +1525,7 @@
           "date": "2026-12-03",
           "ytm": 5.61,
           "spread_bps": 62,
-          "price": 92.14
+          "price": 92.2
         }
       ],
       "source_url": "https://markets.businessinsider.com/bonds/advanced_micro_devices_incdl-notes_202222-32-Bond-2032-us007903bf39"
@@ -1536,7 +1536,7 @@
       "coupon": 4.55,
       "currency": "USD",
       "identifier": "30303MAF9",
-      "market_price": 95.93,
+      "market_price": 96.04,
       "market_yield": 5.58,
       "spread_bps": 67,
       "quote_date": "2026-12-03",
@@ -1572,7 +1572,7 @@
           "date": "2026-12-03",
           "ytm": 5.58,
           "spread_bps": 67,
-          "price": 95.93
+          "price": 96.04
         }
       ],
       "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526201738/d109954d424b2.htm"
@@ -1583,7 +1583,7 @@
       "coupon": 4.8,
       "currency": "USD",
       "identifier": "023135EC6",
-      "market_price": 96.96,
+      "market_price": 97.09,
       "market_yield": 5.53,
       "spread_bps": 62,
       "quote_date": "2026-12-03",
@@ -1619,7 +1619,7 @@
           "date": "2026-12-03",
           "ytm": 5.53,
           "spread_bps": 62,
-          "price": 96.96
+          "price": 97.09
         }
       ],
       "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926081334/tm2619352d3_fwp.htm"
@@ -1630,7 +1630,7 @@
       "coupon": 2.5,
       "currency": "USD",
       "identifier": "872898AC5",
-      "market_price": 87.37,
+      "market_price": 87.38,
       "market_yield": 5.51,
       "spread_bps": 60,
       "quote_date": "2026-12-03",
@@ -1660,7 +1660,7 @@
           "date": "2026-12-03",
           "ytm": 5.51,
           "spread_bps": 60,
-          "price": 87.37
+          "price": 87.38
         }
       ],
       "source_url": "https://markets.businessinsider.com/bonds/tsmc_arizona_corp-bond-2031-us872898ac52"
@@ -1671,7 +1671,7 @@
       "coupon": 4.875,
       "currency": "USD",
       "identifier": "02079KCQ8",
-      "market_price": 97.75,
+      "market_price": 97.86,
       "market_yield": 5.42,
       "spread_bps": 51,
       "quote_date": "2026-12-03",
@@ -1707,7 +1707,7 @@
           "date": "2026-12-03",
           "ytm": 5.42,
           "spread_bps": 51,
-          "price": 97.75
+          "price": 97.86
         }
       ],
       "source_url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526342390/d171253dex46.htm"
@@ -1718,7 +1718,7 @@
       "coupon": 5.2,
       "currency": "USD",
       "identifier": "594918DB7",
-      "market_price": 99.79,
+      "market_price": 99.89,
       "market_yield": 5.21,
       "spread_bps": 30,
       "quote_date": "2026-12-03",
@@ -1754,7 +1754,7 @@
           "date": "2026-12-03",
           "ytm": 5.21,
           "spread_bps": 30,
-          "price": 99.79
+          "price": 99.89
         }
       ],
       "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526442618/d150456d424b2.htm"
@@ -2991,9 +2991,9 @@
       },
       {
         "name": "銅金比 (×1000)",
-        "latest": 1.512,
-        "d1_pct": -0.48,
-        "chg_30d_pct": -6.62,
+        "latest": 1.511,
+        "d1_pct": -0.53,
+        "chg_30d_pct": -6.67,
         "as_of": "2026-12-03",
         "labels": [
           "2026-07-29",
@@ -3177,7 +3177,7 @@
           1.4894,
           1.5161,
           1.5192,
-          1.5119
+          1.5111
         ],
         "desc": "實體經濟景氣與工業需求溫度計，同步領先長端美債殖利率"
       },
