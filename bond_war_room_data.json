@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-03T18:54:20Z",
-  "as_of": "2026-12-01",
+  "updated_at": "2026-12-03T21:41:38Z",
+  "as_of": "2026-12-02",
   "summary": {
-    "stress_score": 51.3,
+    "stress_score": 52.7,
     "regime": "挑客戶（信用分層、只針對弱借款人收費）",
     "regime_key": "selective_credit",
-    "conclusion": "壓力分數 51/100：銀行準備金與 SOFR-IORB 仍屬平穩，但高收益／CCC 級高風險借款人融資成本偏高，屬於信用分層而非系統性危機。",
+    "conclusion": "壓力分數 53/100：銀行準備金與 SOFR-IORB 仍屬平穩，但高收益／CCC 級高風險借款人融資成本偏高，屬於信用分層而非系統性危機。",
     "signals": [
       {
         "key": "ccc_yield",
@@ -50,72 +50,72 @@
       {
         "key": "fed_reserves",
         "label": "聯準會準備金餘額",
-        "value": 2.964,
+        "value": 2.905,
         "unit": " 兆$",
-        "score": 44.4,
+        "score": 49.6,
         "weight": 0.14,
         "status": "注意",
-        "note": "銀行準備金 $2.96 兆美元（30日 -0.1%），準備金水位安全。"
+        "note": "銀行準備金 $2.90 兆美元（30日 -6.2%），準備金水位安全。"
       },
       {
         "key": "move_index",
         "label": "MOVE 美債波動指數",
-        "value": 91.9,
+        "value": 92.72,
         "unit": "",
-        "score": 30.7,
+        "score": 32.2,
         "weight": 0.12,
         "status": "平穩",
-        "note": "MOVE 指數報 91.9，公債市場波動維持溫和。"
+        "note": "MOVE 指數報 92.7，公債市場波動維持溫和。"
       },
       {
         "key": "us10y_mom",
         "label": "10 年期殖利率 30 日動能",
-        "value": 8,
+        "value": 13,
         "unit": " bps",
-        "score": 33.8,
+        "score": 39.3,
         "weight": 0.1,
-        "status": "平穩",
-        "note": "10Y 美債近 30 日變動 +8 bps，長端殖利率走勢平穩。"
+        "status": "注意",
+        "note": "10Y 美債近 30 日變動 +13 bps，長端殖利率走勢平穩。"
       }
     ]
   },
   "yield_curve": {
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-02",
     "points": [
       {
         "tenor": "3M",
         "series_id": "DGS3MO",
-        "yield": 4.32,
-        "chg_30d_bps": 14,
-        "date": "2026-12-01"
+        "yield": 4.33,
+        "chg_30d_bps": 17,
+        "date": "2026-12-02"
       },
       {
         "tenor": "2Y",
         "series_id": "DGS2",
-        "yield": 4.84,
-        "chg_30d_bps": 23,
-        "date": "2026-12-01"
+        "yield": 4.86,
+        "chg_30d_bps": 30,
+        "date": "2026-12-02"
       },
       {
         "tenor": "5Y",
         "series_id": "DGS5",
-        "yield": 4.89,
-        "chg_30d_bps": 11,
-        "date": "2026-12-01"
+        "yield": 4.91,
+        "chg_30d_bps": 20,
+        "date": "2026-12-02"
       },
       {
         "tenor": "10Y",
         "series_id": "DGS10",
-        "yield": 5.06,
-        "chg_30d_bps": 8,
-        "date": "2026-12-01"
+        "yield": 5.07,
+        "chg_30d_bps": 13,
+        "date": "2026-12-02"
       },
       {
         "tenor": "30Y",
         "series_id": "DGS30",
-        "yield": 5.41,
-        "chg_30d_bps": 9,
-        "date": "2026-12-01"
+        "yield": 5.42,
+        "chg_30d_bps": 11,
+        "date": "2026-12-02"
       }
     ],
     "compare": {
@@ -127,25 +127,25 @@
         "30Y"
       ],
       "today": [
-        4.32,
-        4.84,
-        4.89,
-        5.06,
-        5.41
+        4.33,
+        4.86,
+        4.91,
+        5.07,
+        5.42
       ],
       "d30_ago": [
-        4.18,
-        4.61,
-        4.78,
-        4.98,
-        5.32
+        4.16,
+        4.56,
+        4.71,
+        4.94,
+        5.31
       ],
       "d90_ago": [
-        3.85,
-        4.19,
-        4.37,
-        4.66,
-        5.18
+        3.84,
+        4.2,
+        4.38,
+        4.67,
+        5.19
       ]
     },
     "spread_2s10s": 0.21,
@@ -153,7 +153,6 @@
     "is_inverted": false,
     "history": {
       "labels": [
-        "2026-07-23",
         "2026-07-24",
         "2026-07-27",
         "2026-07-28",
@@ -242,10 +241,10 @@
         "2026-11-25",
         "2026-11-27",
         "2026-11-30",
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-02"
       ],
       "dgs10": [
-        4.71,
         4.69,
         4.65,
         4.61,
@@ -334,10 +333,10 @@
         4.85,
         4.94,
         4.93,
-        5.06
+        5.06,
+        5.07
       ],
       "dgs2": [
-        4.37,
         4.33,
         4.31,
         4.26,
@@ -426,7 +425,8 @@
         4.61,
         4.69,
         4.74,
-        4.84
+        4.84,
+        4.86
       ]
     },
     "source": "FRED (DGS3MO, DGS2, DGS5, DGS10, DGS30, T10Y2Y)"
@@ -1111,17 +1111,17 @@
     "source": "ICE Data Indices via FRED"
   },
   "liquidity": {
-    "reserves_trillions": 2.964,
-    "reserves_chg_30d_pct": -0.11,
-    "reserves_date": "2026-11-25",
+    "reserves_trillions": 2.905,
+    "reserves_chg_30d_pct": -6.24,
+    "reserves_date": "2026-12-02",
     "sofr": 3.99,
     "iorb": 3.9,
     "sofr_iorb_bps": 9.0,
     "sofr_date": "2026-12-02",
-    "on_rrp_billions": 0.88,
-    "on_rrp_date": "2026-12-02",
-    "fed_assets_trillions": 6.732,
-    "fed_assets_date": "2026-11-25",
+    "on_rrp_billions": 0.94,
+    "on_rrp_date": "2026-12-03",
+    "fed_assets_trillions": 6.738,
+    "fed_assets_date": "2026-12-02",
     "source": "FRED (WRESBAL, SOFR, IORB, RRPONTSYD, WALCL)"
   },
   "ai_bonds": [
@@ -1133,7 +1133,7 @@
       "identifier": "21873SAG3",
       "market_price": 78.14,
       "market_yield": 16.91,
-      "spread_bps": 1202,
+      "spread_bps": 1200,
       "quote_date": "2026-12-03",
       "quote_source": "Markets Insider (FFMFO)",
       "quote_url": "https://markets.businessinsider.com/bonds/coreweave_incdl-notes_202626-31_regs-Bond-2031-usu2069eac40",
@@ -1166,7 +1166,7 @@
         {
           "date": "2026-12-03",
           "ytm": 16.91,
-          "spread_bps": 1202,
+          "spread_bps": 1200,
           "price": 78.14
         }
       ],
@@ -1180,7 +1180,7 @@
       "identifier": "XS2854422818",
       "market_price": 88.46,
       "market_yield": 10.14,
-      "spread_bps": 525,
+      "spread_bps": 523,
       "quote_date": "2026-12-03",
       "quote_source": "Markets Insider (DUS)",
       "quote_url": "https://markets.businessinsider.com/bonds/softbank_group_corpdl-notes_202424-31-Bond-2031-xs2854422818",
@@ -1213,7 +1213,7 @@
         {
           "date": "2026-12-03",
           "ytm": 10.14,
-          "spread_bps": 525,
+          "spread_bps": 523,
           "price": 88.46
         }
       ],
@@ -1225,9 +1225,9 @@
       "coupon": 4.8,
       "currency": "USD",
       "identifier": "68389XDK8",
-      "market_price": 83.17,
+      "market_price": 83.37,
       "market_yield": 8.41,
-      "spread_bps": 344,
+      "spread_bps": 342,
       "quote_date": "2026-12-03",
       "quote_source": "Markets Insider (BMN)",
       "quote_url": "https://markets.businessinsider.com/bonds/oracle_corpdl-notes_202525-32-Bond-2032-us68389xdk81",
@@ -1260,8 +1260,8 @@
         {
           "date": "2026-12-03",
           "ytm": 8.41,
-          "spread_bps": 344,
-          "price": 83.17
+          "spread_bps": 342,
+          "price": 83.37
         }
       ],
       "source_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312525220445/d31817dex41.htm"
@@ -1272,9 +1272,9 @@
       "coupon": 5.35,
       "currency": "USD",
       "identifier": "84615QAA1",
-      "market_price": 92.28,
+      "market_price": 92.48,
       "market_yield": 7.37,
-      "spread_bps": 248,
+      "spread_bps": 246,
       "quote_date": "2026-12-03",
       "quote_source": "Markets Insider (BMN)",
       "quote_url": "https://markets.businessinsider.com/bonds/space_exploration_techs_corpdl-notes_202626-31_regs-Bond-2031-usu8531haa87",
@@ -1307,8 +1307,8 @@
         {
           "date": "2026-12-03",
           "ytm": 7.37,
-          "spread_bps": 248,
-          "price": 92.28
+          "spread_bps": 246,
+          "price": 92.48
         }
       ],
       "source_url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-Announces-Pricing-of-25-Billion-Inaugural-Bond-Issuance-2026-33VwNgsx3O/default.aspx"
@@ -1319,9 +1319,9 @@
       "coupon": 5.875,
       "currency": "USD",
       "identifier": "595112CB7",
-      "market_price": 99.74,
+      "market_price": 99.43,
       "market_yield": 5.91,
-      "spread_bps": 94,
+      "spread_bps": 92,
       "quote_date": "2026-12-03",
       "quote_source": "Markets Insider (BMN)",
       "quote_url": "https://markets.businessinsider.com/bonds/micron_technology_incdl-notes_202323-33-bond-2033-us595112cb74",
@@ -1348,8 +1348,8 @@
         {
           "date": "2026-12-03",
           "ytm": 5.91,
-          "spread_bps": 94,
-          "price": 99.74
+          "spread_bps": 92,
+          "price": 99.43
         }
       ],
       "source_url": "https://markets.businessinsider.com/bonds/micron_technology_incdl-notes_202323-33-bond-2033-us595112cb74"
@@ -1360,9 +1360,9 @@
       "coupon": 5.15,
       "currency": "USD",
       "identifier": "11135FBY6",
-      "market_price": 96.8,
+      "market_price": 97.0,
       "market_yield": 5.88,
-      "spread_bps": 99,
+      "spread_bps": 97,
       "quote_date": "2026-12-03",
       "quote_source": "Markets Insider (BMN)",
       "quote_url": "https://markets.businessinsider.com/bonds/broadcom_incdl-notes_202424-31-Bond-2031-us11135fby60",
@@ -1395,8 +1395,8 @@
         {
           "date": "2026-12-03",
           "ytm": 5.88,
-          "spread_bps": 99,
-          "price": 96.8
+          "spread_bps": 97,
+          "price": 97.0
         }
       ],
       "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000114036124033072/ny20032136x6_ex4-2.htm"
@@ -1409,7 +1409,7 @@
       "identifier": "24703DBS9",
       "market_price": 95.26,
       "market_yield": 5.81,
-      "spread_bps": 92,
+      "spread_bps": 90,
       "quote_date": "2026-12-03",
       "quote_source": "Markets Insider (BMN)",
       "quote_url": "https://markets.businessinsider.com/bonds/dell_intern_llc-bond-2031-us24703dbs99",
@@ -1436,7 +1436,7 @@
         {
           "date": "2026-12-03",
           "ytm": 5.81,
-          "spread_bps": 92,
+          "spread_bps": 90,
           "price": 95.26
         }
       ],
@@ -1448,9 +1448,9 @@
       "coupon": 4.5,
       "currency": "USD",
       "identifier": "67066GAR5",
-      "market_price": 95.53,
+      "market_price": 95.48,
       "market_yield": 5.64,
-      "spread_bps": 75,
+      "spread_bps": 73,
       "quote_date": "2026-12-03",
       "quote_source": "Markets Insider (BMN)",
       "quote_url": "https://markets.businessinsider.com/bonds/nvidia_corpdl-notes_202626-31-Bond-2031-us67066gar56",
@@ -1483,8 +1483,8 @@
         {
           "date": "2026-12-03",
           "ytm": 5.64,
-          "spread_bps": 75,
-          "price": 95.53
+          "spread_bps": 73,
+          "price": 95.48
         }
       ],
       "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000119312526275783/d48176dex42.htm"
@@ -1497,7 +1497,7 @@
       "identifier": "007903BF3",
       "market_price": 92.14,
       "market_yield": 5.61,
-      "spread_bps": 64,
+      "spread_bps": 62,
       "quote_date": "2026-12-03",
       "quote_source": "Markets Insider (BMN)",
       "quote_url": "https://markets.businessinsider.com/bonds/advanced_micro_devices_incdl-notes_202222-32-Bond-2032-us007903bf39",
@@ -1524,7 +1524,7 @@
         {
           "date": "2026-12-03",
           "ytm": 5.61,
-          "spread_bps": 64,
+          "spread_bps": 62,
           "price": 92.14
         }
       ],
@@ -1536,9 +1536,9 @@
       "coupon": 4.55,
       "currency": "USD",
       "identifier": "30303MAF9",
-      "market_price": 95.98,
+      "market_price": 95.93,
       "market_yield": 5.58,
-      "spread_bps": 69,
+      "spread_bps": 67,
       "quote_date": "2026-12-03",
       "quote_source": "Markets Insider (BMN)",
       "quote_url": "https://markets.businessinsider.com/bonds/meta_platforms_incdl-notes_202626-31-Bond-2031-us30303maf95",
@@ -1571,8 +1571,8 @@
         {
           "date": "2026-12-03",
           "ytm": 5.58,
-          "spread_bps": 69,
-          "price": 95.98
+          "spread_bps": 67,
+          "price": 95.93
         }
       ],
       "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526201738/d109954d424b2.htm"
@@ -1583,9 +1583,9 @@
       "coupon": 4.8,
       "currency": "USD",
       "identifier": "023135EC6",
-      "market_price": 97.0,
+      "market_price": 96.96,
       "market_yield": 5.53,
-      "spread_bps": 64,
+      "spread_bps": 62,
       "quote_date": "2026-12-03",
       "quote_source": "Markets Insider (BMN)",
       "quote_url": "https://markets.businessinsider.com/bonds/amazoncom_incdl-notes_202626-31-Bond-2031-us023135ec69",
@@ -1618,8 +1618,8 @@
         {
           "date": "2026-12-03",
           "ytm": 5.53,
-          "spread_bps": 64,
-          "price": 97.0
+          "spread_bps": 62,
+          "price": 96.96
         }
       ],
       "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926081334/tm2619352d3_fwp.htm"
@@ -1632,7 +1632,7 @@
       "identifier": "872898AC5",
       "market_price": 87.37,
       "market_yield": 5.51,
-      "spread_bps": 62,
+      "spread_bps": 60,
       "quote_date": "2026-12-03",
       "quote_source": "Markets Insider (STU)",
       "quote_url": "https://markets.businessinsider.com/bonds/tsmc_arizona_corp-bond-2031-us872898ac52",
@@ -1659,7 +1659,7 @@
         {
           "date": "2026-12-03",
           "ytm": 5.51,
-          "spread_bps": 62,
+          "spread_bps": 60,
           "price": 87.37
         }
       ],
@@ -1671,9 +1671,9 @@
       "coupon": 4.875,
       "currency": "USD",
       "identifier": "02079KCQ8",
-      "market_price": 97.83,
+      "market_price": 97.75,
       "market_yield": 5.42,
-      "spread_bps": 53,
+      "spread_bps": 51,
       "quote_date": "2026-12-03",
       "quote_source": "Markets Insider (BMN)",
       "quote_url": "https://markets.businessinsider.com/bonds/alphabet_incdl-notes_202626-31-Bond-2031-us02079kcq85",
@@ -1706,8 +1706,8 @@
         {
           "date": "2026-12-03",
           "ytm": 5.42,
-          "spread_bps": 53,
-          "price": 97.83
+          "spread_bps": 51,
+          "price": 97.75
         }
       ],
       "source_url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526342390/d171253dex46.htm"
@@ -1718,9 +1718,9 @@
       "coupon": 5.2,
       "currency": "USD",
       "identifier": "594918DB7",
-      "market_price": 99.82,
+      "market_price": 99.79,
       "market_yield": 5.21,
-      "spread_bps": 32,
+      "spread_bps": 30,
       "quote_date": "2026-12-03",
       "quote_source": "Markets Insider (BMN)",
       "quote_url": "https://markets.businessinsider.com/bonds/microsoft_corpdl-notes_202626-31-Bond-2031-us594918db72",
@@ -1753,8 +1753,8 @@
         {
           "date": "2026-12-03",
           "ytm": 5.21,
-          "spread_bps": 32,
-          "price": 99.82
+          "spread_bps": 30,
+          "price": 99.79
         }
       ],
       "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526442618/d150456d424b2.htm"
@@ -1812,9 +1812,9 @@
     "sp500": {
       "label": "S&P 500",
       "symbol": "^GSPC",
-      "latest": 7398.14,
-      "d1_pct": -0.04,
-      "chg_30d_pct": -4.63,
+      "latest": 7405.98,
+      "d1_pct": 0.06,
+      "chg_30d_pct": -4.53,
       "as_of": "2026-12-03",
       "labels": [
         "2026-07-29",
@@ -1998,16 +1998,16 @@
         7344.73,
         7404.2,
         7401.26,
-        7398.14
+        7405.98
       ],
       "source": "Yahoo Finance"
     },
     "nasdaq": {
       "label": "Nasdaq",
       "symbol": "^IXIC",
-      "latest": 24734.02,
-      "d1_pct": 0.18,
-      "chg_30d_pct": -7.37,
+      "latest": 24773.02,
+      "d1_pct": 0.34,
+      "chg_30d_pct": -7.23,
       "as_of": "2026-12-03",
       "labels": [
         "2026-07-29",
@@ -2191,16 +2191,16 @@
         24479.21,
         24800.05,
         24689.01,
-        24734.02
+        24773.02
       ],
       "source": "Yahoo Finance"
     },
     "sox": {
       "label": "費城半導體",
       "symbol": "^SOX",
-      "latest": 9926.12,
-      "d1_pct": 3.11,
-      "chg_30d_pct": -13.73,
+      "latest": 10002.29,
+      "d1_pct": 3.9,
+      "chg_30d_pct": -13.07,
       "as_of": "2026-12-03",
       "labels": [
         "2026-07-29",
@@ -2384,16 +2384,16 @@
         9438.71,
         9883.19,
         9626.8,
-        9926.12
+        10002.29
       ],
       "source": "Yahoo Finance"
     },
     "vix": {
       "label": "VIX 股市波動",
       "symbol": "^VIX",
-      "latest": 18.96,
-      "d1_pct": 3.16,
-      "chg_30d_pct": -0.37,
+      "latest": 18.46,
+      "d1_pct": 0.44,
+      "chg_30d_pct": -3.0,
       "as_of": "2026-12-03",
       "labels": [
         "2026-07-31",
@@ -2577,16 +2577,16 @@
         21.96,
         19.26,
         18.38,
-        18.96
+        18.46
       ],
       "source": "Yahoo Finance"
     },
     "move": {
       "label": "MOVE 債市波動",
       "symbol": "^MOVE",
-      "latest": 91.9,
-      "d1_pct": 2.76,
-      "chg_30d_pct": -9.64,
+      "latest": 92.72,
+      "d1_pct": 3.68,
+      "chg_30d_pct": -8.83,
       "as_of": "2026-12-03",
       "labels": [
         "2026-07-27",
@@ -2770,20 +2770,20 @@
         94.37,
         90.55,
         89.43,
-        91.9
+        92.72
       ],
       "source": "Yahoo Finance"
     },
     "correlations": [
       {
         "pair": "MOVE 債市波動 ↔ S&P 500",
-        "corr_30d": -0.63,
+        "corr_30d": -0.62,
         "corr_90d": -0.45
       },
       {
         "pair": "MOVE 債市波動 ↔ VIX 股市波動",
         "corr_30d": 0.62,
-        "corr_90d": 0.46
+        "corr_90d": 0.45
       },
       {
         "pair": "10Y 美債殖利率 ↔ 費城半導體",
@@ -2792,16 +2792,16 @@
       },
       {
         "pair": "10Y 美債殖利率 ↔ Nasdaq",
-        "corr_30d": 0.53,
+        "corr_30d": 0.52,
         "corr_90d": 0.2
       }
     ],
     "cross_ratios": [
       {
         "name": "HYG / IEF 信用風險偏好",
-        "latest": 0.844,
-        "d1_pct": -0.04,
-        "chg_30d_pct": -0.05,
+        "latest": 0.845,
+        "d1_pct": 0.02,
+        "chg_30d_pct": 0.01,
         "as_of": "2026-12-03",
         "labels": [
           "2026-07-29",
@@ -2985,15 +2985,15 @@
           0.8362,
           0.8422,
           0.8443,
-          0.844
+          0.8445
         ],
         "desc": "上升代表資金追逐高收益債（Risk-On），下降代表信用避險"
       },
       {
         "name": "銅金比 (×1000)",
-        "latest": 1.508,
-        "d1_pct": -0.72,
-        "chg_30d_pct": -6.84,
+        "latest": 1.512,
+        "d1_pct": -0.48,
+        "chg_30d_pct": -6.62,
         "as_of": "2026-12-03",
         "labels": [
           "2026-07-29",
@@ -3177,15 +3177,15 @@
           1.4894,
           1.5161,
           1.5192,
-          1.5083
+          1.5119
         ],
         "desc": "實體經濟景氣與工業需求溫度計，同步領先長端美債殖利率"
       },
       {
         "name": "TLT / SPY 股債輪動比",
         "latest": 0.108,
-        "d1_pct": 0.19,
-        "chg_30d_pct": 0.65,
+        "d1_pct": 0.09,
+        "chg_30d_pct": 0.56,
         "as_of": "2026-12-03",
         "labels": [
           "2026-07-29",
@@ -3369,7 +3369,7 @@
           0.1112,
           0.1081,
           0.108,
-          0.1082
+          0.1081
         ],
         "desc": "上升代表長債跑贏美股（防禦避險），下降代表風險資產領漲"
       }
@@ -3385,10 +3385,28 @@
       "move_index": 0.12,
       "us10y_mom": 0.1
     },
-    "hit_rate_pct": 33.3,
-    "verified_count": 3,
-    "total_count": 4,
+    "hit_rate_pct": 50.0,
+    "verified_count": 4,
+    "total_count": 5,
     "records": [
+      {
+        "date": "2026-12-02",
+        "stress_score": 52.7,
+        "regime": "挑客戶（信用分層、只針對弱借款人收費）",
+        "regime_key": "selective_credit",
+        "signal_scores": {
+          "ccc_yield": 100.0,
+          "hy_oas_mom": 30.5,
+          "ig_oas_mom": 21.7,
+          "sofr_iorb": 70.0,
+          "fed_reserves": 49.6,
+          "move_index": 32.2,
+          "us10y_mom": 39.3
+        },
+        "verified": false,
+        "hit": null,
+        "miss_reason": null
+      },
       {
         "date": "2026-12-01",
         "stress_score": 51.3,
@@ -3403,9 +3421,11 @@
           "move_index": 30.7,
           "us10y_mom": 33.8
         },
-        "verified": false,
-        "hit": null,
-        "miss_reason": null
+        "verified": true,
+        "hit": true,
+        "miss_reason": null,
+        "actual_spy_d1": 0.04,
+        "actual_hy_oas_chg_bps": -3.0
       },
       {
         "date": "2026-11-30",
@@ -3548,6 +3568,15 @@
       "auto_classified": true
     },
     {
+      "title": "U.S. Debt Refinancing Wall Raises Stakes for the Fed's Inflation Fight - StoneX",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMlpIS0hWVGctLTlzRzJUT2tXUGpnT1lKOUhrUHdoNUFXV0UteEZfS3lHODc2U25DS2YzVGx4NDdVQVk0OGo3YXkwRkNHcnlpaGlHZTZUQXhWQ1pjZ0ptWVp6VDVyWXVzZWJVbGphOGk0X1U2bzF3RmlqVDYxVUx3c0tGMEVYLTVzV1FDSmdQSC1yVlI1NEFfMDNETnNERzBWVVBxRFJCUWdEVXkx?oc=5",
+      "published_at": "Mon, 30 Nov 2026 12:36:00 GMT",
+      "source": "StoneX",
+      "sentiment": "利空",
+      "reason": "自動初判：標題出現利率彈升、利差擴大或鷹派風險訊號（inflation），增加債市壓力。",
+      "auto_classified": true
+    },
+    {
       "title": "US real estate outlook – Edition December 2026 - UBS",
       "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPTEdMRW5ZendCejh4Y3FfUzJWekVZWUJnMjhMUUtERENBaVRRWHRBd0NTSlkwY2NObGpmbm03Y2NRMVNSYXlwSjcwLXV3ZklsRlZDcEpVd24ydVVaQ0pZNWNRVGRGVWkxX1huSGExUHpwRjVSZUhKUHBObkpUc2oyODBtRnVSUVQzNHFLNG1kRklHLVVsbTVHclN3U25xNmZQX0VONzl0VnZXMEI4SWt3ekNFV29IOWpIb3JSY3YzMUVCQ19WYklqV2VUekJYSmpmQXhJTzlyN1F5RTR2S3ZLTHF1ZGlHRVhRWDVvUGRVSlJ5dTAzb3BTX0lIdEJaemtBVFhQcA?oc=5",
       "published_at": "Thu, 03 Dec 2026 08:43:41 GMT",
@@ -3557,19 +3586,10 @@
       "auto_classified": true
     },
     {
-      "title": "Manage liquidity risk efficiently - Silicon Valley Bank",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQV2sxRjRIcHYzcmlpQjZ4SVIyTnRnWWFDZmppNVl5VExITHRNZC1DNktMTWV5bHdSUUdMMEFlWUNETy0ydGNTZ3FoX2RiTDZ3cFUyaVk2bko3bkxxWm5iWG1DU0tLbDNqZWEtYnhZRy00Qm1tVGtVSGxqUmx4dmxRWjNNT2VGUzFzb3RzY0hqRzhGZ2s2VDBRV3I0WUN4ck5LT1A0UzJzMA?oc=5",
-      "published_at": "Mon, 30 Nov 2026 08:00:00 GMT",
-      "source": "Silicon Valley Bank",
-      "sentiment": "中性",
-      "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
-      "auto_classified": true
-    },
-    {
-      "title": "Signs of a “cash crunch”? The battle for U.S. dollar liquidity erupted overnight! - Moomoo",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSWoweUlySlBqRldlZDMzLU9vYVpUZFd4UHFVYl9BLUJBWkdUT2ZKRmdJeDVHcmFqaU9ucjVrQ3V3clByVEtRMWlqSnplajZ3R2RJSURBck9DenFjQWNSVkYxcklKOU05NE5fSzhRbTVrd2REU1ZpZjJrcTMxcFd6MzMwM2hlY1UyRlpsRldBLU9FdHNGY1E?oc=5",
-      "published_at": "Thu, 03 Dec 2026 02:48:44 GMT",
-      "source": "Moomoo",
+      "title": "2027 economic and market outlook - Fidelity Investments",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNazk1SWlkR0kxVUJrdThCMmhUVi12eXJ4ZS1haHNtbmdMelRQN3RwQkd4RlRlaVhxOEhjcUtYMVdMZU5KeEFiMFlPVVVCaUtJdVlXS2N2NGVMSEFxSml5djNGbnlXQVMwVnBZV3lDMmRuZDcyVUxRQ1F2VkVHZGFGX18xNDI3clQ2N011ZjlaOEs?oc=5",
+      "published_at": "Thu, 03 Dec 2026 17:15:49 GMT",
+      "source": "Fidelity Investments",
       "sentiment": "中性",
       "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
       "auto_classified": true
