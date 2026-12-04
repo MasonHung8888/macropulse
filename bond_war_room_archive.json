@@ -196,7 +196,7 @@
         "date": "2026-12-04",
         "ytm": 16.98,
         "spread_bps": 1206,
-        "price": 77.48
+        "price": 77.14
       }
     ],
     "SoftBank Group": [
@@ -234,7 +234,7 @@
         "date": "2026-12-04",
         "ytm": 10.24,
         "spread_bps": 532,
-        "price": 86.71
+        "price": 86.61
       }
     ],
     "Oracle": [
@@ -272,7 +272,7 @@
         "date": "2026-12-04",
         "ytm": 8.46,
         "spread_bps": 346,
-        "price": 83.47
+        "price": 83.4
       }
     ],
     "SpaceX": [
@@ -310,7 +310,7 @@
         "date": "2026-12-04",
         "ytm": 7.37,
         "spread_bps": 245,
-        "price": 92.3
+        "price": 92.61
       }
     ],
     "Broadcom": [
@@ -348,7 +348,7 @@
         "date": "2026-12-04",
         "ytm": 5.88,
         "spread_bps": 96,
-        "price": 97.09
+        "price": 96.87
       }
     ],
     "NVIDIA": [
@@ -424,7 +424,7 @@
         "date": "2026-12-04",
         "ytm": 5.58,
         "spread_bps": 66,
-        "price": 95.77
+        "price": 95.69
       }
     ],
     "Alphabet": [
@@ -462,7 +462,7 @@
         "date": "2026-12-04",
         "ytm": 5.4,
         "spread_bps": 48,
-        "price": 97.8
+        "price": 97.83
       }
     ],
     "Microsoft": [
@@ -500,7 +500,7 @@
         "date": "2026-12-04",
         "ytm": 5.23,
         "spread_bps": 31,
-        "price": 99.75
+        "price": 99.74
       }
     ],
     "Amazon": [
@@ -538,7 +538,7 @@
         "date": "2026-12-04",
         "ytm": 5.53,
         "spread_bps": 61,
-        "price": 96.96
+        "price": 96.93
       }
     ],
     "AMD": [
@@ -570,7 +570,7 @@
         "date": "2026-12-04",
         "ytm": 5.61,
         "spread_bps": 61,
-        "price": 92.11
+        "price": 92.07
       }
     ],
     "台積電 (TSMC)": [
@@ -602,7 +602,7 @@
         "date": "2026-12-04",
         "ytm": 5.51,
         "spread_bps": 59,
-        "price": 87.38
+        "price": 87.36
       }
     ],
     "Micron": [
@@ -634,7 +634,7 @@
         "date": "2026-12-04",
         "ytm": 5.98,
         "spread_bps": 98,
-        "price": 99.52
+        "price": 99.48
       }
     ],
     "Dell": [
@@ -666,7 +666,7 @@
         "date": "2026-12-04",
         "ytm": 5.81,
         "spread_bps": 89,
-        "price": 95.25
+        "price": 95.23
       }
     ]
   }

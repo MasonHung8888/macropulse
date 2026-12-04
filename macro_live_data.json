@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-04T11:08:56Z",
+  "updated_at": "2026-12-04T11:37:07Z",
   "timezone": "UTC",
   "tw_m1b_m2": {
     "labels": [
@@ -390,8 +390,8 @@
       "cap": 1385884923.0,
       "price": 66.0,
       "d1": 0.3,
-      "w1": null,
-      "ytd": null,
+      "w1": 3.45,
+      "ytd": 78.21,
       "as_of": "2026-12-03",
       "size_basis": "TWSE daily traded value (TWD)",
       "source": "TWSE daily close; Yahoo Finance historical returns",
@@ -1038,8 +1038,8 @@
       "realtime": false
     },
     "gold": {
-      "price": 3669.3,
-      "d1": -2.69,
+      "price": 3675.0,
+      "d1": -2.54,
       "as_of": "2026-12-04",
       "source": "Yahoo Finance daily close (may be delayed)",
       "realtime": false,
@@ -1049,8 +1049,8 @@
       }
     },
     "wti": {
-      "price": 82.58,
-      "d1": -2.11,
+      "price": 82.62,
+      "d1": -2.06,
       "as_of": "2026-12-04",
       "source": "Yahoo Finance daily close (may be delayed)",
       "realtime": false,
@@ -1061,14 +1061,14 @@
     },
     "copper": {
       "price": 5.58,
-      "d1": -0.73,
+      "d1": -0.61,
       "as_of": "2026-12-04",
       "source": "Yahoo Finance daily close (may be delayed)",
       "realtime": false
     },
     "vix": {
-      "price": 20.54,
-      "d1": 11.27,
+      "price": 20.11,
+      "d1": 8.94,
       "as_of": "2026-12-04",
       "source": "Yahoo Finance daily close (may be delayed)",
       "realtime": false,
@@ -1155,15 +1155,15 @@
       "realtime": false
     },
     "dxy": {
-      "price": 105.27,
-      "d1": 0.22,
+      "price": 105.22,
+      "d1": 0.17,
       "as_of": "2026-12-04",
       "source": "Yahoo Finance daily close (may be delayed)",
       "realtime": false
     },
     "usdtwd": {
-      "price": 33.03,
-      "d1": 0.2,
+      "price": 33.01,
+      "d1": 0.16,
       "as_of": "2026-12-04",
       "source": "Yahoo Finance daily close (may be delayed)",
       "realtime": false
@@ -1183,7 +1183,7 @@
     "fed_target_lower": 3.75,
     "fedwatch_next_cut_prob": 0.0,
     "fedwatch_next_hold_prob": 18.0,
-    "fedwatch_terminal_rate": 4.68,
+    "fedwatch_terminal_rate": 4.69,
     "fear_and_greed": 51.2,
     "fear_and_greed_rating": "中性",
     "buffett_ratio": 224.1,
@@ -2550,7 +2550,7 @@
         4481.5,
         4186.7,
         3898.9,
-        3669.3
+        3675.0
       ],
       "source": "Yahoo Finance monthly history",
       "as_of": "2026-12"
@@ -2600,7 +2600,7 @@
         85.76,
         90.42,
         104.12,
-        82.58
+        82.62
       ],
       "source": "Yahoo Finance monthly history",
       "as_of": "2026-12"
@@ -2716,7 +2716,7 @@
         101.45,
         101.88,
         104.39,
-        105.27
+        105.22
       ],
       "source": "Yahoo Finance monthly history",
       "as_of": "2026-12"
@@ -2774,7 +2774,7 @@
         31.85,
         32.61,
         32.99,
-        33.03
+        33.01
       ],
       "source": "Yahoo Finance monthly history",
       "as_of": "2026-12"
@@ -3501,7 +3501,7 @@
     "TWD": 32.94
   },
   "crypto": {
-    "btc_price": 51144,
+    "btc_price": 51038,
     "stablecoin_market_cap_b": 240.6
   },
   "macro_indicators": {
@@ -4192,7 +4192,7 @@
   },
   "corporate_bonds": {
     "as_of": "2026-12-02",
-    "updated_at": "2026-12-04T11:09:10Z",
+    "updated_at": "2026-12-04T11:37:20Z",
     "frequency": "daily_business_day",
     "source": "ICE Data Indices, LLC via FRED",
     "source_url": "https://fred.stlouisfed.org/categories/32348",
@@ -4609,13 +4609,13 @@
         "currency": "USD",
         "identifier": "21873SAG3",
         "isin": "USU2069EAC40",
-        "market_price": 77.53,
+        "market_price": 77.48,
         "market_yield": 16.98,
         "spread_bps": 1207,
         "quote_date": "2026-12-04",
         "quote_source": "Markets Insider (FFMFO)",
         "quote_url": "https://markets.businessinsider.com/bonds/coreweave_incdl-notes_202626-31_regs-Bond-2031-usu2069eac40",
-        "quote_status": "價格 77.53 · FFMFO · 2026-12-04",
+        "quote_status": "價格 77.48 · FFMFO · 2026-12-04",
         "history": [
           {
             "date": "2026-11-26",
@@ -4651,7 +4651,7 @@
             "date": "2026-12-04",
             "ytm": 16.98,
             "spread_bps": 1207,
-            "price": 77.53
+            "price": 77.48
           }
         ],
         "terms_status": "verified",
@@ -4665,13 +4665,13 @@
         "currency": "USD",
         "identifier": "XS2854422818",
         "isin": "XS2854422818",
-        "market_price": 86.78,
+        "market_price": 86.71,
         "market_yield": 10.24,
         "spread_bps": 533,
         "quote_date": "2026-12-04",
         "quote_source": "Markets Insider (FSE)",
         "quote_url": "https://markets.businessinsider.com/bonds/softbank_group_corpdl-notes_202424-31-Bond-2031-xs2854422818",
-        "quote_status": "價格 86.78 · FSE · 2026-12-04",
+        "quote_status": "價格 86.71 · FSE · 2026-12-04",
         "history": [
           {
             "date": "2026-11-26",
@@ -4707,7 +4707,7 @@
             "date": "2026-12-04",
             "ytm": 10.24,
             "spread_bps": 533,
-            "price": 86.78
+            "price": 86.71
           }
         ],
         "terms_status": "verified",
@@ -4721,13 +4721,13 @@
         "currency": "USD",
         "identifier": "68389XDK8",
         "isin": "US68389XDK81",
-        "market_price": 83.24,
+        "market_price": 83.47,
         "market_yield": 8.46,
         "spread_bps": 348,
         "quote_date": "2026-12-04",
         "quote_source": "Markets Insider (BMN)",
         "quote_url": "https://markets.businessinsider.com/bonds/oracle_corpdl-notes_202525-32-Bond-2032-us68389xdk81",
-        "quote_status": "價格 83.24 · BMN · 2026-12-04",
+        "quote_status": "價格 83.47 · BMN · 2026-12-04",
         "history": [
           {
             "date": "2026-11-26",
@@ -4763,7 +4763,7 @@
             "date": "2026-12-04",
             "ytm": 8.46,
             "spread_bps": 348,
-            "price": 83.24
+            "price": 83.47
           }
         ],
         "terms_status": "verified",
@@ -4777,13 +4777,13 @@
         "currency": "USD",
         "identifier": "84615QAA1",
         "isin": "USU8531HAA87",
-        "market_price": 92.32,
+        "market_price": 92.3,
         "market_yield": 7.37,
         "spread_bps": 246,
         "quote_date": "2026-12-04",
         "quote_source": "Markets Insider (BMN)",
         "quote_url": "https://markets.businessinsider.com/bonds/space_exploration_techs_corpdl-notes_202626-31_regs-Bond-2031-usu8531haa87",
-        "quote_status": "價格 92.32 · BMN · 2026-12-04",
+        "quote_status": "價格 92.30 · BMN · 2026-12-04",
         "history": [
           {
             "date": "2026-11-26",
@@ -4819,7 +4819,7 @@
             "date": "2026-12-04",
             "ytm": 7.37,
             "spread_bps": 246,
-            "price": 92.32
+            "price": 92.3
           }
         ],
         "terms_status": "verified",
@@ -4833,13 +4833,13 @@
         "currency": "USD",
         "identifier": "11135FBY6",
         "isin": "US11135FBY60",
-        "market_price": 96.9,
+        "market_price": 97.09,
         "market_yield": 5.88,
         "spread_bps": 97,
         "quote_date": "2026-12-04",
         "quote_source": "Markets Insider (BMN)",
         "quote_url": "https://markets.businessinsider.com/bonds/broadcom_incdl-notes_202424-31-Bond-2031-us11135fby60",
-        "quote_status": "價格 96.90 · BMN · 2026-12-04",
+        "quote_status": "價格 97.09 · BMN · 2026-12-04",
         "history": [
           {
             "date": "2026-11-26",
@@ -4875,7 +4875,7 @@
             "date": "2026-12-04",
             "ytm": 5.88,
             "spread_bps": 97,
-            "price": 96.9
+            "price": 97.09
           }
         ],
         "terms_status": "verified",
@@ -4889,13 +4889,13 @@
         "currency": "USD",
         "identifier": "67066GAR5",
         "isin": "US67066GAR56",
-        "market_price": 95.31,
+        "market_price": 95.3,
         "market_yield": 5.65,
         "spread_bps": 74,
         "quote_date": "2026-12-04",
         "quote_source": "Markets Insider (BMN)",
         "quote_url": "https://markets.businessinsider.com/bonds/nvidia_corpdl-notes_202626-31-Bond-2031-us67066gar56",
-        "quote_status": "價格 95.31 · BMN · 2026-12-04",
+        "quote_status": "價格 95.30 · BMN · 2026-12-04",
         "history": [
           {
             "date": "2026-11-26",
@@ -4931,7 +4931,7 @@
             "date": "2026-12-04",
             "ytm": 5.65,
             "spread_bps": 74,
-            "price": 95.31
+            "price": 95.3
           }
         ],
         "terms_status": "verified",
@@ -4945,13 +4945,13 @@
         "currency": "USD",
         "identifier": "30303MAF9",
         "isin": "US30303MAF95",
-        "market_price": 95.72,
+        "market_price": 95.77,
         "market_yield": 5.58,
         "spread_bps": 67,
         "quote_date": "2026-12-04",
         "quote_source": "Markets Insider (BMN)",
         "quote_url": "https://markets.businessinsider.com/bonds/meta_platforms_incdl-notes_202626-31-Bond-2031-us30303maf95",
-        "quote_status": "價格 95.72 · BMN · 2026-12-04",
+        "quote_status": "價格 95.77 · BMN · 2026-12-04",
         "history": [
           {
             "date": "2026-11-26",
@@ -4987,7 +4987,7 @@
             "date": "2026-12-04",
             "ytm": 5.58,
             "spread_bps": 67,
-            "price": 95.72
+            "price": 95.77
           }
         ],
         "terms_status": "verified",
@@ -5001,13 +5001,13 @@
         "currency": "USD",
         "identifier": "02079KCQ8",
         "isin": "US02079KCQ85",
-        "market_price": 97.84,
+        "market_price": 97.8,
         "market_yield": 5.4,
         "spread_bps": 49,
         "quote_date": "2026-12-04",
         "quote_source": "Markets Insider (BMN)",
         "quote_url": "https://markets.businessinsider.com/bonds/alphabet_incdl-notes_202626-31-Bond-2031-us02079kcq85",
-        "quote_status": "價格 97.84 · BMN · 2026-12-04",
+        "quote_status": "價格 97.80 · BMN · 2026-12-04",
         "history": [
           {
             "date": "2026-11-26",
@@ -5043,7 +5043,7 @@
             "date": "2026-12-04",
             "ytm": 5.4,
             "spread_bps": 49,
-            "price": 97.84
+            "price": 97.8
           }
         ],
         "terms_status": "verified",
@@ -5057,13 +5057,13 @@
         "currency": "USD",
         "identifier": "594918DB7",
         "isin": "US594918DB72",
-        "market_price": 99.81,
+        "market_price": 99.75,
         "market_yield": 5.23,
         "spread_bps": 32,
         "quote_date": "2026-12-04",
         "quote_source": "Markets Insider (BMN)",
         "quote_url": "https://markets.businessinsider.com/bonds/microsoft_corpdl-notes_202626-31-Bond-2031-us594918db72",
-        "quote_status": "價格 99.81 · BMN · 2026-12-04",
+        "quote_status": "價格 99.75 · BMN · 2026-12-04",
         "history": [
           {
             "date": "2026-11-26",
@@ -5099,7 +5099,7 @@
             "date": "2026-12-04",
             "ytm": 5.23,
             "spread_bps": 32,
-            "price": 99.81
+            "price": 99.75
           }
         ],
         "terms_status": "verified",
@@ -5113,13 +5113,13 @@
         "currency": "USD",
         "identifier": "023135EC6",
         "isin": "US023135EC69",
-        "market_price": 96.98,
+        "market_price": 96.96,
         "market_yield": 5.53,
         "spread_bps": 62,
         "quote_date": "2026-12-04",
         "quote_source": "Markets Insider (BMN)",
         "quote_url": "https://markets.businessinsider.com/bonds/amazoncom_incdl-notes_202626-31-Bond-2031-us023135ec69",
-        "quote_status": "價格 96.98 · BMN · 2026-12-04",
+        "quote_status": "價格 96.96 · BMN · 2026-12-04",
         "history": [
           {
             "date": "2026-11-26",
@@ -5155,7 +5155,7 @@
             "date": "2026-12-04",
             "ytm": 5.53,
             "spread_bps": 62,
-            "price": 96.98
+            "price": 96.96
           }
         ],
         "terms_status": "verified",
@@ -5228,7 +5228,7 @@
   },
   "data_quality": {
     "status": "valid",
-    "validated_at": "2026-12-04T11:09:39Z",
+    "validated_at": "2026-12-04T11:37:48Z",
     "errors": [],
     "warnings": [
       "市場價格為來源最新日線，不是券商即時報價",
@@ -6055,21 +6055,21 @@
       "prob_cut": 0.0,
       "prob_hold": 18.0,
       "prob_hike": 82.0,
-      "futures_price": 95.923,
+      "futures_price": 95.92,
       "status_desc": "期貨定價顯示下次 FOMC 按兵不動 (Hold) 機率達 18.0%，降息機率 0.0%"
     },
     "terminal_rate": {
       "meeting": "2027-06",
       "label": "2027-06 FOMC",
-      "rate": 4.68,
-      "status_desc": "市場定價終端利率約 4.68%，反映長期中性利率預期抬升 (Higher for Longer)"
+      "rate": 4.69,
+      "status_desc": "市場定價終端利率約 4.69%，反映長期中性利率預期抬升 (Higher for Longer)"
     },
     "meetings": [
       {
         "meeting": "2026-12",
         "label": "2026-12 FOMC",
         "ticker": "ZQZ26.CBT",
-        "price": 95.923,
+        "price": 95.92,
         "implied_rate": 4.08,
         "target_exp": "4.00% - 4.25%",
         "stance": "偏緊或升息定價",
@@ -6093,7 +6093,7 @@
         "meeting": "2027-03",
         "label": "2027-03 FOMC",
         "ticker": "ZQH27.CBT",
-        "price": 95.57,
+        "price": 95.565,
         "implied_rate": 4.43,
         "target_exp": "4.00% - 4.25%",
         "stance": "偏緊或升息定價",
@@ -6105,8 +6105,8 @@
         "meeting": "2027-06",
         "label": "2027-06 FOMC",
         "ticker": "ZQM27.CBT",
-        "price": 95.315,
-        "implied_rate": 4.68,
+        "price": 95.305,
+        "implied_rate": 4.69,
         "target_exp": "4.00% - 4.25%",
         "stance": "偏緊或升息定價",
         "prob_cut": 0.0,
@@ -6165,10 +6165,10 @@
         4.08,
         4.18,
         4.43,
-        4.68
+        4.69
       ]
     },
-    "desc": "聯邦基金目標利率現維持於 3.75% ~ 4.00%（有效利率 3.89%）。依據 CME 30天聯邦基金期貨定價，下次 FOMC 會議按兵不動機率達 18.0%，降息機率 0.0%；市場預期終端利率約 4.68%，反映市場定價 Higher for Longer 與長期中性利率抬升架構。",
+    "desc": "聯邦基金目標利率現維持於 3.75% ~ 4.00%（有效利率 3.89%）。依據 CME 30天聯邦基金期貨定價，下次 FOMC 會議按兵不動機率達 18.0%，降息機率 0.0%；市場預期終端利率約 4.69%，反映市場定價 Higher for Longer 與長期中性利率抬升架構。",
     "source": "FRED (DFEDTARU, DFEDTARL, FEDFUNDS) & CME 30-Day Fed Funds Futures (Yahoo Finance)",
     "source_url": "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html",
     "_quality_metadata": {
@@ -7247,7 +7247,7 @@
         0.57,
         0.51,
         1.0,
-        0.42,
+        0.41,
         0.43,
         -0.07,
         0.63
@@ -7256,7 +7256,7 @@
         -0.01,
         -0.15,
         -0.21,
-        0.42,
+        0.41,
         1.0,
         0.73,
         -0.59,
@@ -7329,7 +7329,7 @@
         -0.09,
         0.13,
         1.0,
-        0.11,
+        0.1,
         0.17,
         -0.28,
         0.39
@@ -7338,7 +7338,7 @@
         -0.51,
         -0.68,
         -0.49,
-        0.11,
+        0.1,
         1.0,
         0.46,
         -0.67,
@@ -7422,7 +7422,7 @@
         0.2,
         0.75,
         1.0,
-        0.91,
+        0.9,
         -0.9,
         0.16
       ],
@@ -7431,7 +7431,7 @@
         0.23,
         0.02,
         0.67,
-        0.91,
+        0.9,
         1.0,
         -0.89,
         0.27
@@ -7586,7 +7586,7 @@
         101.45,
         101.88,
         104.39,
-        105.27
+        105.22
       ],
       "usdtwd": [
         32.94,
@@ -7612,7 +7612,7 @@
         31.85,
         32.57,
         32.99,
-        33.03
+        33.01
       ],
       "gold": [
         2812.5,
@@ -7638,7 +7638,7 @@
         4186.7,
         3898.9,
         3665.8,
-        3669.1
+        3674.9
       ],
       "wti": [
         72.53,
@@ -7664,7 +7664,7 @@
         90.42,
         104.12,
         82.4,
-        82.64
+        82.6
       ]
     },
     "source": "Yahoo Finance (日線月結重採樣)",
