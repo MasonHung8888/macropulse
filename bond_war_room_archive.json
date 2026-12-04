@@ -103,6 +103,26 @@
         "move_index": 32.2,
         "us10y_mom": 39.3
       },
+      "verified": true,
+      "hit": true,
+      "miss_reason": null,
+      "actual_spy_d1": 0.04,
+      "actual_hy_oas_chg_bps": -3.0
+    },
+    {
+      "date": "2026-12-03",
+      "stress_score": 53.2,
+      "regime": "挑客戶（信用分層、只針對弱借款人收費）",
+      "regime_key": "selective_credit",
+      "signal_scores": {
+        "ccc_yield": 100.0,
+        "hy_oas_mom": 30.5,
+        "ig_oas_mom": 21.7,
+        "sofr_iorb": 70.0,
+        "fed_reserves": 49.6,
+        "move_index": 32.2,
+        "us10y_mom": 43.7
+      },
       "verified": false,
       "hit": null,
       "miss_reason": null
@@ -171,6 +191,12 @@
         "ytm": 16.91,
         "spread_bps": 1200,
         "price": 78.14
+      },
+      {
+        "date": "2026-12-04",
+        "ytm": 16.98,
+        "spread_bps": 1206,
+        "price": 77.53
       }
     ],
     "SoftBank Group": [
@@ -203,6 +229,12 @@
         "ytm": 10.14,
         "spread_bps": 523,
         "price": 88.46
+      },
+      {
+        "date": "2026-12-04",
+        "ytm": 10.24,
+        "spread_bps": 532,
+        "price": 86.78
       }
     ],
     "Oracle": [
@@ -235,6 +267,12 @@
         "ytm": 8.41,
         "spread_bps": 342,
         "price": 83.7
+      },
+      {
+        "date": "2026-12-04",
+        "ytm": 8.46,
+        "spread_bps": 346,
+        "price": 83.24
       }
     ],
     "SpaceX": [
@@ -267,6 +305,12 @@
         "ytm": 7.37,
         "spread_bps": 246,
         "price": 92.34
+      },
+      {
+        "date": "2026-12-04",
+        "ytm": 7.37,
+        "spread_bps": 245,
+        "price": 92.32
       }
     ],
     "Broadcom": [
@@ -299,6 +343,12 @@
         "ytm": 5.88,
         "spread_bps": 97,
         "price": 96.93
+      },
+      {
+        "date": "2026-12-04",
+        "ytm": 5.88,
+        "spread_bps": 96,
+        "price": 96.9
       }
     ],
     "NVIDIA": [
@@ -331,6 +381,12 @@
         "ytm": 5.64,
         "spread_bps": 73,
         "price": 95.53
+      },
+      {
+        "date": "2026-12-04",
+        "ytm": 5.65,
+        "spread_bps": 73,
+        "price": 95.31
       }
     ],
     "Meta": [
@@ -363,6 +419,12 @@
         "ytm": 5.58,
         "spread_bps": 67,
         "price": 96.04
+      },
+      {
+        "date": "2026-12-04",
+        "ytm": 5.58,
+        "spread_bps": 66,
+        "price": 95.72
       }
     ],
     "Alphabet": [
@@ -395,6 +457,12 @@
         "ytm": 5.42,
         "spread_bps": 51,
         "price": 97.86
+      },
+      {
+        "date": "2026-12-04",
+        "ytm": 5.4,
+        "spread_bps": 48,
+        "price": 97.84
       }
     ],
     "Microsoft": [
@@ -427,6 +495,12 @@
         "ytm": 5.21,
         "spread_bps": 30,
         "price": 99.89
+      },
+      {
+        "date": "2026-12-04",
+        "ytm": 5.23,
+        "spread_bps": 31,
+        "price": 99.81
       }
     ],
     "Amazon": [
@@ -459,6 +533,12 @@
         "ytm": 5.53,
         "spread_bps": 62,
         "price": 97.09
+      },
+      {
+        "date": "2026-12-04",
+        "ytm": 5.53,
+        "spread_bps": 61,
+        "price": 96.98
       }
     ],
     "AMD": [
@@ -483,7 +563,7 @@
       {
         "date": "2026-12-03",
         "ytm": 5.61,
-        "spread_bps": 62,
+        "spread_bps": 61,
         "price": 92.2
       }
     ],
@@ -509,7 +589,7 @@
       {
         "date": "2026-12-03",
         "ytm": 5.51,
-        "spread_bps": 60,
+        "spread_bps": 59,
         "price": 87.38
       }
     ],
@@ -535,8 +615,8 @@
       {
         "date": "2026-12-03",
         "ytm": 5.91,
-        "spread_bps": 92,
-        "price": 99.34
+        "spread_bps": 91,
+        "price": 99.43
       }
     ],
     "Dell": [
@@ -561,8 +641,8 @@
       {
         "date": "2026-12-03",
         "ytm": 5.81,
-        "spread_bps": 90,
-        "price": 95.19
+        "spread_bps": 89,
+        "price": 95.23
       }
     ]
   }
