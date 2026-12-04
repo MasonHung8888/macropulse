@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-04T09:57:31Z",
+  "updated_at": "2026-12-04T11:08:56Z",
   "timezone": "UTC",
   "tw_m1b_m2": {
     "labels": [
@@ -390,8 +390,8 @@
       "cap": 1385884923.0,
       "price": 66.0,
       "d1": 0.3,
-      "w1": 3.45,
-      "ytd": 78.21,
+      "w1": null,
+      "ytd": null,
       "as_of": "2026-12-03",
       "size_basis": "TWSE daily traded value (TWD)",
       "source": "TWSE daily close; Yahoo Finance historical returns",
@@ -1038,8 +1038,8 @@
       "realtime": false
     },
     "gold": {
-      "price": 3663.1,
-      "d1": -2.86,
+      "price": 3669.3,
+      "d1": -2.69,
       "as_of": "2026-12-04",
       "source": "Yahoo Finance daily close (may be delayed)",
       "realtime": false,
@@ -1049,8 +1049,8 @@
       }
     },
     "wti": {
-      "price": 82.93,
-      "d1": -1.7,
+      "price": 82.58,
+      "d1": -2.11,
       "as_of": "2026-12-04",
       "source": "Yahoo Finance daily close (may be delayed)",
       "realtime": false,
@@ -1060,15 +1060,15 @@
       }
     },
     "copper": {
-      "price": 5.57,
-      "d1": -0.85,
+      "price": 5.58,
+      "d1": -0.73,
       "as_of": "2026-12-04",
       "source": "Yahoo Finance daily close (may be delayed)",
       "realtime": false
     },
     "vix": {
-      "price": 21.05,
-      "d1": 14.03,
+      "price": 20.54,
+      "d1": 11.27,
       "as_of": "2026-12-04",
       "source": "Yahoo Finance daily close (may be delayed)",
       "realtime": false,
@@ -1155,15 +1155,15 @@
       "realtime": false
     },
     "dxy": {
-      "price": 105.23,
-      "d1": 0.18,
+      "price": 105.27,
+      "d1": 0.22,
       "as_of": "2026-12-04",
       "source": "Yahoo Finance daily close (may be delayed)",
       "realtime": false
     },
     "usdtwd": {
-      "price": 33.04,
-      "d1": 0.23,
+      "price": 33.03,
+      "d1": 0.2,
       "as_of": "2026-12-04",
       "source": "Yahoo Finance daily close (may be delayed)",
       "realtime": false
@@ -2550,7 +2550,7 @@
         4481.5,
         4186.7,
         3898.9,
-        3663.3
+        3669.3
       ],
       "source": "Yahoo Finance monthly history",
       "as_of": "2026-12"
@@ -2600,7 +2600,7 @@
         85.76,
         90.42,
         104.12,
-        82.93
+        82.58
       ],
       "source": "Yahoo Finance monthly history",
       "as_of": "2026-12"
@@ -2716,7 +2716,7 @@
         101.45,
         101.88,
         104.39,
-        105.23
+        105.27
       ],
       "source": "Yahoo Finance monthly history",
       "as_of": "2026-12"
@@ -2774,7 +2774,7 @@
         31.85,
         32.61,
         32.99,
-        33.04
+        33.03
       ],
       "source": "Yahoo Finance monthly history",
       "as_of": "2026-12"
@@ -3501,8 +3501,8 @@
     "TWD": 32.94
   },
   "crypto": {
-    "btc_price": 50484,
-    "stablecoin_market_cap_b": 240.7
+    "btc_price": 51144,
+    "stablecoin_market_cap_b": 240.6
   },
   "macro_indicators": {
     "us_cpi_yoy": {
@@ -4192,7 +4192,7 @@
   },
   "corporate_bonds": {
     "as_of": "2026-12-02",
-    "updated_at": "2026-12-04T09:57:46Z",
+    "updated_at": "2026-12-04T11:09:10Z",
     "frequency": "daily_business_day",
     "source": "ICE Data Indices, LLC via FRED",
     "source_url": "https://fred.stlouisfed.org/categories/32348",
@@ -4609,13 +4609,13 @@
         "currency": "USD",
         "identifier": "21873SAG3",
         "isin": "USU2069EAC40",
-        "market_price": 78.14,
-        "market_yield": 16.91,
-        "spread_bps": 1200,
-        "quote_date": "2026-12-03",
+        "market_price": 77.53,
+        "market_yield": 16.98,
+        "spread_bps": 1207,
+        "quote_date": "2026-12-04",
         "quote_source": "Markets Insider (FFMFO)",
         "quote_url": "https://markets.businessinsider.com/bonds/coreweave_incdl-notes_202626-31_regs-Bond-2031-usu2069eac40",
-        "quote_status": "價格 78.14 · FFMFO · 2026-12-03",
+        "quote_status": "價格 77.53 · FFMFO · 2026-12-04",
         "history": [
           {
             "date": "2026-11-26",
@@ -4646,6 +4646,12 @@
             "ytm": 16.91,
             "spread_bps": 1200,
             "price": 78.14
+          },
+          {
+            "date": "2026-12-04",
+            "ytm": 16.98,
+            "spread_bps": 1207,
+            "price": 77.53
           }
         ],
         "terms_status": "verified",
@@ -4659,13 +4665,13 @@
         "currency": "USD",
         "identifier": "XS2854422818",
         "isin": "XS2854422818",
-        "market_price": 88.46,
-        "market_yield": 10.14,
-        "spread_bps": 523,
-        "quote_date": "2026-12-03",
-        "quote_source": "Markets Insider (DUS)",
+        "market_price": 86.78,
+        "market_yield": 10.24,
+        "spread_bps": 533,
+        "quote_date": "2026-12-04",
+        "quote_source": "Markets Insider (FSE)",
         "quote_url": "https://markets.businessinsider.com/bonds/softbank_group_corpdl-notes_202424-31-Bond-2031-xs2854422818",
-        "quote_status": "價格 88.46 · DUS · 2026-12-03",
+        "quote_status": "價格 86.78 · FSE · 2026-12-04",
         "history": [
           {
             "date": "2026-11-26",
@@ -4696,6 +4702,12 @@
             "ytm": 10.14,
             "spread_bps": 523,
             "price": 88.46
+          },
+          {
+            "date": "2026-12-04",
+            "ytm": 10.24,
+            "spread_bps": 533,
+            "price": 86.78
           }
         ],
         "terms_status": "verified",
@@ -4709,13 +4721,13 @@
         "currency": "USD",
         "identifier": "68389XDK8",
         "isin": "US68389XDK81",
-        "market_price": 83.7,
-        "market_yield": 8.41,
-        "spread_bps": 343,
-        "quote_date": "2026-12-03",
+        "market_price": 83.24,
+        "market_yield": 8.46,
+        "spread_bps": 348,
+        "quote_date": "2026-12-04",
         "quote_source": "Markets Insider (BMN)",
         "quote_url": "https://markets.businessinsider.com/bonds/oracle_corpdl-notes_202525-32-Bond-2032-us68389xdk81",
-        "quote_status": "價格 83.70 · BMN · 2026-12-03",
+        "quote_status": "價格 83.24 · BMN · 2026-12-04",
         "history": [
           {
             "date": "2026-11-26",
@@ -4746,6 +4758,12 @@
             "ytm": 8.41,
             "spread_bps": 343,
             "price": 83.7
+          },
+          {
+            "date": "2026-12-04",
+            "ytm": 8.46,
+            "spread_bps": 348,
+            "price": 83.24
           }
         ],
         "terms_status": "verified",
@@ -4759,13 +4777,13 @@
         "currency": "USD",
         "identifier": "84615QAA1",
         "isin": "USU8531HAA87",
-        "market_price": 92.34,
+        "market_price": 92.32,
         "market_yield": 7.37,
         "spread_bps": 246,
-        "quote_date": "2026-12-03",
+        "quote_date": "2026-12-04",
         "quote_source": "Markets Insider (BMN)",
         "quote_url": "https://markets.businessinsider.com/bonds/space_exploration_techs_corpdl-notes_202626-31_regs-Bond-2031-usu8531haa87",
-        "quote_status": "價格 92.34 · BMN · 2026-12-03",
+        "quote_status": "價格 92.32 · BMN · 2026-12-04",
         "history": [
           {
             "date": "2026-11-26",
@@ -4796,6 +4814,12 @@
             "ytm": 7.37,
             "spread_bps": 246,
             "price": 92.34
+          },
+          {
+            "date": "2026-12-04",
+            "ytm": 7.37,
+            "spread_bps": 246,
+            "price": 92.32
           }
         ],
         "terms_status": "verified",
@@ -4865,13 +4889,13 @@
         "currency": "USD",
         "identifier": "67066GAR5",
         "isin": "US67066GAR56",
-        "market_price": 95.53,
-        "market_yield": 5.64,
-        "spread_bps": 73,
-        "quote_date": "2026-12-03",
+        "market_price": 95.31,
+        "market_yield": 5.65,
+        "spread_bps": 74,
+        "quote_date": "2026-12-04",
         "quote_source": "Markets Insider (BMN)",
         "quote_url": "https://markets.businessinsider.com/bonds/nvidia_corpdl-notes_202626-31-Bond-2031-us67066gar56",
-        "quote_status": "價格 95.53 · BMN · 2026-12-03",
+        "quote_status": "價格 95.31 · BMN · 2026-12-04",
         "history": [
           {
             "date": "2026-11-26",
@@ -4902,6 +4926,12 @@
             "ytm": 5.64,
             "spread_bps": 73,
             "price": 95.53
+          },
+          {
+            "date": "2026-12-04",
+            "ytm": 5.65,
+            "spread_bps": 74,
+            "price": 95.31
           }
         ],
         "terms_status": "verified",
@@ -4915,13 +4945,13 @@
         "currency": "USD",
         "identifier": "30303MAF9",
         "isin": "US30303MAF95",
-        "market_price": 96.04,
+        "market_price": 95.72,
         "market_yield": 5.58,
         "spread_bps": 67,
-        "quote_date": "2026-12-03",
+        "quote_date": "2026-12-04",
         "quote_source": "Markets Insider (BMN)",
         "quote_url": "https://markets.businessinsider.com/bonds/meta_platforms_incdl-notes_202626-31-Bond-2031-us30303maf95",
-        "quote_status": "價格 96.04 · BMN · 2026-12-03",
+        "quote_status": "價格 95.72 · BMN · 2026-12-04",
         "history": [
           {
             "date": "2026-11-26",
@@ -4952,6 +4982,12 @@
             "ytm": 5.58,
             "spread_bps": 67,
             "price": 96.04
+          },
+          {
+            "date": "2026-12-04",
+            "ytm": 5.58,
+            "spread_bps": 67,
+            "price": 95.72
           }
         ],
         "terms_status": "verified",
@@ -4965,13 +5001,13 @@
         "currency": "USD",
         "identifier": "02079KCQ8",
         "isin": "US02079KCQ85",
-        "market_price": 97.86,
-        "market_yield": 5.42,
-        "spread_bps": 51,
-        "quote_date": "2026-12-03",
+        "market_price": 97.84,
+        "market_yield": 5.4,
+        "spread_bps": 49,
+        "quote_date": "2026-12-04",
         "quote_source": "Markets Insider (BMN)",
         "quote_url": "https://markets.businessinsider.com/bonds/alphabet_incdl-notes_202626-31-Bond-2031-us02079kcq85",
-        "quote_status": "價格 97.86 · BMN · 2026-12-03",
+        "quote_status": "價格 97.84 · BMN · 2026-12-04",
         "history": [
           {
             "date": "2026-11-26",
@@ -5002,6 +5038,12 @@
             "ytm": 5.42,
             "spread_bps": 51,
             "price": 97.86
+          },
+          {
+            "date": "2026-12-04",
+            "ytm": 5.4,
+            "spread_bps": 49,
+            "price": 97.84
           }
         ],
         "terms_status": "verified",
@@ -5186,7 +5228,7 @@
   },
   "data_quality": {
     "status": "valid",
-    "validated_at": "2026-12-04T09:58:07Z",
+    "validated_at": "2026-12-04T11:09:39Z",
     "errors": [],
     "warnings": [
       "市場價格為來源最新日線，不是券商即時報價",
@@ -6039,7 +6081,7 @@
         "meeting": "2027-01",
         "label": "2027-01 FOMC",
         "ticker": "ZQF27.CBT",
-        "price": 95.82,
+        "price": 95.815,
         "implied_rate": 4.18,
         "target_exp": "4.00% - 4.25%",
         "stance": "偏緊或升息定價",
@@ -6051,7 +6093,7 @@
         "meeting": "2027-03",
         "label": "2027-03 FOMC",
         "ticker": "ZQH27.CBT",
-        "price": 95.575,
+        "price": 95.57,
         "implied_rate": 4.43,
         "target_exp": "4.00% - 4.25%",
         "stance": "偏緊或升息定價",
@@ -6063,7 +6105,7 @@
         "meeting": "2027-06",
         "label": "2027-06 FOMC",
         "ticker": "ZQM27.CBT",
-        "price": 95.32,
+        "price": 95.315,
         "implied_rate": 4.68,
         "target_exp": "4.00% - 4.25%",
         "stance": "偏緊或升息定價",
@@ -7205,7 +7247,7 @@
         0.57,
         0.51,
         1.0,
-        0.41,
+        0.42,
         0.43,
         -0.07,
         0.63
@@ -7214,7 +7256,7 @@
         -0.01,
         -0.15,
         -0.21,
-        0.41,
+        0.42,
         1.0,
         0.73,
         -0.59,
@@ -7287,7 +7329,7 @@
         -0.09,
         0.13,
         1.0,
-        0.1,
+        0.11,
         0.17,
         -0.28,
         0.39
@@ -7296,7 +7338,7 @@
         -0.51,
         -0.68,
         -0.49,
-        0.1,
+        0.11,
         1.0,
         0.46,
         -0.67,
@@ -7361,7 +7403,7 @@
         0.56,
         0.2,
         0.02,
-        -0.4,
+        -0.41,
         0.09
       ],
       [
@@ -7372,7 +7414,7 @@
         0.75,
         0.67,
         -0.8,
-        0.35
+        0.34
       ],
       [
         0.39,
@@ -7397,21 +7439,21 @@
       [
         -0.53,
         -0.55,
-        -0.4,
+        -0.41,
         -0.8,
         -0.9,
         -0.89,
         1.0,
-        -0.2
+        -0.19
       ],
       [
         0.16,
         0.09,
         0.09,
-        0.35,
+        0.34,
         0.16,
         0.27,
-        -0.2,
+        -0.19,
         1.0
       ]
     ],
@@ -7544,7 +7586,7 @@
         101.45,
         101.88,
         104.39,
-        105.23
+        105.27
       ],
       "usdtwd": [
         32.94,
@@ -7596,7 +7638,7 @@
         4186.7,
         3898.9,
         3665.8,
-        3663.4
+        3669.1
       ],
       "wti": [
         72.53,
@@ -7622,7 +7664,7 @@
         90.42,
         104.12,
         82.4,
-        82.97
+        82.64
       ]
     },
     "source": "Yahoo Finance (日線月結重採樣)",

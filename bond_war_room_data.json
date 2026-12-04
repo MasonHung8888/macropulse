@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T09:58:37Z",
+  "updated_at": "2026-12-04T11:10:05Z",
   "as_of": "2026-12-03",
   "summary": {
     "stress_score": 53.2,
@@ -1131,7 +1131,7 @@
       "coupon": 9.75,
       "currency": "USD",
       "identifier": "21873SAG3",
-      "market_price": 77.53,
+      "market_price": 77.48,
       "market_yield": 16.98,
       "spread_bps": 1206,
       "quote_date": "2026-12-04",
@@ -1173,7 +1173,7 @@
           "date": "2026-12-04",
           "ytm": 16.98,
           "spread_bps": 1206,
-          "price": 77.53
+          "price": 77.48
         }
       ],
       "source_url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000183/ex411.htm"
@@ -1184,7 +1184,7 @@
       "coupon": 7.0,
       "currency": "USD",
       "identifier": "XS2854422818",
-      "market_price": 86.78,
+      "market_price": 86.71,
       "market_yield": 10.24,
       "spread_bps": 532,
       "quote_date": "2026-12-04",
@@ -1226,7 +1226,7 @@
           "date": "2026-12-04",
           "ytm": 10.24,
           "spread_bps": 532,
-          "price": 86.78
+          "price": 86.71
         }
       ],
       "source_url": "https://group.softbank/en/ir/stock/bond"
@@ -1237,7 +1237,7 @@
       "coupon": 4.8,
       "currency": "USD",
       "identifier": "68389XDK8",
-      "market_price": 83.24,
+      "market_price": 83.47,
       "market_yield": 8.46,
       "spread_bps": 346,
       "quote_date": "2026-12-04",
@@ -1279,7 +1279,7 @@
           "date": "2026-12-04",
           "ytm": 8.46,
           "spread_bps": 346,
-          "price": 83.24
+          "price": 83.47
         }
       ],
       "source_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312525220445/d31817dex41.htm"
@@ -1290,7 +1290,7 @@
       "coupon": 5.35,
       "currency": "USD",
       "identifier": "84615QAA1",
-      "market_price": 92.32,
+      "market_price": 92.3,
       "market_yield": 7.37,
       "spread_bps": 245,
       "quote_date": "2026-12-04",
@@ -1332,7 +1332,7 @@
           "date": "2026-12-04",
           "ytm": 7.37,
           "spread_bps": 245,
-          "price": 92.32
+          "price": 92.3
         }
       ],
       "source_url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-Announces-Pricing-of-25-Billion-Inaugural-Bond-Issuance-2026-33VwNgsx3O/default.aspx"
@@ -1343,10 +1343,10 @@
       "coupon": 5.875,
       "currency": "USD",
       "identifier": "595112CB7",
-      "market_price": 99.43,
-      "market_yield": 5.91,
-      "spread_bps": 91,
-      "quote_date": "2026-12-03",
+      "market_price": 99.52,
+      "market_yield": 5.98,
+      "spread_bps": 98,
+      "quote_date": "2026-12-04",
       "quote_source": "Markets Insider (BMN)",
       "quote_url": "https://markets.businessinsider.com/bonds/micron_technology_incdl-notes_202323-33-bond-2033-us595112cb74",
       "quote_status": "公開報價",
@@ -1374,6 +1374,12 @@
           "ytm": 5.91,
           "spread_bps": 91,
           "price": 99.43
+        },
+        {
+          "date": "2026-12-04",
+          "ytm": 5.98,
+          "spread_bps": 98,
+          "price": 99.52
         }
       ],
       "source_url": "https://markets.businessinsider.com/bonds/micron_technology_incdl-notes_202323-33-bond-2033-us595112cb74"
@@ -1384,7 +1390,7 @@
       "coupon": 5.15,
       "currency": "USD",
       "identifier": "11135FBY6",
-      "market_price": 96.9,
+      "market_price": 97.09,
       "market_yield": 5.88,
       "spread_bps": 96,
       "quote_date": "2026-12-04",
@@ -1426,7 +1432,7 @@
           "date": "2026-12-04",
           "ytm": 5.88,
           "spread_bps": 96,
-          "price": 96.9
+          "price": 97.09
         }
       ],
       "source_url": "https://www.sec.gov/Archives/edgar/data/1730168/000114036124033072/ny20032136x6_ex4-2.htm"
@@ -1437,10 +1443,10 @@
       "coupon": 4.5,
       "currency": "USD",
       "identifier": "24703DBS9",
-      "market_price": 95.23,
+      "market_price": 95.25,
       "market_yield": 5.81,
       "spread_bps": 89,
-      "quote_date": "2026-12-03",
+      "quote_date": "2026-12-04",
       "quote_source": "Markets Insider (BMN)",
       "quote_url": "https://markets.businessinsider.com/bonds/dell_intern_llc-bond-2031-us24703dbs99",
       "quote_status": "公開報價",
@@ -1468,6 +1474,12 @@
           "ytm": 5.81,
           "spread_bps": 89,
           "price": 95.23
+        },
+        {
+          "date": "2026-12-04",
+          "ytm": 5.81,
+          "spread_bps": 89,
+          "price": 95.25
         }
       ],
       "source_url": "https://markets.businessinsider.com/bonds/dell_intern_llc-bond-2031-us24703dbs99"
@@ -1478,7 +1490,7 @@
       "coupon": 4.5,
       "currency": "USD",
       "identifier": "67066GAR5",
-      "market_price": 95.31,
+      "market_price": 95.3,
       "market_yield": 5.65,
       "spread_bps": 73,
       "quote_date": "2026-12-04",
@@ -1520,7 +1532,7 @@
           "date": "2026-12-04",
           "ytm": 5.65,
           "spread_bps": 73,
-          "price": 95.31
+          "price": 95.3
         }
       ],
       "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000119312526275783/d48176dex42.htm"
@@ -1531,10 +1543,10 @@
       "coupon": 4.393,
       "currency": "USD",
       "identifier": "007903BF3",
-      "market_price": 92.2,
+      "market_price": 92.11,
       "market_yield": 5.61,
       "spread_bps": 61,
-      "quote_date": "2026-12-03",
+      "quote_date": "2026-12-04",
       "quote_source": "Markets Insider (BMN)",
       "quote_url": "https://markets.businessinsider.com/bonds/advanced_micro_devices_incdl-notes_202222-32-Bond-2032-us007903bf39",
       "quote_status": "公開報價",
@@ -1562,6 +1574,12 @@
           "ytm": 5.61,
           "spread_bps": 61,
           "price": 92.2
+        },
+        {
+          "date": "2026-12-04",
+          "ytm": 5.61,
+          "spread_bps": 61,
+          "price": 92.11
         }
       ],
       "source_url": "https://markets.businessinsider.com/bonds/advanced_micro_devices_incdl-notes_202222-32-Bond-2032-us007903bf39"
@@ -1572,7 +1590,7 @@
       "coupon": 4.55,
       "currency": "USD",
       "identifier": "30303MAF9",
-      "market_price": 95.72,
+      "market_price": 95.77,
       "market_yield": 5.58,
       "spread_bps": 66,
       "quote_date": "2026-12-04",
@@ -1614,7 +1632,7 @@
           "date": "2026-12-04",
           "ytm": 5.58,
           "spread_bps": 66,
-          "price": 95.72
+          "price": 95.77
         }
       ],
       "source_url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526201738/d109954d424b2.htm"
@@ -1625,7 +1643,7 @@
       "coupon": 4.8,
       "currency": "USD",
       "identifier": "023135EC6",
-      "market_price": 96.98,
+      "market_price": 96.96,
       "market_yield": 5.53,
       "spread_bps": 61,
       "quote_date": "2026-12-04",
@@ -1667,7 +1685,7 @@
           "date": "2026-12-04",
           "ytm": 5.53,
           "spread_bps": 61,
-          "price": 96.98
+          "price": 96.96
         }
       ],
       "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926081334/tm2619352d3_fwp.htm"
@@ -1681,7 +1699,7 @@
       "market_price": 87.38,
       "market_yield": 5.51,
       "spread_bps": 59,
-      "quote_date": "2026-12-03",
+      "quote_date": "2026-12-04",
       "quote_source": "Markets Insider (STU)",
       "quote_url": "https://markets.businessinsider.com/bonds/tsmc_arizona_corp-bond-2031-us872898ac52",
       "quote_status": "公開報價",
@@ -1709,6 +1727,12 @@
           "ytm": 5.51,
           "spread_bps": 59,
           "price": 87.38
+        },
+        {
+          "date": "2026-12-04",
+          "ytm": 5.51,
+          "spread_bps": 59,
+          "price": 87.38
         }
       ],
       "source_url": "https://markets.businessinsider.com/bonds/tsmc_arizona_corp-bond-2031-us872898ac52"
@@ -1719,7 +1743,7 @@
       "coupon": 4.875,
       "currency": "USD",
       "identifier": "02079KCQ8",
-      "market_price": 97.84,
+      "market_price": 97.8,
       "market_yield": 5.4,
       "spread_bps": 48,
       "quote_date": "2026-12-04",
@@ -1761,7 +1785,7 @@
           "date": "2026-12-04",
           "ytm": 5.4,
           "spread_bps": 48,
-          "price": 97.84
+          "price": 97.8
         }
       ],
       "source_url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526342390/d171253dex46.htm"
@@ -1772,7 +1796,7 @@
       "coupon": 5.2,
       "currency": "USD",
       "identifier": "594918DB7",
-      "market_price": 99.81,
+      "market_price": 99.75,
       "market_yield": 5.23,
       "spread_bps": 31,
       "quote_date": "2026-12-04",
@@ -1814,7 +1838,7 @@
           "date": "2026-12-04",
           "ytm": 5.23,
           "spread_bps": 31,
-          "price": 99.81
+          "price": 99.75
         }
       ],
       "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526442618/d150456d424b2.htm"
@@ -2451,9 +2475,9 @@
     "vix": {
       "label": "VIX 股市波動",
       "symbol": "^VIX",
-      "latest": 20.95,
-      "d1_pct": 13.49,
-      "chg_30d_pct": 7.71,
+      "latest": 20.56,
+      "d1_pct": 11.38,
+      "chg_30d_pct": 5.71,
       "as_of": "2026-12-04",
       "labels": [
         "2026-08-03",
@@ -2637,7 +2661,7 @@
         19.26,
         18.38,
         18.46,
-        20.95
+        20.56
       ],
       "source": "Yahoo Finance"
     },
@@ -3051,9 +3075,9 @@
       },
       {
         "name": "銅金比 (×1000)",
-        "latest": 1.52,
-        "d1_pct": 2.01,
-        "chg_30d_pct": -3.24,
+        "latest": 1.521,
+        "d1_pct": 2.04,
+        "chg_30d_pct": -3.21,
         "as_of": "2026-12-04",
         "labels": [
           "2026-07-30",
@@ -3237,7 +3261,7 @@
           1.5161,
           1.5192,
           1.4904,
-          1.5204
+          1.5208
         ],
         "desc": "實體經濟景氣與工業需求溫度計，同步領先長端美債殖利率"
       },
@@ -3639,15 +3663,6 @@
       "auto_classified": true
     },
     {
-      "title": "US real estate outlook – Edition December 2026 - UBS",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPTEdMRW5ZendCejh4Y3FfUzJWekVZWUJnMjhMUUtERENBaVRRWHRBd0NTSlkwY2NObGpmbm03Y2NRMVNSYXlwSjcwLXV3ZklsRlZDcEpVd24ydVVaQ0pZNWNRVGRGVWkxX1huSGExUHpwRjVSZUhKUHBObkpUc2oyODBtRnVSUVQzNHFLNG1kRklHLVVsbTVHclN3U25xNmZQX0VONzl0VnZXMEI4SWt3ekNFV29IOWpIb3JSY3YzMUVCQ19WYklqV2VUekJYSmpmQXhJTzlyN1F5RTR2S3ZLTHF1ZGlHRVhRWDVvUGRVSlJ5dTAzb3BTX0lIdEJaemtBVFhQcA?oc=5",
-      "published_at": "Thu, 03 Dec 2026 08:43:41 GMT",
-      "source": "UBS",
-      "sentiment": "中性",
-      "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
-      "auto_classified": true
-    },
-    {
       "title": "US banks tap Fed repo facility for $65 billion as month-end funding pressure weighs - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOC05bDB2dHBFMkhuRW1IcTNTSWx3WnNYYVlEcGl4VDJhZmlGaU9CanVxU3FCN1oyNGFaUzZuV1piZ09QSXA2MFFuVGQ3R0RrME56QmhvRkdmN0dWSE5lUllEZk44S3c3cl8zUmdVN2toWFNvZXJKZzN6SGk0dDVaZnc5LXVZNHYtS3NDYjVMNA?oc=5",
       "published_at": "Tue, 01 Dec 2026 10:59:56 GMT",
@@ -3657,19 +3672,28 @@
       "auto_classified": true
     },
     {
-      "title": "2027 economic and market outlook - Fidelity Investments",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNazk1SWlkR0kxVUJrdThCMmhUVi12eXJ4ZS1haHNtbmdMelRQN3RwQkd4RlRlaVhxOEhjcUtYMVdMZU5KeEFiMFlPVVVCaUtJdVlXS2N2NGVMSEFxSml5djNGbnlXQVMwVnBZV3lDMmRuZDcyVUxRQ1F2VkVHZGFGX18xNDI3clQ2N011ZjlaOEs?oc=5",
-      "published_at": "Fri, 04 Dec 2026 05:26:46 GMT",
-      "source": "Fidelity Investments",
+      "title": "US real estate outlook – Edition December 2026 - UBS",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPTEdMRW5ZendCejh4Y3FfUzJWekVZWUJnMjhMUUtERENBaVRRWHRBd0NTSlkwY2NObGpmbm03Y2NRMVNSYXlwSjcwLXV3ZklsRlZDcEpVd24ydVVaQ0pZNWNRVGRGVWkxX1huSGExUHpwRjVSZUhKUHBObkpUc2oyODBtRnVSUVQzNHFLNG1kRklHLVVsbTVHclN3U25xNmZQX0VONzl0VnZXMEI4SWt3ekNFV29IOWpIb3JSY3YzMUVCQ19WYklqV2VUekJYSmpmQXhJTzlyN1F5RTR2S3ZLTHF1ZGlHRVhRWDVvUGRVSlJ5dTAzb3BTX0lIdEJaemtBVFhQcA?oc=5",
+      "published_at": "Thu, 03 Dec 2026 08:43:41 GMT",
+      "source": "UBS",
       "sentiment": "中性",
       "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
       "auto_classified": true
     },
     {
-      "title": "You asked, we answered — What is gold's optimal portfolio weight in various macro environments? - World Gold Council",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNEt1T2FoM0Y2MlRGOWphRXZmR09HTkhqZmZyejM5bXMySVVtTUlTcjd5dzlDbF9OaTBqV0hSbUlVV0oxVDAyeUlhYzVfVzNOWnloaEZwR1NvZWhVQUdBVEt3V0hZMk1DZHRmX2szMkRodmJydEhOX2NDQ2JIa1JMTnl6a29CQkxua3BhX2tCdzFiT053MVIzQ1NCT3lnZEw5QUM2LW1uSG91dENYUTQwdzZMazU3Yk96Q29R?oc=5",
-      "published_at": "Fri, 04 Dec 2026 08:54:26 GMT",
-      "source": "World Gold Council",
+      "title": "Manage liquidity risk efficiently - Silicon Valley Bank",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQV2sxRjRIcHYzcmlpQjZ4SVIyTnRnWWFDZmppNVl5VExITHRNZC1DNktMTWV5bHdSUUdMMEFlWUNETy0ydGNTZ3FoX2RiTDZ3cFUyaVk2bko3bkxxWm5iWG1DU0tLbDNqZWEtYnhZRy00Qm1tVGtVSGxqUmx4dmxRWjNNT2VGUzFzb3RzY0hqRzhGZ2s2VDBRV3I0WUN4ck5LT1A0UzJzMA?oc=5",
+      "published_at": "Mon, 30 Nov 2026 08:00:00 GMT",
+      "source": "Silicon Valley Bank",
+      "sentiment": "中性",
+      "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
+      "auto_classified": true
+    },
+    {
+      "title": "The stock market is rebounding into a vacuum - GoldBroker",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5QbXd4TVNLeUJGNDFiSFNOV1lucU9DX2g3bGo5VUNRLWh5VWtzdlk4TmpZaTBXMHFDMjEyR1l4Mm5YamVCTjVjcENQTkdvNUNWYXhZZHhqeGphNFowdHBjcHJsNG9Ndw?oc=5",
+      "published_at": "Fri, 04 Dec 2026 10:13:17 GMT",
+      "source": "GoldBroker",
       "sentiment": "中性",
       "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
       "auto_classified": true
