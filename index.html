@@ -9112,10 +9112,12 @@
         pill.className = 'ml-auto text-xs px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-700 dark:text-amber-300 font-medium';
       }
       if (healthCard) healthCard.className = 'rounded-xl border border-emerald-500/30 bg-emerald-500/10 px-4 py-3 text-sm text-emerald-800 dark:text-emerald-200';
-      if (healthCard) healthCard.firstElementChild.textContent = '資料包已通過完整性檢查';
+      if (healthCard) healthCard.firstElementChild.textContent = quality.status === 'valid' ? '資料結構與基本範圍檢查通過' : '資料已載入，部分指標仍待驗證';
       if (healthDetail) {
         const marketDate = payload.snapshots?.sp500?.as_of || '未標示';
-        healthDetail.textContent = `S&P 500／NASDAQ 等市場價格為 Yahoo Finance 最新日線（可能延遲），資料日 ${marketDate}；台股收盤來自 TWSE，M1B／M2 來自中央銀行，美國總經來自 FRED，跨國年度資料來自世界銀行。此處不是券商即時行情。`;
+        const validationDate = quality.validated_at ? new Date(quality.validated_at).toLocaleString('zh-TW') : '未提供';
+        const warnings = Array.isArray(quality.warnings) && quality.warnings.length ? ` 注意：${quality.warnings.slice(0, 3).join('；')}` : '';
+        healthDetail.textContent = `資料包檢查時間 ${validationDate}；市場日線資料日 ${marketDate}。通過基本結構及範圍檢查不代表所有來源都即時或無誤。S&P 500／NASDAQ 為可能延遲日線；台股收盤來自 TWSE，美國總經來自 FRED，跨國年度資料來自世界銀行。${warnings}`;
       }
 
       renderErpChart();
@@ -16657,7 +16659,13 @@
 
       const pills = [
         fl ? { label: 'Fed 淨流動性', val: `$${fl.net_liquidity_trillions}T (${fl.mom_change_pct >= 0 ? '+' : ''}${fl.mom_change_pct}%)`, tone: fl.mom_change_pct >= 0 ? 'emerald' : 'rose', tab: 'dashboard' } : null,
-        rw ? { label: '薩姆規則 / 10Y-2Y', val: `${rw.sahm}% / ${rw.spread_10y2y >= 0 ? '+' : ''}${rw.spread_10y2y}%`, tone: rw.sahm >= 0.5 ? 'rose' : (rw.spread_10y2y < 0 ? 'amber' : 'emerald'), tab: 'dashboard' } : null,
+        rw ? (() => {
+          const sahm = Number.isFinite(rw.sahm_value) ? rw.sahm_value : (Number.isFinite(rw.sahm) ? rw.sahm : null);
+          const spread = Number.isFinite(rw.spread_10y2y) ? rw.spread_10y2y : null;
+          const fmt = value => value === null ? '—' : `${value >= 0 ? '+' : ''}${value.toFixed(2)}%`;
+          const tone = sahm !== null && sahm >= 0.5 ? 'rose' : (spread !== null && spread < 0 ? 'amber' : 'emerald');
+          return { label: '薩姆規則 / 10Y-2Y', val: `${fmt(sahm)} / ${fmt(spread)}`, tone, tab: 'dashboard' };
+        })() : null,
         erp ? { label: '美股 ERP 股債比', val: `${erp.erp >= 0 ? '+' : ''}${erp.erp}% (${erp.sp500_forward_pe}x)`, tone: erp.erp >= 0 ? 'emerald' : 'amber', tab: 'dashboard' } : null,
         bw ? { label: '美債戰情室壓力', val: `${bw.stress_score}/100 · ${bw.regime_key === 'systemic_crisis' ? '系統危機' : bw.regime_key === 'selective_credit' ? '挑客戶' : '平穩'}`, tone: bw.stress_score >= 60 ? 'rose' : (bw.stress_score >= 40 ? 'amber' : 'emerald'), tab: 'bondwar' } : null,
         tw ? { label: '台股底部評分', val: `${tw.total_score}/100`, tone: tw.total_score >= 65 ? 'emerald' : (tw.total_score >= 45 ? 'amber' : 'rose'), tab: 'taiwan' } : fg ? { label: '恐慌貪婪指數', val: `${fg.score} (${fg.rating})`, tone: fg.score < 35 ? 'rose' : (fg.score > 65 ? 'emerald' : 'amber'), tab: 'trader' } : null,
