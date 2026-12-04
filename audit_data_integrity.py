@@ -207,6 +207,19 @@ for b in bw_bonds:
     if b.get("market_yield") is not None and (not b.get("quote_date") or not b.get("quote_url")):
         errors.append(f"bond_war_room_data.json ai_bond {b.get('issuer')} lacks quote_date/quote_url")
 
+# AI Compute data integrity checks
+ac = load("ai_compute_data.json")
+if ac.get("unit") != "USD/GPU/Hour":
+    errors.append("ai_compute_data.json unit must be USD/GPU/Hour")
+if len(ac.get("gpu_cards", [])) < 12:
+    errors.append(f"ai_compute_data.json expected >=12 gpu_cards, got {len(ac.get('gpu_cards', []))}")
+if not ac.get("source_health"):
+    errors.append("ai_compute_data.json lacks source_health")
+for card in ac.get("gpu_cards", []):
+    p = card.get("latest_price")
+    if p is not None and (not isinstance(p, (int, float)) or p <= 0 or p > 50):
+        errors.append(f"ai_compute_data.json {card.get('gpu_model')} invalid price: {p}")
+
 if errors:
     print("DATA INTEGRITY AUDIT FAILED")
     for error in errors:

@@ -257,7 +257,8 @@ def fetch_vastai(now_iso: str, today_date: str) -> list[dict]:
         if not b["prices"]:
             continue
         med_price = round(float(median(b["prices"])), 4)
-        util = round(b["rented_gpus"] / b["total_gpus"] * 100, 1) if b["total_gpus"] > 0 else None
+        # Vast.ai 公開 offers 端點僅列出可租節點時 rented_gpus 為 0；僅在實際觀測到已租數時才計算出租率，否則誠實為 None
+        util = round(b["rented_gpus"] / b["total_gpus"] * 100, 1) if (b["total_gpus"] > 0 and b["rented_gpus"] > 0) else None
         rows.append({
             "gpu_model": model, "source": "Vast.ai", "quote_date": today_date,
             "quote_time": now_iso, "fetched_at": now_iso, "price_usd_gpu_hr": med_price,
@@ -477,6 +478,7 @@ def export_json(conn: sqlite3.Connection, now_iso: str, today_date: str) -> dict
         gpu_cards.append({
             "gpu_model": m_name, "vendor": cat["vendor"], "arch": cat["arch"], "vram_gb": cat["vram_gb"],
             "status": "active",
+            "is_stale": primary["latest_date"] != today_date,
             "latest_price": latest,
             "prev_day_price": prev_day,
             "chg_24h_pct": _pct_change(latest, prev_day),

@@ -17056,7 +17056,7 @@
                 <div class="text-xs font-bold text-slate-900 dark:text-white">${c.gpu_model}</div>
                 <div class="text-[11px] text-slate-500 dark:text-slate-400">${c.arch || ''} · ${c.vram_gb ? c.vram_gb + 'GB' : ''}</div>
               </div>
-              <span class="text-[10px] font-bold px-2 py-0.5 rounded-full border ${active ? 'bg-cyan-500/15 text-cyan-700 dark:text-cyan-300 border-cyan-500/30' : 'bg-slate-200 dark:bg-slate-800 text-slate-500 border-slate-300 dark:border-slate-700'}">${active ? c.source : 'N/A'}</span>
+              <span class="text-[10px] font-bold px-2 py-0.5 rounded-full border ${active ? (c.is_stale ? 'bg-amber-500/15 text-amber-700 dark:text-amber-300 border-amber-500/30' : 'bg-cyan-500/15 text-cyan-700 dark:text-cyan-300 border-cyan-500/30') : 'bg-slate-200 dark:bg-slate-800 text-slate-500 border-slate-300 dark:border-slate-700'}">${active ? (c.is_stale ? c.source + ' · 過期' : c.source) : 'N/A'}</span>
             </div>
             <div class="flex items-baseline justify-between">
               <div class="text-2xl font-extrabold tabular-nums text-slate-900 dark:text-white">${active ? '$' + Number(c.latest_price).toFixed(2) : 'N/A'}<span class="text-xs font-normal text-slate-500 ml-1">/hr</span></div>
@@ -17311,6 +17311,32 @@
       }
 
       if (charts.acPrice) charts.acPrice.destroy();
+      if (labels.length <= 1) {
+        const barLabels = filtered.map(s => `${s.gpu_model} (${s.source})`);
+        const barVals = filtered.map(s => s.latest_price);
+        charts.acPrice = new Chart(canvas.getContext('2d'), {
+          type: 'bar',
+          data: {
+            labels: barLabels,
+            datasets: [{
+              label: `最新單日價格 (${labels[0] || '—'} · USD/GPU/hr)`,
+              data: barVals,
+              backgroundColor: filtered.map((_, idx) => palette[idx % palette.length]),
+              borderRadius: 6,
+            }]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: { legend: { labels: { color: textColor() } } },
+            scales: {
+              x: { ticks: { color: textColor() }, grid: { display: false } },
+              y: { ticks: { color: textColor(), callback: v => `$${v}` }, grid: { color: gridColor() } }
+            }
+          }
+        });
+        return;
+      }
       charts.acPrice = new Chart(canvas.getContext('2d'), {
         type: 'line',
         data: { labels, datasets },
