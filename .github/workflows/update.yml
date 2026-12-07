@@ -30,34 +30,24 @@ jobs:
         run: pip install --disable-pip-version-check -r requirements.txt
       - name: Update AI compute GPU pricing data
         id: aicompute
-        continue-on-error: true
         timeout-minutes: 8
         run: python update_ai_compute.py
       - name: Update macro and market data
         id: macro
-        continue-on-error: true
         timeout-minutes: 25
         run: python update_macro_data.py
       - name: Update Taiwan market data
         id: taiwan
-        continue-on-error: true
         timeout-minutes: 12
         run: python update_tw_bottom_data.py
       - name: Update technology earnings data
         id: earnings
-        continue-on-error: true
         timeout-minutes: 8
         run: python update_tech_earnings.py
       - name: Update US bond war room data
         id: bondwar
-        continue-on-error: true
         timeout-minutes: 8
         run: python update_bond_war_room.py
-      - name: Update AI compute price data
-        id: aicompute
-        continue-on-error: true
-        timeout-minutes: 8
-        run: python update_ai_compute.py
       - name: Audit production data integrity
         id: audit
         run: |
@@ -71,13 +61,13 @@ jobs:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
         run: python send_morning_brief.py
       - name: Commit updated JSON
-        if: always() && steps.audit.outcome == 'success'
+        if: success() && steps.audit.outcome == 'success'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add macro_live_data.json tw_bottom_data.json tw_bottom_prev.json tech_earnings_data.json bond_war_room_data.json bond_war_room_archive.json ai_compute_data.json data/ai_compute.db
           if ! git diff --staged --quiet; then
-            git commit -m "chore: auto-update macro, taiwan bottom, tech earnings, bond war room and ai compute data"
+            git commit -m "chore: auto-update macro, taiwan bottom and tech earnings data"
             git pull --rebase origin main
             git push
           fi
