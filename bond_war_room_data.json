@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T00:43:35Z",
+  "updated_at": "2026-12-08T11:54:33Z",
   "as_of": "2026-12-07",
   "summary": {
     "stress_score": 46.3,
@@ -2475,12 +2475,11 @@
     "vix": {
       "label": "VIX 股市波動",
       "symbol": "^VIX",
-      "latest": 23.26,
-      "d1_pct": 7.34,
-      "chg_30d_pct": 26.48,
-      "as_of": "2026-12-07",
+      "latest": 22.2,
+      "d1_pct": -4.56,
+      "chg_30d_pct": 26.71,
+      "as_of": "2026-12-08",
       "labels": [
-        "2026-08-04",
         "2026-08-05",
         "2026-08-06",
         "2026-08-07",
@@ -2569,10 +2568,10 @@
         "2026-12-02",
         "2026-12-03",
         "2026-12-04",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-08"
       ],
       "data": [
-        16.5,
         15.81,
         15.15,
         14.9,
@@ -2661,7 +2660,8 @@
         18.38,
         18.46,
         21.67,
-        23.26
+        23.26,
+        22.2
       ],
       "source": "Yahoo Finance"
     },
@@ -2670,7 +2670,7 @@
       "symbol": "^MOVE",
       "latest": 94.25,
       "d1_pct": 4.22,
-      "chg_30d_pct": -11.79,
+      "chg_30d_pct": -11.78,
       "as_of": "2026-12-07",
       "labels": [
         "2026-07-29",
@@ -3075,12 +3075,11 @@
       },
       {
         "name": "銅金比 (×1000)",
-        "latest": 1.466,
-        "d1_pct": -0.64,
-        "chg_30d_pct": -3.55,
-        "as_of": "2026-12-07",
+        "latest": 1.474,
+        "d1_pct": 1.97,
+        "chg_30d_pct": -3.45,
+        "as_of": "2026-12-08",
         "labels": [
-          "2026-07-31",
           "2026-08-03",
           "2026-08-04",
           "2026-08-05",
@@ -3169,10 +3168,10 @@
           "2026-12-02",
           "2026-12-03",
           "2026-12-04",
-          "2026-12-07"
+          "2026-12-07",
+          "2026-12-08"
         ],
         "data": [
-          1.5681,
           1.5915,
           1.5942,
           1.5563,
@@ -3261,7 +3260,8 @@
           1.5192,
           1.4904,
           1.4749,
-          1.4655
+          1.4453,
+          1.4738
         ],
         "desc": "實體經濟景氣與工業需求溫度計，同步領先長端美債殖利率"
       },
@@ -3656,19 +3656,19 @@
       "auto_classified": true
     },
     {
-      "title": "Treasury Yields vs Fed Guidance and Why Warsh Wants Markets to Judge - StoneX",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNFZ2OC1UUlZsVDdYZ19ENTZsNnM4TTZ4OTNCVS03X0tjY1lxbkZvWTFNWkhiQUJSVWFfRU9uNWRsMU9VcXJqQXJFallzXzlVWkFaaHl3bHNTLTlEOXNUTUNUak10NDJLYm1wNFpQWGlqWnRSRC14dVM4OUlyRUVSbjVUWUtYNTRPX2Fhd05PdVF6NGdRY0QyM1ZQcTg5Nk1GSlFhM3lTOA?oc=5",
-      "published_at": "Mon, 07 Dec 2026 16:52:37 GMT",
+      "title": "Treasury Yields vs U.S. Stocks and the Gap in Fed Tightening - StoneX",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb1Z5UXJDRXJwOWc2TlAya1lOczV4M0x3dGNMVHd5UzE3UUxXS3hQclEtWFZiZHdWZFEtYXZFUGhCUmwxNTlQWUg2anFSdjNfT2FZU1ExLWpHSUVrc0lTWVJRRzY5aFZKS3RYNWdUN05aOElzTEJ1R1dFQ2VFaGw3a2QyZ1RMbkJTdGNKV01sM09VcWRGTXZDOUdHT1YtNzA?oc=5",
+      "published_at": "Mon, 07 Dec 2026 09:02:50 GMT",
       "source": "StoneX",
       "sentiment": "中性",
       "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
       "auto_classified": true
     },
     {
-      "title": "US real estate outlook – Edition December 2026 - UBS",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPTEdMRW5ZendCejh4Y3FfUzJWekVZWUJnMjhMUUtERENBaVRRWHRBd0NTSlkwY2NObGpmbm03Y2NRMVNSYXlwSjcwLXV3ZklsRlZDcEpVd24ydVVaQ0pZNWNRVGRGVWkxX1huSGExUHpwRjVSZUhKUHBObkpUc2oyODBtRnVSUVQzNHFLNG1kRklHLVVsbTVHclN3U25xNmZQX0VONzl0VnZXMEI4SWt3ekNFV29IOWpIb3JSY3YzMUVCQ19WYklqV2VUekJYSmpmQXhJTzlyN1F5RTR2S3ZLTHF1ZGlHRVhRWDVvUGRVSlJ5dTAzb3BTX0lIdEJaemtBVFhQcA?oc=5",
-      "published_at": "Thu, 03 Dec 2026 08:43:41 GMT",
-      "source": "UBS",
+      "title": "Will the Fed ‘shock people’ at its December 2026 meeting? Fed’s Waller thinks a half-point hike may be needed - Chase Bank",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeHBOQ2lWZlFzc1MyMnZsUmpMbzFyd2tHVUVnZFhvcm02bnhWcnBYRVdWQUc3VXE2MG9xV0dhS0JKX19UdlE5S1pDNVBrNEN5WEtzc2V4a0J3V0dsUXhFM05FR0VLOHhQSHhXUjhkVGE2WWs4d0UzM2FfVDE4dWpDTkpGYzhrWF9PUHZ5V0l3YmtBSG5tLTZkM1pkdEFjNVJZbXRxQmRtSG5NczdITUlxQjFWYmtwOWhad1BJTDBhRTZRZGRaa3hYN3loLTk1d0lfdGpXcw?oc=5",
+      "published_at": "Wed, 02 Dec 2026 17:40:10 GMT",
+      "source": "Chase Bank",
       "sentiment": "中性",
       "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
       "auto_classified": true
@@ -3678,15 +3678,6 @@
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aZTNoVVVLbHNNZnlZODlUQW1fY2plVGJMN3RiODJJMVJrekFVWW81bW9zS0RjeUltVzFCSUNBUTU0b3FUWU9uZ2wtUHRjTm40SmNkWnd6bnRDRG85QlkxMDFIb3FRUEd3d1E4eERqYkpRWXNFaXc?oc=5",
       "published_at": "Wed, 02 Dec 2026 02:05:00 GMT",
       "source": "BigGo Finance",
-      "sentiment": "中性",
-      "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
-      "auto_classified": true
-    },
-    {
-      "title": "You asked, we answered — What is gold's optimal portfolio weight in various macro environments? - World Gold Council",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNEt1T2FoM0Y2MlRGOWphRXZmR09HTkhqZmZyejM5bXMySVVtTUlTcjd5dzlDbF9OaTBqV0hSbUlVV0oxVDAyeUlhYzVfVzNOWnloaEZwR1NvZWhVQUdBVEt3V0hZMk1DZHRmX2szMkRodmJydEhOX2NDQ2JIa1JMTnl6a29CQkxua3BhX2tCdzFiT053MVIzQ1NCT3lnZEw5QUM2LW1uSG91dENYUTQwdzZMazU3Yk96Q29R?oc=5",
-      "published_at": "Fri, 04 Dec 2026 08:54:26 GMT",
-      "source": "World Gold Council",
       "sentiment": "中性",
       "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
       "auto_classified": true
@@ -3714,6 +3705,15 @@
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5QbXd4TVNLeUJGNDFiSFNOV1lucU9DX2g3bGo5VUNRLWh5VWtzdlk4TmpZaTBXMHFDMjEyR1l4Mm5YamVCTjVjcENQTkdvNUNWYXhZZHhqeGphNFowdHBjcHJsNG9Ndw?oc=5",
       "published_at": "Fri, 04 Dec 2026 10:13:17 GMT",
       "source": "GoldBroker",
+      "sentiment": "中性",
+      "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
+      "auto_classified": true
+    },
+    {
+      "title": "The $9 Trillion Refinancing Cliff: Why Fiscal Dominance Will Force the Fed’s Hand - Financial Sense",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNelhoVGh2NUFQb0lhY2N5TUUtcl9YTjQtZFc0cEVwMl9TdnMxYUhyUzhIbkpKLUZ0Rk9YWFVNRzB3LXVRNDRoMWw0ZmpXUlFzd0M4dUhpQ0VtdVJCbXJGclhjTGtkZ2JHaDg1NlpxTHY3MzlPSWF6dlQzelNndUlKTVNqaHRpbm5hbzNfZXAtV2xVVVhuRmpYY0l0QXNnVE1lSXNIMlZYazJPOWhrZVdTZ01R?oc=5",
+      "published_at": "Fri, 04 Dec 2026 23:38:00 GMT",
+      "source": "Financial Sense",
       "sentiment": "中性",
       "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
       "auto_classified": true
