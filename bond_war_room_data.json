@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T07:50:13Z",
+  "updated_at": "2026-12-09T12:49:30Z",
   "as_of": "2026-12-08",
   "summary": {
     "stress_score": 48.9,
@@ -2475,12 +2475,11 @@
     "vix": {
       "label": "VIX 股市波動",
       "symbol": "^VIX",
-      "latest": 21.83,
-      "d1_pct": -6.15,
-      "chg_30d_pct": 24.6,
-      "as_of": "2026-12-08",
+      "latest": 22.6,
+      "d1_pct": 3.53,
+      "chg_30d_pct": 33.65,
+      "as_of": "2026-12-09",
       "labels": [
-        "2026-08-05",
         "2026-08-06",
         "2026-08-07",
         "2026-08-10",
@@ -2569,10 +2568,10 @@
         "2026-12-03",
         "2026-12-04",
         "2026-12-07",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ],
       "data": [
-        15.81,
         15.15,
         14.9,
         15.46,
@@ -2661,7 +2660,8 @@
         18.46,
         21.67,
         23.26,
-        21.83
+        21.83,
+        22.6
       ],
       "source": "Yahoo Finance"
     },
@@ -3075,9 +3075,9 @@
       },
       {
         "name": "銅金比 (×1000)",
-        "latest": 1.483,
-        "d1_pct": 2.41,
-        "chg_30d_pct": -3.58,
+        "latest": 1.482,
+        "d1_pct": 2.28,
+        "chg_30d_pct": -3.7,
         "as_of": "2026-12-09",
         "labels": [
           "2026-08-04",
@@ -3261,7 +3261,7 @@
           1.4749,
           1.4453,
           1.4485,
-          1.4834
+          1.4815
         ],
         "desc": "實體經濟景氣與工業需求溫度計，同步領先長端美債殖利率"
       },
@@ -3667,15 +3667,6 @@
   },
   "news": [
     {
-      "title": "Treasury Yields Snapshot: December 4, 2026 - Advisor Perspectives",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR1ZLSVFWWHY2cVlXWkxsMkstTDc0cXktTFVkakVSaXNfNzBSWG96Z1V3V1VRZFhpeElyWXExNlg5dTFhblU0b3hlNEsweEFTX1BRamg0VzRXbUhvZ2ZCRHhpOWdCUmpuR0dBWjMySEZkVnlpcFVRTU1jN25SSzV5d09NUDh5aXVkd2gzLVlOeW92Y2ppVHpMSUoySGRwM25XT3JNbg?oc=5",
-      "published_at": "Fri, 04 Dec 2026 08:00:00 GMT",
-      "source": "Advisor Perspectives",
-      "sentiment": "中性",
-      "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
-      "auto_classified": true
-    },
-    {
       "title": "Treasury Yields vs U.S. Stocks and the Gap in Fed Tightening - StoneX",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb1Z5UXJDRXJwOWc2TlAya1lOczV4M0x3dGNMVHd5UzE3UUxXS3hQclEtWFZiZHdWZFEtYXZFUGhCUmwxNTlQWUg2anFSdjNfT2FZU1ExLWpHSUVrc0lTWVJRRzY5aFZKS3RYNWdUN05aOElzTEJ1R1dFQ2VFaGw3a2QyZ1RMbkJTdGNKV01sM09VcWRGTXZDOUdHT1YtNzA?oc=5",
       "published_at": "Mon, 07 Dec 2026 09:02:50 GMT",
@@ -3694,10 +3685,10 @@
       "auto_classified": true
     },
     {
-      "title": "You asked, we answered — What is gold's optimal portfolio weight in various macro environments? - World Gold Council",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNEt1T2FoM0Y2MlRGOWphRXZmR09HTkhqZmZyejM5bXMySVVtTUlTcjd5dzlDbF9OaTBqV0hSbUlVV0oxVDAyeUlhYzVfVzNOWnloaEZwR1NvZWhVQUdBVEt3V0hZMk1DZHRmX2szMkRodmJydEhOX2NDQ2JIa1JMTnl6a29CQkxua3BhX2tCdzFiT053MVIzQ1NCT3lnZEw5QUM2LW1uSG91dENYUTQwdzZMazU3Yk96Q29R?oc=5",
-      "published_at": "Fri, 04 Dec 2026 08:54:26 GMT",
-      "source": "World Gold Council",
+      "title": "2027 CLA Outlook: What Higher Yields, Broader Growth Mean for Portfolios - CliftonLarsonAllen (CLA)",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5vRjJYV25Kd0VUV1NaMWtMOTNSVXVEUVlaV0gzMnRiSmdxT3V3dHBmM0ptcnJmQ2tGM1RBNDBIYmxfSzVmRk5pYnduOC1MMFhjdm43dkl2Z0djS3RoWlZHRlJ1allxZjRRY3VseFhYSlUyTm1CdURB?oc=5",
+      "published_at": "Tue, 08 Dec 2026 21:43:25 GMT",
+      "source": "CliftonLarsonAllen (CLA)",
       "sentiment": "中性",
       "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
       "auto_classified": true
@@ -3705,19 +3696,10 @@
     {
       "title": "Oil Jump Sends 30-Year Yields to Two-Decade High - EnergyNow.com",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUWk2WC1hN18wT1RfM3dHUFA4N1RoVkNJSVNtdVJYaTZWQzhJbXlLV2RHcTlNVTRRa3dFcWJWMXkwQWI5QS1FdnFsTGg3ZjVQVE8xbjE3QjBuYUQyZEpzMHZzZGd2UzFfNlZqUnRXc1ljRGVWV25OUERiQnRiU0ZRMThjS1hWdw?oc=5",
-      "published_at": "Mon, 07 Dec 2026 14:32:34 GMT",
+      "published_at": "Wed, 09 Dec 2026 00:20:17 GMT",
       "source": "EnergyNow.com",
       "sentiment": "利空",
       "reason": "自動初判：標題出現利率彈升、利差擴大或鷹派風險訊號（jump），增加債市壓力。",
-      "auto_classified": true
-    },
-    {
-      "title": "US real estate outlook – Edition December 2026 - UBS",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPazRhUkpab3NsWFNrYklkWGZiNmlweW5sMUNpTzFKSl83Mm1oUlpFbTJvbDRIN2FxaExTZ1d6MjVlNzFaRWxseE1lOVI3T21aX0FXMm1KbDRTbm5Vbl8zQ201SFhTTzlxR3g4WFJ6QXFTcGpuSW9tVEFXN0dQWmJ1Qlc1c3E0WDVINVN4ek1GS2h1VjJZV2xBdFdweFFEWVBsMXNZcnQyQkNLRVlMU1p0aVFtR1NqdkR2S29EVDJyQ0Q2SGl6VFF3QXRzeWVqbms3TE1rcEx5XzRoSlZ6ckdibjhpMVFlZGJVbENjRGhZMHhheExLbW9Sck5BVlU2ZEZKZlZjeg?oc=5",
-      "published_at": "Sat, 05 Dec 2026 11:15:21 GMT",
-      "source": "UBS",
-      "sentiment": "中性",
-      "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
       "auto_classified": true
     },
     {
@@ -3734,6 +3716,24 @@
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdWtXREZvRFNyekhCMzlzYTJFQW9ORXF0MGdYeTRnLW9TYjY2eENVbG1LblJ6eS04U3JRRnBNVkk4Ymp3bzhXdFIxS2Y0WUxaLXVlamFOdnZxbG5RR2Nfd2xZaVpyNldkT09scHhBUmpBQ2g0YXpMbDhxaGNRWlVRLS0zekw4NTBWc1k3c2szY1lTWDV4NldXSHh2YkU3OFl5S080?oc=5",
       "published_at": "Mon, 07 Dec 2026 09:48:40 GMT",
       "source": "Real Investment Advice",
+      "sentiment": "中性",
+      "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
+      "auto_classified": true
+    },
+    {
+      "title": "CICC: After the yield curve inversion - 富途牛牛",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeGxNNDczSWdjTTFZOGpuVzl4MXk3WGdKbVFleGI4TnMzTGVpTHZCVGZJZGFBYXdnejRDakpra3l2ekZsUGJKRkdsNnlRVWRndEtlT3YtaWZRNEEyaEJjSU9HX1dhU29ka292RjRyNFg5TmlhMGc4bFlsODFJeW5aRHRKb0FtUQ?oc=5",
+      "published_at": "Tue, 08 Dec 2026 09:56:15 GMT",
+      "source": "富途牛牛",
+      "sentiment": "中性",
+      "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
+      "auto_classified": true
+    },
+    {
+      "title": "Gold and the Fed: What Matters Beyond the Rate Decision - GoldSilver",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOX3p6bkRQRXBNODVQSi1ZSDdHbE1yTzN5b19aUjR4cjFyQ1R6cDJicXVhLXF6M2w0WHNhLXhwbGFrci1aV0o1b3hUeGFkdzBIcVNJWXhtTjM1ckVZQVp1M19vRlJkemNaQjBWY0dtMTNNY3FLYzJBV3drcjRpTUV0VER5U01mUjV1WEdaUy0zd2RkOFB3VFByY1dtbUdmQUF3TEE?oc=5",
+      "published_at": "Mon, 07 Dec 2026 14:08:33 GMT",
+      "source": "GoldSilver",
       "sentiment": "中性",
       "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
       "auto_classified": true
