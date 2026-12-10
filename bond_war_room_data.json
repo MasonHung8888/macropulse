@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T04:13:14Z",
+  "updated_at": "2026-12-10T10:39:31Z",
   "as_of": "2026-12-09",
   "summary": {
     "stress_score": 42.6,
@@ -2475,12 +2475,11 @@
     "vix": {
       "label": "VIX 股市波動",
       "symbol": "^VIX",
-      "latest": 20.73,
-      "d1_pct": -5.04,
-      "chg_30d_pct": 22.59,
-      "as_of": "2026-12-09",
+      "latest": 21.35,
+      "d1_pct": 2.99,
+      "chg_30d_pct": 24.13,
+      "as_of": "2026-12-10",
       "labels": [
-        "2026-08-06",
         "2026-08-07",
         "2026-08-10",
         "2026-08-11",
@@ -2569,10 +2568,10 @@
         "2026-12-04",
         "2026-12-07",
         "2026-12-08",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-10"
       ],
       "data": [
-        15.15,
         14.9,
         15.46,
         15.28,
@@ -2661,7 +2660,8 @@
         21.67,
         23.26,
         21.83,
-        20.73
+        20.73,
+        21.35
       ],
       "source": "Yahoo Finance"
     },
@@ -3075,12 +3075,11 @@
       },
       {
         "name": "銅金比 (×1000)",
-        "latest": 1.479,
-        "d1_pct": 2.13,
-        "chg_30d_pct": -3.85,
-        "as_of": "2026-12-09",
+        "latest": 1.482,
+        "d1_pct": 0.98,
+        "chg_30d_pct": -3.97,
+        "as_of": "2026-12-10",
         "labels": [
-          "2026-08-04",
           "2026-08-05",
           "2026-08-06",
           "2026-08-07",
@@ -3169,10 +3168,10 @@
           "2026-12-04",
           "2026-12-07",
           "2026-12-08",
-          "2026-12-09"
+          "2026-12-09",
+          "2026-12-10"
         ],
         "data": [
-          1.5942,
           1.5563,
           1.556,
           1.4933,
@@ -3261,7 +3260,8 @@
           1.4749,
           1.4453,
           1.4485,
-          1.4793
+          1.4677,
+          1.4821
         ],
         "desc": "實體經濟景氣與工業需求溫度計，同步領先長端美債殖利率"
       },
@@ -3688,8 +3688,8 @@
   "news": [
     {
       "title": "Five Things to Watch in Fixed-Income Markets in 2027 - CME Group",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNRHVZWjRQODdMTk0xc0FXTWZ0bnMtN19SVTV4S1pXaEdVUUpuTmtMQW1XalFiX3E4QXhTWkZ6dVlDZHZCbnF3LWdlQTdTYnV2VDdtd1dBc1hLQlJWX3M5b2NRdG5ORkFMRE0wYXA1S19acGFYUW1ya25fb3pGdlZNOUZ2dkt3UTFDMWd5RE01cl9YYUxhazNIajQtNTdrTjQ0VEN1NXJuWFkxdnJURkdGeVl0LU96Tk5sc2xxVHo4Rng1ZS1YQmg1NUU1MWM2Qm5KNGN6RXNjUzBKaUQ0WWdpT3U3azh5aG5ibVFqY1doc1BzNDBLbkhYQXNBVHVxRGx4U1kzX3AwWTdLdw?oc=5",
-      "published_at": "Thu, 10 Dec 2026 00:18:21 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM0RQZXlXbzVMZnA5c0d1UzF6R2V1aHNGRWFsQjg4YlNfY1pTMEYxVWc2NjlEUHBndzlaZ0V1WmdnRnl3bG1FRXBlNTlQYlNNYXdhcjhhLVhXbUsxcnV5VjI4cHY4bWM5ejRLcy1FUVJScVpELW9LYUp0bmJzdmhGX3dtV1lUd3RGUThxOXJ1aWVkS0g3NjVLUm9UVG5mTE5xTmQxUlRlRWlqVlVJM2VnNmJiYWI2ZC1YbFA3Qm9yelRFSEk?oc=5",
+      "published_at": "Thu, 10 Dec 2026 01:51:10 GMT",
       "source": "CME Group",
       "sentiment": "中性",
       "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
@@ -3723,6 +3723,15 @@
       "auto_classified": true
     },
     {
+      "title": "Fed unanimously raises rates; Treasury yields pull back - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYXV0enZIZDVXUW92REREdWRhVXJJSXh1OEtFZ1hlMG1OUUpFUVF1aEhZWHQ1bUQ2WUozWndrM0hLendReTZjLTFyQlpDdHRweGVXOTd4Rk1xVlYzajd0MFdndk9RbFpWZDZFNnVNMlhmQkZkbFJTN3FYOEQ2NE1oZkFEQlhrWnJadzhWZjcyX2l6cFhvOTNEWlpDWEZKSzVpWnc?oc=5",
+      "published_at": "Wed, 09 Dec 2026 21:07:41 GMT",
+      "source": "Yahoo Finance",
+      "sentiment": "中性",
+      "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
+      "auto_classified": true
+    },
+    {
       "title": "2027 CLA Outlook: What Higher Yields, Broader Growth Mean for Portfolios - CliftonLarsonAllen (CLA)",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5vRjJYV25Kd0VUV1NaMWtMOTNSVXVEUVlaV0gzMnRiSmdxT3V3dHBmM0ptcnJmQ2tGM1RBNDBIYmxfSzVmRk5pYnduOC1MMFhjdm43dkl2Z0djS3RoWlZHRlJ1allxZjRRY3VseFhYSlUyTm1CdURB?oc=5",
       "published_at": "Tue, 08 Dec 2026 21:43:25 GMT",
@@ -3745,15 +3754,6 @@
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdWtXREZvRFNyekhCMzlzYTJFQW9ORXF0MGdYeTRnLW9TYjY2eENVbG1LblJ6eS04U3JRRnBNVkk4Ymp3bzhXdFIxS2Y0WUxaLXVlamFOdnZxbG5RR2Nfd2xZaVpyNldkT09scHhBUmpBQ2g0YXpMbDhxaGNRWlVRLS0zekw4NTBWc1k3c2szY1lTWDV4NldXSHh2YkU3OFl5S080?oc=5",
       "published_at": "Mon, 07 Dec 2026 09:48:40 GMT",
       "source": "Real Investment Advice",
-      "sentiment": "中性",
-      "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
-      "auto_classified": true
-    },
-    {
-      "title": "10-Year T-Note Futures - CME Group",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNWhIaWlXWFY4ajBONGFXdmJUcEg2dHlpLXRBUkFadGtoWDNwR0FKWGZ3TWlCaW1Ld3YxRm5GanJISDhKQVM0VnpNYWZiR3l4UVN6Zlo1ZVRrc3hxX0habjY1SXRSTUVOdW9sd25pcm9pb3FTd0xibTFFVDRuRzc1VUJrTGRyd1BHS0hpdw?oc=5",
-      "published_at": "Mon, 07 Dec 2026 21:44:46 GMT",
-      "source": "CME Group",
       "sentiment": "中性",
       "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
       "auto_classified": true
