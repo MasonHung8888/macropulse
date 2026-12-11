@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11 03:45:26",
+  "last_updated": "2026-12-11 18:57:13",
   "timezone": "Asia/Taipei",
   "total_count": 9,
   "data": [
@@ -23,7 +23,7 @@
       "_quality_metadata": {
         "status": "confirmed",
         "source": "YAHOO_FINANCE_LIVE",
-        "verified_at": "2026-12-11 03:45:26",
+        "verified_at": "2026-12-11 18:57:13",
         "source_url": "https://finance.yahoo.com/"
       }
     },
@@ -36,7 +36,7 @@
       "date": "2027-03-03",
       "timeSlot": "—",
       "period": "—",
-      "consensusEps": "$4.25",
+      "consensusEps": "$4.26",
       "epsYoy": "—",
       "consensusRev": "$38.8B",
       "revYoy": "—",
@@ -47,7 +47,7 @@
       "_quality_metadata": {
         "status": "confirmed",
         "source": "YAHOO_FINANCE_LIVE",
-        "verified_at": "2026-12-11 03:45:26",
+        "verified_at": "2026-12-11 18:57:13",
         "source_url": "https://finance.yahoo.com/"
       }
     },
@@ -62,7 +62,7 @@
       "period": "—",
       "consensusEps": "$5.16",
       "epsYoy": "—",
-      "consensusRev": "NT$1707.8B",
+      "consensusRev": "NT$1710.4B",
       "revYoy": "—",
       "badgeColor": "slate",
       "focusPoints": [],
@@ -71,7 +71,7 @@
       "_quality_metadata": {
         "status": "confirmed",
         "source": "YAHOO_FINANCE_LIVE",
-        "verified_at": "2026-12-11 03:45:26",
+        "verified_at": "2026-12-11 18:57:13",
         "source_url": "https://finance.yahoo.com/"
       }
     },
@@ -95,7 +95,7 @@
       "_quality_metadata": {
         "status": "confirmed",
         "source": "YAHOO_FINANCE_LIVE",
-        "verified_at": "2026-12-11 03:45:26",
+        "verified_at": "2026-12-11 18:57:13",
         "source_url": "https://finance.yahoo.com/"
       }
     },
@@ -119,7 +119,7 @@
       "_quality_metadata": {
         "status": "confirmed",
         "source": "YAHOO_FINANCE_LIVE",
-        "verified_at": "2026-12-11 03:45:26",
+        "verified_at": "2026-12-11 18:57:13",
         "source_url": "https://finance.yahoo.com/"
       }
     },
@@ -143,7 +143,7 @@
       "_quality_metadata": {
         "status": "confirmed",
         "source": "YAHOO_FINANCE_LIVE",
-        "verified_at": "2026-12-11 03:45:26",
+        "verified_at": "2026-12-11 18:57:13",
         "source_url": "https://finance.yahoo.com/"
       }
     },
@@ -167,7 +167,7 @@
       "_quality_metadata": {
         "status": "confirmed",
         "source": "YAHOO_FINANCE_LIVE",
-        "verified_at": "2026-12-11 03:45:26",
+        "verified_at": "2026-12-11 18:57:13",
         "source_url": "https://finance.yahoo.com/"
       }
     },
@@ -191,7 +191,7 @@
       "_quality_metadata": {
         "status": "confirmed",
         "source": "YAHOO_FINANCE_LIVE",
-        "verified_at": "2026-12-11 03:45:26",
+        "verified_at": "2026-12-11 18:57:13",
         "source_url": "https://finance.yahoo.com/"
       }
     },
@@ -215,13 +215,13 @@
       "_quality_metadata": {
         "status": "confirmed",
         "source": "YAHOO_FINANCE_LIVE",
-        "verified_at": "2026-12-11 03:45:26",
+        "verified_at": "2026-12-11 18:57:13",
         "source_url": "https://finance.yahoo.com/"
       }
     }
   ],
   "_quality_metadata": {
-    "system_runtime": "2026-12-11 03:45:26",
+    "system_runtime": "2026-12-11 18:57:13",
     "data_source_status": {
       "twse_mops": "stale",
       "us_consensus": "available"
