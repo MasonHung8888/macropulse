@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-11T10:55:10Z",
+  "updated_at": "2026-12-11T11:41:21Z",
   "timezone": "UTC",
   "tw_m1b_m2": {
     "labels": [
@@ -1038,8 +1038,8 @@
       "realtime": false
     },
     "gold": {
-      "price": 3754.0,
-      "d1": 0.22,
+      "price": 3753.7,
+      "d1": 0.21,
       "as_of": "2026-12-11",
       "source": "Yahoo Finance daily close (may be delayed)",
       "realtime": false,
@@ -1049,8 +1049,8 @@
       }
     },
     "wti": {
-      "price": 77.23,
-      "d1": -5.71,
+      "price": 77.57,
+      "d1": -5.3,
       "as_of": "2026-12-11",
       "source": "Yahoo Finance daily close (may be delayed)",
       "realtime": false,
@@ -1060,15 +1060,15 @@
       }
     },
     "copper": {
-      "price": 5.53,
-      "d1": 1.03,
+      "price": 5.54,
+      "d1": 1.17,
       "as_of": "2026-12-11",
       "source": "Yahoo Finance daily close (may be delayed)",
       "realtime": false
     },
     "vix": {
-      "price": 26.1,
-      "d1": -0.5,
+      "price": 25.63,
+      "d1": -2.29,
       "as_of": "2026-12-11",
       "source": "Yahoo Finance daily close (may be delayed)",
       "realtime": false,
@@ -1155,15 +1155,15 @@
       "realtime": false
     },
     "dxy": {
-      "price": 105.09,
-      "d1": -0.55,
+      "price": 105.13,
+      "d1": -0.51,
       "as_of": "2026-12-11",
       "source": "Yahoo Finance daily close (may be delayed)",
       "realtime": false
     },
     "usdtwd": {
-      "price": 33.05,
-      "d1": 0.14,
+      "price": 33.04,
+      "d1": 0.13,
       "as_of": "2026-12-11",
       "source": "Yahoo Finance daily close (may be delayed)",
       "realtime": false
@@ -2550,7 +2550,7 @@
         4481.5,
         4186.7,
         3898.9,
-        3754.0
+        3753.7
       ],
       "source": "Yahoo Finance monthly history",
       "as_of": "2026-12"
@@ -2600,7 +2600,7 @@
         85.76,
         90.42,
         104.12,
-        77.24
+        77.57
       ],
       "source": "Yahoo Finance monthly history",
       "as_of": "2026-12"
@@ -2716,7 +2716,7 @@
         101.45,
         101.88,
         104.39,
-        105.09
+        105.13
       ],
       "source": "Yahoo Finance monthly history",
       "as_of": "2026-12"
@@ -2774,7 +2774,7 @@
         31.85,
         32.61,
         32.99,
-        33.05
+        33.04
       ],
       "source": "Yahoo Finance monthly history",
       "as_of": "2026-12"
@@ -3509,7 +3509,7 @@
     "TWD": 33.07
   },
   "crypto": {
-    "btc_price": 46886,
+    "btc_price": 46892,
     "stablecoin_market_cap_b": 241.4
   },
   "macro_indicators": {
@@ -4228,7 +4228,7 @@
   },
   "corporate_bonds": {
     "as_of": "2026-12-09",
-    "updated_at": "2026-12-11T10:55:22Z",
+    "updated_at": "2026-12-11T11:41:30Z",
     "frequency": "daily_business_day",
     "source": "ICE Data Indices, LLC via FRED",
     "source_url": "https://fred.stlouisfed.org/categories/32348",
@@ -5264,7 +5264,7 @@
   },
   "data_quality": {
     "status": "valid",
-    "validated_at": "2026-12-11T10:57:01Z",
+    "validated_at": "2026-12-11T11:41:50Z",
     "errors": [],
     "warnings": [
       "市場價格為來源最新日線，不是券商即時報價",
@@ -5539,7 +5539,7 @@
       "data_status": "published_official",
       "unit": "億美元 (USD 100M)",
       "is_projected": false,
-      "retrieved_at": "2026-12-11T10:56:44.780542+00:00"
+      "retrieved_at": "2026-12-11T11:41:40.126577+00:00"
     }
   },
   "macro_calendar": [
@@ -6091,7 +6091,7 @@
       "prob_cut": 0.0,
       "prob_hold": 22.0,
       "prob_hike": 78.0,
-      "futures_price": 95.935,
+      "futures_price": 95.933,
       "status_desc": "期貨定價顯示下次 FOMC 按兵不動 (Hold) 機率達 22.0%，降息機率 0.0%"
     },
     "terminal_rate": {
@@ -6105,7 +6105,7 @@
         "meeting": "2026-12",
         "label": "2026-12 FOMC",
         "ticker": "ZQZ26.CBT",
-        "price": 95.935,
+        "price": 95.933,
         "implied_rate": 4.07,
         "target_exp": "4.00% - 4.25%",
         "stance": "偏緊或升息定價",
@@ -6141,7 +6141,7 @@
         "meeting": "2027-06",
         "label": "2027-06 FOMC",
         "ticker": "ZQM27.CBT",
-        "price": 95.38,
+        "price": 95.375,
         "implied_rate": 4.62,
         "target_exp": "4.00% - 4.25%",
         "stance": "偏緊或升息定價",
@@ -7172,7 +7172,7 @@
         0.82,
         -0.03,
         -0.02,
-        -0.34,
+        -0.33,
         0.22,
         -0.19
       ],
@@ -7181,7 +7181,7 @@
         1.0,
         0.95,
         -0.0,
-        -0.15,
+        -0.16,
         -0.5,
         0.15,
         -0.13
@@ -7194,7 +7194,7 @@
         -0.09,
         -0.54,
         0.09,
-        -0.13
+        -0.14
       ],
       [
         -0.03,
@@ -7208,7 +7208,7 @@
       ],
       [
         -0.02,
-        -0.15,
+        -0.16,
         -0.09,
         0.25,
         1.0,
@@ -7217,7 +7217,7 @@
         0.11
       ],
       [
-        -0.34,
+        -0.33,
         -0.5,
         -0.54,
         -0.03,
@@ -7239,7 +7239,7 @@
       [
         -0.19,
         -0.13,
-        -0.13,
+        -0.14,
         0.41,
         0.11,
         0.18,
@@ -7296,7 +7296,7 @@
         1.0,
         0.73,
         -0.59,
-        0.14
+        0.15
       ],
       [
         0.31,
@@ -7323,7 +7323,7 @@
         0.54,
         0.49,
         0.62,
-        0.14,
+        0.15,
         0.39,
         0.32,
         1.0
@@ -7377,7 +7377,7 @@
         0.1,
         1.0,
         0.46,
-        -0.67,
+        -0.66,
         -0.17
       ],
       [
@@ -7395,7 +7395,7 @@
         0.3,
         0.21,
         -0.29,
-        -0.67,
+        -0.66,
         -0.68,
         1.0,
         -0.06
@@ -7437,7 +7437,7 @@
         0.96,
         1.0,
         0.49,
-        0.06,
+        0.05,
         -0.11,
         -0.31,
         0.13
@@ -7447,7 +7447,7 @@
         0.6,
         0.49,
         1.0,
-        0.72,
+        0.71,
         0.64,
         -0.79,
         0.33
@@ -7455,8 +7455,8 @@
       [
         0.26,
         0.19,
-        0.06,
-        0.72,
+        0.05,
+        0.71,
         1.0,
         0.91,
         -0.89,
@@ -7470,7 +7470,7 @@
         0.91,
         1.0,
         -0.88,
-        0.2
+        0.21
       ],
       [
         -0.45,
@@ -7488,7 +7488,7 @@
         0.13,
         0.33,
         0.09,
-        0.2,
+        0.21,
         -0.16,
         1.0
       ]
@@ -7622,7 +7622,7 @@
         101.45,
         101.88,
         104.39,
-        105.1
+        105.14
       ],
       "usdtwd": [
         32.94,
@@ -7648,7 +7648,7 @@
         31.85,
         32.57,
         32.99,
-        33.05
+        33.04
       ],
       "gold": [
         2812.5,
@@ -7674,7 +7674,7 @@
         4186.7,
         3898.9,
         3665.8,
-        3753.6
+        3754.1
       ],
       "wti": [
         72.53,
@@ -7700,7 +7700,7 @@
         90.42,
         104.12,
         82.4,
-        77.29
+        77.57
       ]
     },
     "source": "Yahoo Finance (日線月結重採樣)",
