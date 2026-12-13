@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-12T23:07:40Z",
+  "updated_at": "2026-12-13T09:44:33Z",
   "timezone": "UTC",
   "tw_m1b_m2": {
     "labels": [
@@ -1005,7 +1005,7 @@
       "realtime": false,
       "validation": {
         "status": "valid",
-        "age_days": 1
+        "age_days": 2
       }
     },
     "nasdaq": {
@@ -1016,7 +1016,7 @@
       "realtime": false,
       "validation": {
         "status": "valid",
-        "age_days": 1
+        "age_days": 2
       }
     },
     "taiex": {
@@ -1027,7 +1027,7 @@
       "realtime": false,
       "validation": {
         "status": "valid",
-        "age_days": 1
+        "age_days": 2
       }
     },
     "nikkei": {
@@ -1045,7 +1045,7 @@
       "realtime": false,
       "validation": {
         "status": "valid",
-        "age_days": 1
+        "age_days": 2
       }
     },
     "wti": {
@@ -1056,12 +1056,12 @@
       "realtime": false,
       "validation": {
         "status": "valid",
-        "age_days": 1
+        "age_days": 2
       }
     },
     "copper": {
-      "price": 5.39,
-      "d1": -1.57,
+      "price": 5.46,
+      "d1": -0.2,
       "as_of": "2026-12-11",
       "source": "Yahoo Finance daily close (may be delayed)",
       "realtime": false
@@ -1074,7 +1074,7 @@
       "realtime": false,
       "validation": {
         "status": "valid",
-        "age_days": 1
+        "age_days": 2
       }
     },
     "vix9d": {
@@ -1181,8 +1181,8 @@
     "fed_funds_rate": 4.14,
     "fed_target_upper": 4.25,
     "fed_target_lower": 4.0,
-    "fedwatch_next_cut_prob": 22.0,
-    "fedwatch_next_hold_prob": 78.0,
+    "fedwatch_next_cut_prob": 26.0,
+    "fedwatch_next_hold_prob": 74.0,
     "fedwatch_terminal_rate": 4.64,
     "fear_and_greed": 39.8,
     "fear_and_greed_rating": "恐慌",
@@ -3511,7 +3511,7 @@
     "TWD": 33.07
   },
   "crypto": {
-    "btc_price": 47903,
+    "btc_price": 48219,
     "stablecoin_market_cap_b": 241.6
   },
   "macro_indicators": {
@@ -3528,7 +3528,7 @@
       "evidence": "official_observation",
       "validation": {
         "status": "valid",
-        "age_days": 41,
+        "age_days": 42,
         "freshness_limit_days": 150,
         "expected_range": [
           -10,
@@ -3549,7 +3549,7 @@
       "evidence": "official_observation",
       "validation": {
         "status": "valid",
-        "age_days": 41,
+        "age_days": 42,
         "freshness_limit_days": 150,
         "expected_range": [
           -10,
@@ -3570,7 +3570,7 @@
       "evidence": "official_observation",
       "validation": {
         "status": "valid",
-        "age_days": 41,
+        "age_days": 42,
         "freshness_limit_days": 150,
         "expected_range": [
           0,
@@ -3591,7 +3591,7 @@
       "evidence": "official_observation",
       "validation": {
         "status": "valid",
-        "age_days": 41,
+        "age_days": 42,
         "freshness_limit_days": 150,
         "expected_range": [
           -2,
@@ -3612,7 +3612,7 @@
       "evidence": "official_observation",
       "validation": {
         "status": "valid",
-        "age_days": 72,
+        "age_days": 73,
         "freshness_limit_days": 150,
         "expected_range": [
           -50,
@@ -3633,7 +3633,7 @@
       "evidence": "official_observation",
       "validation": {
         "status": "valid",
-        "age_days": 72,
+        "age_days": 73,
         "freshness_limit_days": 150,
         "expected_range": [
           -30,
@@ -3654,7 +3654,7 @@
       "evidence": "official_observation",
       "validation": {
         "status": "valid",
-        "age_days": 41,
+        "age_days": 42,
         "freshness_limit_days": 150,
         "expected_range": [
           -5000,
@@ -3675,7 +3675,7 @@
       "evidence": "official_observation",
       "validation": {
         "status": "valid",
-        "age_days": 2,
+        "age_days": 3,
         "freshness_limit_days": 14,
         "expected_range": [
           -5,
@@ -3696,7 +3696,7 @@
       "evidence": "official_observation",
       "validation": {
         "status": "valid",
-        "age_days": 2,
+        "age_days": 3,
         "freshness_limit_days": 14,
         "expected_range": [
           -5,
@@ -3717,7 +3717,7 @@
       "evidence": "official_observation",
       "validation": {
         "status": "valid",
-        "age_days": 1,
+        "age_days": 2,
         "freshness_limit_days": 14,
         "expected_range": [
           -10,
@@ -3743,7 +3743,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 710,
+            "age_days": 711,
             "freshness_limit_days": 1200,
             "expected_range": [
               -30,
@@ -3764,7 +3764,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 1076,
+            "age_days": 1077,
             "freshness_limit_days": 1200,
             "expected_range": [
               -20,
@@ -3785,7 +3785,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 710,
+            "age_days": 711,
             "freshness_limit_days": 1200,
             "expected_range": [
               0,
@@ -3811,7 +3811,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 710,
+            "age_days": 711,
             "freshness_limit_days": 1200,
             "expected_range": [
               -30,
@@ -3832,7 +3832,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 710,
+            "age_days": 711,
             "freshness_limit_days": 1200,
             "expected_range": [
               -20,
@@ -3853,7 +3853,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 710,
+            "age_days": 711,
             "freshness_limit_days": 1200,
             "expected_range": [
               0,
@@ -3879,7 +3879,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 710,
+            "age_days": 711,
             "freshness_limit_days": 1200,
             "expected_range": [
               -30,
@@ -3900,7 +3900,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 710,
+            "age_days": 711,
             "freshness_limit_days": 1200,
             "expected_range": [
               -20,
@@ -3921,7 +3921,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 710,
+            "age_days": 711,
             "freshness_limit_days": 1200,
             "expected_range": [
               0,
@@ -3947,7 +3947,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 710,
+            "age_days": 711,
             "freshness_limit_days": 1200,
             "expected_range": [
               -30,
@@ -3968,7 +3968,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 710,
+            "age_days": 711,
             "freshness_limit_days": 1200,
             "expected_range": [
               -20,
@@ -3989,7 +3989,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 710,
+            "age_days": 711,
             "freshness_limit_days": 1200,
             "expected_range": [
               0,
@@ -4237,7 +4237,7 @@
   },
   "corporate_bonds": {
     "as_of": "2026-12-10",
-    "updated_at": "2026-12-12T23:07:51Z",
+    "updated_at": "2026-12-13T09:44:42Z",
     "frequency": "daily_business_day",
     "source": "ICE Data Indices, LLC via FRED",
     "source_url": "https://fred.stlouisfed.org/categories/32348",
@@ -5273,7 +5273,7 @@
   },
   "data_quality": {
     "status": "valid",
-    "validated_at": "2026-12-12T23:08:15Z",
+    "validated_at": "2026-12-13T09:45:07Z",
     "errors": [],
     "warnings": [
       "市場價格為來源最新日線，不是券商即時報價",
@@ -5548,7 +5548,7 @@
       "data_status": "published_official",
       "unit": "億美元 (USD 100M)",
       "is_projected": false,
-      "retrieved_at": "2026-12-12T23:08:04.789281+00:00"
+      "retrieved_at": "2026-12-13T09:44:57.836486+00:00"
     }
   },
   "macro_calendar": [
@@ -6096,12 +6096,12 @@
     "next_meeting": {
       "meeting": "2026-12",
       "label": "2026-12 FOMC",
-      "implied_rate": 4.07,
-      "prob_cut": 22.0,
-      "prob_hold": 78.0,
+      "implied_rate": 4.06,
+      "prob_cut": 26.0,
+      "prob_hold": 74.0,
       "prob_hike": 0.0,
-      "futures_price": 95.933,
-      "status_desc": "期貨定價顯示下次 FOMC 按兵不動 (Hold) 機率達 78.0%，降息機率 22.0%"
+      "futures_price": 95.938,
+      "status_desc": "期貨定價顯示下次 FOMC 按兵不動 (Hold) 機率達 74.0%，降息機率 26.0%"
     },
     "terminal_rate": {
       "meeting": "2027-06",
@@ -6114,25 +6114,25 @@
         "meeting": "2026-12",
         "label": "2026-12 FOMC",
         "ticker": "ZQZ26.CBT",
-        "price": 95.933,
-        "implied_rate": 4.07,
+        "price": 95.938,
+        "implied_rate": 4.06,
         "target_exp": "4.00% - 4.25% (降息定價中)",
         "stance": "降息機率上升",
-        "prob_cut": 22.0,
-        "prob_hold": 78.0,
+        "prob_cut": 26.0,
+        "prob_hold": 74.0,
         "prob_hike": 0.0
       },
       {
         "meeting": "2027-01",
         "label": "2027-01 FOMC",
         "ticker": "ZQF27.CBT",
-        "price": 95.835,
-        "implied_rate": 4.17,
+        "price": 95.84,
+        "implied_rate": 4.16,
         "target_exp": "4.25% - 4.50%",
         "stance": "偏緊或升息定價",
         "prob_cut": 0.0,
-        "prob_hold": 82.0,
-        "prob_hike": 18.0
+        "prob_hold": 86.0,
+        "prob_hike": 14.0
       },
       {
         "meeting": "2027-03",
@@ -6207,13 +6207,13 @@
         "2027-06"
       ],
       "forecast_rates": [
-        4.07,
-        4.17,
+        4.06,
+        4.16,
         4.42,
         4.64
       ]
     },
-    "desc": "聯邦基金目標利率現維持於 4.00% ~ 4.25%（有效利率 4.14%）。依據 CME 30天聯邦基金期貨定價，下次 FOMC 會議按兵不動機率達 78.0%，降息機率 22.0%；市場預期終端利率約 4.64%，反映市場定價 Higher for Longer 與長期中性利率抬升架構。",
+    "desc": "聯邦基金目標利率現維持於 4.00% ~ 4.25%（有效利率 4.14%）。依據 CME 30天聯邦基金期貨定價，下次 FOMC 會議按兵不動機率達 74.0%，降息機率 26.0%；市場預期終端利率約 4.64%，反映市場定價 Higher for Longer 與長期中性利率抬升架構。",
     "source": "FRED (DFEDTARU, DFEDTARL, FEDFUNDS) & CME 30-Day Fed Funds Futures (Yahoo Finance)",
     "source_url": "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html",
     "_quality_metadata": {
