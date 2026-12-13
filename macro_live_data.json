@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-13T09:44:33Z",
+  "updated_at": "2026-12-13T10:10:17Z",
   "timezone": "UTC",
   "tw_m1b_m2": {
     "labels": [
@@ -390,8 +390,8 @@
       "cap": 996753863.0,
       "price": 59.4,
       "d1": -4.5,
-      "w1": -6.75,
-      "ytd": 60.39,
+      "w1": null,
+      "ytd": null,
       "as_of": "2026-12-11",
       "size_basis": "TWSE daily traded value (TWD)",
       "source": "TWSE daily close; Yahoo Finance historical returns",
@@ -3511,7 +3511,7 @@
     "TWD": 33.07
   },
   "crypto": {
-    "btc_price": 48219,
+    "btc_price": 47956,
     "stablecoin_market_cap_b": 241.6
   },
   "macro_indicators": {
@@ -4237,7 +4237,7 @@
   },
   "corporate_bonds": {
     "as_of": "2026-12-10",
-    "updated_at": "2026-12-13T09:44:42Z",
+    "updated_at": "2026-12-13T10:10:31Z",
     "frequency": "daily_business_day",
     "source": "ICE Data Indices, LLC via FRED",
     "source_url": "https://fred.stlouisfed.org/categories/32348",
@@ -5273,7 +5273,7 @@
   },
   "data_quality": {
     "status": "valid",
-    "validated_at": "2026-12-13T09:45:07Z",
+    "validated_at": "2026-12-13T10:11:01Z",
     "errors": [],
     "warnings": [
       "市場價格為來源最新日線，不是券商即時報價",
@@ -5548,7 +5548,7 @@
       "data_status": "published_official",
       "unit": "億美元 (USD 100M)",
       "is_projected": false,
-      "retrieved_at": "2026-12-13T09:44:57.836486+00:00"
+      "retrieved_at": "2026-12-13T10:10:44.620567+00:00"
     }
   },
   "macro_calendar": [
