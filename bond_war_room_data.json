@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T14:29:49Z",
+  "updated_at": "2026-12-14T05:42:58Z",
   "as_of": "2026-12-11",
   "summary": {
     "stress_score": 46.6,
@@ -3075,12 +3075,11 @@
       },
       {
         "name": "銅金比 (×1000)",
-        "latest": 1.458,
-        "d1_pct": -0.12,
-        "chg_30d_pct": -6.94,
-        "as_of": "2026-12-11",
+        "latest": 1.454,
+        "d1_pct": 0.96,
+        "chg_30d_pct": -8.61,
+        "as_of": "2026-12-14",
         "labels": [
-          "2026-08-06",
           "2026-08-07",
           "2026-08-10",
           "2026-08-11",
@@ -3169,10 +3168,10 @@
           "2026-12-08",
           "2026-12-09",
           "2026-12-10",
-          "2026-12-11"
+          "2026-12-11",
+          "2026-12-14"
         ],
         "data": [
-          1.556,
           1.4933,
           1.4911,
           1.4884,
@@ -3261,7 +3260,8 @@
           1.4485,
           1.4677,
           1.4603,
-          1.4585
+          1.4398,
+          1.4536
         ],
         "desc": "實體經濟景氣與工業需求溫度計，同步領先長端美債殖利率"
       },
@@ -3751,10 +3751,10 @@
       "auto_classified": true
     },
     {
-      "title": "Five Things to Watch in Fixed-Income Markets in 2027 - CME Group",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNRHVZWjRQODdMTk0xc0FXTWZ0bnMtN19SVTV4S1pXaEdVUUpuTmtMQW1XalFiX3E4QXhTWkZ6dVlDZHZCbnF3LWdlQTdTYnV2VDdtd1dBc1hLQlJWX3M5b2NRdG5ORkFMRE0wYXA1S19acGFYUW1ya25fb3pGdlZNOUZ2dkt3UTFDMWd5RE01cl9YYUxhazNIajQtNTdrTjQ0VEN1NXJuWFkxdnJURkdGeVl0LU96Tk5sc2xxVHo4Rng1ZS1YQmg1NUU1MWM2Qm5KNGN6RXNjUzBKaUQ0WWdpT3U3azh5aG5ibVFqY1doc1BzNDBLbkhYQXNBVHVxRGx4U1kzX3AwWTdLdw?oc=5",
-      "published_at": "Thu, 10 Dec 2026 00:18:21 GMT",
-      "source": "CME Group",
+      "title": "Municipal Fixed Income Update November 2026 - Goldman Sachs Asset Management",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdW1LUzdndTUteTRKMUdHX2R0SEZyVHBPQ2JkYUxUS3QySVM3OVdKczVXalV2OEtCZ014a081OEZoUTJSWW1nZGFUd3pHTXBuMFFXRmliZW03MFJpMHJpNzRGYzdnM0pfRlUzLWlnUXZuMzFZenJnaFJIZUZJY1lMQW9faHV6NUk?oc=5",
+      "published_at": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "source": "Goldman Sachs Asset Management",
       "sentiment": "中性",
       "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
       "auto_classified": true
@@ -3769,9 +3769,18 @@
       "auto_classified": true
     },
     {
+      "title": "Five Things to Watch in Fixed-Income Markets in 2027 - CME Group",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNRHVZWjRQODdMTk0xc0FXTWZ0bnMtN19SVTV4S1pXaEdVUUpuTmtMQW1XalFiX3E4QXhTWkZ6dVlDZHZCbnF3LWdlQTdTYnV2VDdtd1dBc1hLQlJWX3M5b2NRdG5ORkFMRE0wYXA1S19acGFYUW1ya25fb3pGdlZNOUZ2dkt3UTFDMWd5RE01cl9YYUxhazNIajQtNTdrTjQ0VEN1NXJuWFkxdnJURkdGeVl0LU96Tk5sc2xxVHo4Rng1ZS1YQmg1NUU1MWM2Qm5KNGN6RXNjUzBKaUQ0WWdpT3U3azh5aG5ibVFqY1doc1BzNDBLbkhYQXNBVHVxRGx4U1kzX3AwWTdLdw?oc=5",
+      "published_at": "Thu, 10 Dec 2026 00:18:21 GMT",
+      "source": "CME Group",
+      "sentiment": "中性",
+      "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
+      "auto_classified": true
+    },
+    {
       "title": "The Federal Reserve's aggressive tightening has \"drained\" Wall Street liquidity! U.S. stocks face a dual challenge of AI returns and financing costs. - Moomoo",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWUdDYUx3bXVldWNUQlpFOGllMUJMR3JpajVXVGJUT1A3Yk9IY2xFZDhWRXdrYl9FWGhVdUZ5eFpja1pmTUFPLXI5aWNvTEJHVTR3aXJBTG5UcFZEWjM2Z3BZcTBFbzlNeThybm9UQ2tabUxnM0x1VDhtQVFIakpDcmNUdW91RU1YclpBczVBVmtqSEpaRlluMFlzekNzaGl0cU5BUzlrNDg4YW5RMzFKdQ?oc=5",
-      "published_at": "Fri, 11 Dec 2026 23:57:08 GMT",
+      "published_at": "Fri, 11 Dec 2026 23:47:38 GMT",
       "source": "Moomoo",
       "sentiment": "中性",
       "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
@@ -3787,28 +3796,19 @@
       "auto_classified": true
     },
     {
+      "title": "How a Fed Rate Decision Ripples Through Stocks, Bonds and the Dollar - StoneX",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOV2lzdkdMdUFRRDFjVU10VEVRYkZYNXRmRjU2enhDeVIteDhySlBoZmFObzlhdzJTYWUxVHJrTWd3dGJXUnp4cFpIRmxfZGwxQzhHMEZrbFZWMFpyU3F3b3RTekhoTnNwMHJpNkZ5eC1UVXphY0N0Mld4a21waFJTUko4a2lrbUZmc2UwYV80c1ZHczVpci1HUDQzYmhGaTdZMlU4YjBR?oc=5",
+      "published_at": "Thu, 10 Dec 2026 20:07:17 GMT",
+      "source": "StoneX",
+      "sentiment": "中性",
+      "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
+      "auto_classified": true
+    },
+    {
       "title": "Fed unanimously raises rates; Treasury yields pull back - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYXV0enZIZDVXUW92REREdWRhVXJJSXh1OEtFZ1hlMG1OUUpFUVF1aEhZWHQ1bUQ2WUozWndrM0hLendReTZjLTFyQlpDdHRweGVXOTd4Rk1xVlYzajd0MFdndk9RbFpWZDZFNnVNMlhmQkZkbFJTN3FYOEQ2NE1oZkFEQlhrWnJadzhWZjcyX2l6cFhvOTNEWlpDWEZKSzVpWnc?oc=5",
       "published_at": "Wed, 09 Dec 2026 21:07:41 GMT",
       "source": "Yahoo Finance",
-      "sentiment": "中性",
-      "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
-      "auto_classified": true
-    },
-    {
-      "title": "How a Fed Rate Decision Ripples Through Stocks, Bonds and the Dollar - www.stonex.com",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd29Yd1Q0RVd0eFgzTGlnYmhrNGtZVlhJRVFaOGFmRjN6cVZaNk5pbFl6S2pWSFVWS3lwb1RrUW5CdkFrYURENGl1S2xsbm82U183RF9rWkdya2hvNUdiVkxDTDJ6ODhQQkpWd1hjVjAwLThGaFNiRTZzTG5veUVMTVhPR014TVJWcGFBZU5TTjZBcE5VbGd0VW1saGIxUjd4M204clpNSkNyUQ?oc=5",
-      "published_at": "Thu, 10 Dec 2026 17:16:47 GMT",
-      "source": "www.stonex.com",
-      "sentiment": "中性",
-      "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
-      "auto_classified": true
-    },
-    {
-      "title": "Stock Market Liquidity Is Draining. 36 Years Of Data. - Real Investment Advice",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdWtXREZvRFNyekhCMzlzYTJFQW9ORXF0MGdYeTRnLW9TYjY2eENVbG1LblJ6eS04U3JRRnBNVkk4Ymp3bzhXdFIxS2Y0WUxaLXVlamFOdnZxbG5RR2Nfd2xZaVpyNldkT09scHhBUmpBQ2g0YXpMbDhxaGNRWlVRLS0zekw4NTBWc1k3c2szY1lTWDV4NldXSHh2YkU3OFl5S080?oc=5",
-      "published_at": "Mon, 07 Dec 2026 09:48:40 GMT",
-      "source": "Real Investment Advice",
       "sentiment": "中性",
       "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
       "auto_classified": true
