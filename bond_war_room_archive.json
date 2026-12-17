@@ -1,12 +1,12 @@
 {
   "weights": {
-    "ccc_yield": 0.188,
-    "hy_oas_mom": 0.1782,
-    "ig_oas_mom": 0.1188,
-    "sofr_iorb": 0.1584,
-    "fed_reserves": 0.1386,
-    "move_index": 0.1188,
-    "us10y_mom": 0.099
+    "ccc_yield": 0.1862,
+    "hy_oas_mom": 0.1864,
+    "ig_oas_mom": 0.1176,
+    "sofr_iorb": 0.1569,
+    "fed_reserves": 0.1373,
+    "move_index": 0.1176,
+    "us10y_mom": 0.098
   },
   "records": [
     {
@@ -283,6 +283,26 @@
         "move_index": 21.0,
         "us10y_mom": 0.8
       },
+      "verified": true,
+      "hit": false,
+      "miss_reason": "預期中性區間預期市場震盪可控，但隔日 SPY +3.29%、HY OAS -2.0bps；上調高敏度利差訊號權重。",
+      "actual_spy_d1": 3.29,
+      "actual_hy_oas_chg_bps": -2.0
+    },
+    {
+      "date": "2026-12-17",
+      "stress_score": 49.5,
+      "regime": "挑客戶（信用分層、只針對弱借款人收費）",
+      "regime_key": "selective_credit",
+      "signal_scores": {
+        "ccc_yield": 100.0,
+        "hy_oas_mom": 56.6,
+        "ig_oas_mom": 38.9,
+        "sofr_iorb": 40.0,
+        "fed_reserves": 42.0,
+        "move_index": 21.1,
+        "us10y_mom": 12.9
+      },
       "verified": false,
       "hit": null,
       "miss_reason": null
@@ -332,6 +352,21 @@
         "fed_reserves": 0.1386,
         "move_index": 0.1188,
         "us10y_mom": 0.099
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "evaluated_date": "2026-12-16",
+      "event": "權重自動校準",
+      "reason": "預期中性區間預期市場震盪可控，但隔日 SPY +3.29%、HY OAS -2.0bps；上調高敏度利差訊號權重。",
+      "weights": {
+        "ccc_yield": 0.1862,
+        "hy_oas_mom": 0.1864,
+        "ig_oas_mom": 0.1176,
+        "sofr_iorb": 0.1569,
+        "fed_reserves": 0.1373,
+        "move_index": 0.1176,
+        "us10y_mom": 0.098
       }
     }
   ],
