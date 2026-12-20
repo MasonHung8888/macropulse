@@ -196,11 +196,11 @@ def _fetch_fred_csv_batch(batch: list[str], observations: dict[str, list]) -> No
     url = f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={joined}"
     try:
         from curl_cffi import requests as curl_requests
-        response = curl_requests.get(url, timeout=60, impersonate="chrome")
+        response = curl_requests.get(url, timeout=10, impersonate="chrome")
         response.raise_for_status()
     except Exception:
         req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)"})
-        with urllib.request.urlopen(req, timeout=60) as resp:
+        with urllib.request.urlopen(req, timeout=10) as resp:
             raw_c = resp.read()
             class SimpleResponse:
                 content = raw_c
@@ -227,18 +227,22 @@ def _fetch_fred_csv_batch(batch: list[str], observations: dict[str, list]) -> No
                     continue
 
 
-def fetch_fred_observations(series_ids: list[str]) -> dict[str, list]:
+def fetch_fred_observations(series_ids: list[str], *, budget_seconds: int = 90) -> dict[str, list]:
     """一次讀取多個 FRED 官方序列：支援選配 FRED_API_KEY 官方 JSON、每批 5 條 CSV、及缺漏單條自動重試。"""
     observations = {series_id: [] for series_id in series_ids}
     api_key = os.environ.get("FRED_API_KEY", "").strip()
     remaining: list[str] = []
+    deadline = time.monotonic() + budget_seconds
 
     if api_key:
         for sid in series_ids:
+            if time.monotonic() >= deadline:
+                remaining.append(sid)
+                continue
             try:
                 api_url = f"https://api.stlouisfed.org/fred/series/observations?series_id={urllib.parse.quote(sid)}&api_key={urllib.parse.quote(api_key)}&file_type=json"
                 req = urllib.request.Request(api_url, headers={"User-Agent": "Mozilla/5.0"})
-                with urllib.request.urlopen(req, timeout=20) as resp:
+                with urllib.request.urlopen(req, timeout=min(10, max(1, deadline - time.monotonic()))) as resp:
                     payload = json.loads(resp.read().decode("utf-8"))
                 pts = []
                 for item in payload.get("observations", []):
@@ -259,14 +263,18 @@ def fetch_fred_observations(series_ids: list[str]) -> dict[str, list]:
 
     chunk_size = 5
     for start in range(0, len(remaining), chunk_size):
+        if time.monotonic() >= deadline:
+            print("  FRED 已達重試時間上限，交由各模組處理缺漏資料")
+            break
         chunk = remaining[start:start + chunk_size]
         try:
             _fetch_fred_csv_batch(chunk, observations)
         except Exception as exc:
             print(f"  FRED 官方序列批次讀取未果 ({','.join(chunk)}): {exc}")
+            continue
         # 防截斷單條重試：若批次中有任一序列筆數為 0，逐條單獨請求
         for sid in chunk:
-            if not observations[sid]:
+            if not observations[sid] and time.monotonic() < deadline:
                 try:
                     _fetch_fred_csv_batch([sid], observations)
                 except Exception as exc:
