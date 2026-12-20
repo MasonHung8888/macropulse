@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T06:46:08Z",
+  "updated_at": "2026-12-20T13:22:57Z",
   "market_date": "20261218",
   "market_status": "築底階段 (訊號增加，具性價比)",
   "model_score": {
@@ -34038,7 +34038,7 @@
         210.68,
         214.37,
         218.59,
-        219.92,
+        219.93,
         224.96,
         234.83,
         224.45,
@@ -34290,7 +34290,7 @@
         201.07,
         202.4,
         203.9,
-        205.1,
+        205.11,
         206.45,
         208.31,
         209.49,
@@ -43172,7 +43172,7 @@
           210.68,
           214.37,
           218.59,
-          219.92,
+          219.93,
           224.96,
           234.83,
           224.45,
@@ -43424,7 +43424,7 @@
           201.07,
           202.4,
           203.9,
-          205.1,
+          205.11,
           206.45,
           208.31,
           209.49,
@@ -53010,12 +53010,2337 @@
     ]
   },
   "backtest_data": {},
-  "options_max_pain": {},
+  "options_max_pain": {
+    "source": "TAIFEX Official OpenAPI",
+    "date": "20261218",
+    "underlying_close": 38437.38,
+    "official_pcr": {
+      "Date": "20261218",
+      "PutVolume": "406742",
+      "CallVolume": "456156",
+      "PutCallVolumeRatio%": "89.17",
+      "PutOI": "30645",
+      "CallOI": "80626",
+      "PutCallOIRatio%": "38.01"
+    },
+    "weekly": {
+      "contract_name": "TXO 202612W4 (期交所真實 OI)",
+      "max_pain_strike": 36100,
+      "pain_gap": -2337.38,
+      "pain_gap_pct": -6.08,
+      "pcr_ratio": 0.256,
+      "pcr_stage": "偏空警戒",
+      "total_call_oi": 40553,
+      "total_put_oi": 10400,
+      "max_call_oi_strike": 42900,
+      "max_put_oi_strike": 36000,
+      "estimated_box_low": 36000,
+      "estimated_box_high": 42900,
+      "strikes_data": [
+        {
+          "strike": 32400,
+          "call_oi": 2,
+          "put_oi": 664,
+          "total_payout_million": 1845.4
+        },
+        {
+          "strike": 32500,
+          "call_oi": 0,
+          "put_oi": 40,
+          "total_payout_million": 1796.7
+        },
+        {
+          "strike": 32600,
+          "call_oi": 1,
+          "put_oi": 59,
+          "total_payout_million": 1748.3
+        },
+        {
+          "strike": 32700,
+          "call_oi": 0,
+          "put_oi": 25,
+          "total_payout_million": 1700.1
+        },
+        {
+          "strike": 32800,
+          "call_oi": 1,
+          "put_oi": 55,
+          "total_payout_million": 1652.1
+        },
+        {
+          "strike": 32900,
+          "call_oi": 0,
+          "put_oi": 64,
+          "total_payout_million": 1604.3
+        },
+        {
+          "strike": 33000,
+          "call_oi": 1,
+          "put_oi": 438,
+          "total_payout_million": 1556.9
+        },
+        {
+          "strike": 33100,
+          "call_oi": 1,
+          "put_oi": 190,
+          "total_payout_million": 1511.6
+        },
+        {
+          "strike": 33200,
+          "call_oi": 1,
+          "put_oi": 31,
+          "total_payout_million": 1467.3
+        },
+        {
+          "strike": 33300,
+          "call_oi": 1,
+          "put_oi": 44,
+          "total_payout_million": 1423.2
+        },
+        {
+          "strike": 33400,
+          "call_oi": 1,
+          "put_oi": 48,
+          "total_payout_million": 1379.3
+        },
+        {
+          "strike": 33500,
+          "call_oi": 3,
+          "put_oi": 67,
+          "total_payout_million": 1335.6
+        },
+        {
+          "strike": 33600,
+          "call_oi": 0,
+          "put_oi": 22,
+          "total_payout_million": 1292.3
+        },
+        {
+          "strike": 33700,
+          "call_oi": 1,
+          "put_oi": 291,
+          "total_payout_million": 1249.1
+        },
+        {
+          "strike": 33800,
+          "call_oi": 2,
+          "put_oi": 34,
+          "total_payout_million": 1207.3
+        },
+        {
+          "strike": 33900,
+          "call_oi": 1,
+          "put_oi": 33,
+          "total_payout_million": 1165.8
+        },
+        {
+          "strike": 34000,
+          "call_oi": 2,
+          "put_oi": 273,
+          "total_payout_million": 1124.4
+        },
+        {
+          "strike": 34100,
+          "call_oi": 1,
+          "put_oi": 96,
+          "total_payout_million": 1084.4
+        },
+        {
+          "strike": 34200,
+          "call_oi": 3,
+          "put_oi": 26,
+          "total_payout_million": 1044.8
+        },
+        {
+          "strike": 34300,
+          "call_oi": 2,
+          "put_oi": 19,
+          "total_payout_million": 1005.4
+        },
+        {
+          "strike": 34400,
+          "call_oi": 1,
+          "put_oi": 23,
+          "total_payout_million": 966.1
+        },
+        {
+          "strike": 34500,
+          "call_oi": 3,
+          "put_oi": 147,
+          "total_payout_million": 927.0
+        },
+        {
+          "strike": 34600,
+          "call_oi": 2,
+          "put_oi": 47,
+          "total_payout_million": 888.6
+        },
+        {
+          "strike": 34700,
+          "call_oi": 5,
+          "put_oi": 66,
+          "total_payout_million": 850.4
+        },
+        {
+          "strike": 34800,
+          "call_oi": 2,
+          "put_oi": 98,
+          "total_payout_million": 812.6
+        },
+        {
+          "strike": 34900,
+          "call_oi": 3,
+          "put_oi": 94,
+          "total_payout_million": 775.3
+        },
+        {
+          "strike": 35000,
+          "call_oi": 56,
+          "put_oi": 631,
+          "total_payout_million": 738.4
+        },
+        {
+          "strike": 35050,
+          "call_oi": 1,
+          "put_oi": 50,
+          "total_payout_million": 721.7
+        },
+        {
+          "strike": 35100,
+          "call_oi": 3,
+          "put_oi": 41,
+          "total_payout_million": 705.2
+        },
+        {
+          "strike": 35150,
+          "call_oi": 1,
+          "put_oi": 50,
+          "total_payout_million": 688.7
+        },
+        {
+          "strike": 35200,
+          "call_oi": 3,
+          "put_oi": 59,
+          "total_payout_million": 672.4
+        },
+        {
+          "strike": 35250,
+          "call_oi": 2,
+          "put_oi": 66,
+          "total_payout_million": 656.2
+        },
+        {
+          "strike": 35300,
+          "call_oi": 15,
+          "put_oi": 55,
+          "total_payout_million": 640.2
+        },
+        {
+          "strike": 35350,
+          "call_oi": 6,
+          "put_oi": 112,
+          "total_payout_million": 624.4
+        },
+        {
+          "strike": 35400,
+          "call_oi": 3,
+          "put_oi": 48,
+          "total_payout_million": 608.8
+        },
+        {
+          "strike": 35450,
+          "call_oi": 3,
+          "put_oi": 59,
+          "total_payout_million": 593.4
+        },
+        {
+          "strike": 35500,
+          "call_oi": 70,
+          "put_oi": 189,
+          "total_payout_million": 578.2
+        },
+        {
+          "strike": 35550,
+          "call_oi": 3,
+          "put_oi": 32,
+          "total_payout_million": 563.5
+        },
+        {
+          "strike": 35600,
+          "call_oi": 0,
+          "put_oi": 45,
+          "total_payout_million": 549.0
+        },
+        {
+          "strike": 35650,
+          "call_oi": 2,
+          "put_oi": 46,
+          "total_payout_million": 534.6
+        },
+        {
+          "strike": 35700,
+          "call_oi": 4,
+          "put_oi": 63,
+          "total_payout_million": 520.3
+        },
+        {
+          "strike": 35750,
+          "call_oi": 1,
+          "put_oi": 29,
+          "total_payout_million": 506.2
+        },
+        {
+          "strike": 35800,
+          "call_oi": 37,
+          "put_oi": 65,
+          "total_payout_million": 492.2
+        },
+        {
+          "strike": 35850,
+          "call_oi": 15,
+          "put_oi": 26,
+          "total_payout_million": 478.4
+        },
+        {
+          "strike": 35900,
+          "call_oi": 3600,
+          "put_oi": 61,
+          "total_payout_million": 464.7
+        },
+        {
+          "strike": 35950,
+          "call_oi": 24,
+          "put_oi": 80,
+          "total_payout_million": 460.2
+        },
+        {
+          "strike": 36000,
+          "call_oi": 20,
+          "put_oi": 692,
+          "total_payout_million": 455.9
+        },
+        {
+          "strike": 36050,
+          "call_oi": 29,
+          "put_oi": 41,
+          "total_payout_million": 453.4
+        },
+        {
+          "strike": 36100,
+          "call_oi": 1900,
+          "put_oi": 59,
+          "total_payout_million": 451.1
+        },
+        {
+          "strike": 36150,
+          "call_oi": 5,
+          "put_oi": 17,
+          "total_payout_million": 453.6
+        },
+        {
+          "strike": 36200,
+          "call_oi": 38,
+          "put_oi": 67,
+          "total_payout_million": 456.3
+        },
+        {
+          "strike": 36250,
+          "call_oi": 8,
+          "put_oi": 27,
+          "total_payout_million": 459.2
+        },
+        {
+          "strike": 36300,
+          "call_oi": 12,
+          "put_oi": 55,
+          "total_payout_million": 462.2
+        },
+        {
+          "strike": 36350,
+          "call_oi": 3,
+          "put_oi": 11,
+          "total_payout_million": 465.3
+        },
+        {
+          "strike": 36400,
+          "call_oi": 7,
+          "put_oi": 60,
+          "total_payout_million": 468.5
+        },
+        {
+          "strike": 36450,
+          "call_oi": 3,
+          "put_oi": 19,
+          "total_payout_million": 471.8
+        },
+        {
+          "strike": 36500,
+          "call_oi": 17,
+          "put_oi": 189,
+          "total_payout_million": 475.2
+        },
+        {
+          "strike": 36550,
+          "call_oi": 3,
+          "put_oi": 17,
+          "total_payout_million": 479.2
+        },
+        {
+          "strike": 36600,
+          "call_oi": 13,
+          "put_oi": 69,
+          "total_payout_million": 483.1
+        },
+        {
+          "strike": 36650,
+          "call_oi": 10,
+          "put_oi": 16,
+          "total_payout_million": 487.3
+        },
+        {
+          "strike": 36700,
+          "call_oi": 23,
+          "put_oi": 52,
+          "total_payout_million": 491.6
+        },
+        {
+          "strike": 36750,
+          "call_oi": 5,
+          "put_oi": 24,
+          "total_payout_million": 496.0
+        },
+        {
+          "strike": 36800,
+          "call_oi": 11,
+          "put_oi": 78,
+          "total_payout_million": 500.5
+        },
+        {
+          "strike": 36850,
+          "call_oi": 8,
+          "put_oi": 16,
+          "total_payout_million": 505.2
+        },
+        {
+          "strike": 36900,
+          "call_oi": 19,
+          "put_oi": 43,
+          "total_payout_million": 510.0
+        },
+        {
+          "strike": 36950,
+          "call_oi": 15,
+          "put_oi": 30,
+          "total_payout_million": 514.9
+        },
+        {
+          "strike": 37000,
+          "call_oi": 65,
+          "put_oi": 657,
+          "total_payout_million": 520.0
+        },
+        {
+          "strike": 37050,
+          "call_oi": 5,
+          "put_oi": 19,
+          "total_payout_million": 526.9
+        },
+        {
+          "strike": 37100,
+          "call_oi": 30,
+          "put_oi": 54,
+          "total_payout_million": 533.8
+        },
+        {
+          "strike": 37150,
+          "call_oi": 6,
+          "put_oi": 18,
+          "total_payout_million": 540.9
+        },
+        {
+          "strike": 37200,
+          "call_oi": 24,
+          "put_oi": 59,
+          "total_payout_million": 548.1
+        },
+        {
+          "strike": 37250,
+          "call_oi": 17,
+          "put_oi": 17,
+          "total_payout_million": 555.5
+        },
+        {
+          "strike": 37300,
+          "call_oi": 28,
+          "put_oi": 78,
+          "total_payout_million": 563.0
+        },
+        {
+          "strike": 37350,
+          "call_oi": 27,
+          "put_oi": 10,
+          "total_payout_million": 570.7
+        },
+        {
+          "strike": 37400,
+          "call_oi": 38,
+          "put_oi": 39,
+          "total_payout_million": 578.5
+        },
+        {
+          "strike": 37450,
+          "call_oi": 11,
+          "put_oi": 9,
+          "total_payout_million": 586.6
+        },
+        {
+          "strike": 37500,
+          "call_oi": 141,
+          "put_oi": 235,
+          "total_payout_million": 594.7
+        },
+        {
+          "strike": 37550,
+          "call_oi": 22,
+          "put_oi": 22,
+          "total_payout_million": 603.7
+        },
+        {
+          "strike": 37600,
+          "call_oi": 43,
+          "put_oi": 66,
+          "total_payout_million": 612.8
+        },
+        {
+          "strike": 37650,
+          "call_oi": 35,
+          "put_oi": 31,
+          "total_payout_million": 622.2
+        },
+        {
+          "strike": 37700,
+          "call_oi": 3808,
+          "put_oi": 233,
+          "total_payout_million": 631.8
+        },
+        {
+          "strike": 37750,
+          "call_oi": 21,
+          "put_oi": 15,
+          "total_payout_million": 651.4
+        },
+        {
+          "strike": 37800,
+          "call_oi": 3820,
+          "put_oi": 136,
+          "total_payout_million": 671.2
+        },
+        {
+          "strike": 37850,
+          "call_oi": 11,
+          "put_oi": 41,
+          "total_payout_million": 700.9
+        },
+        {
+          "strike": 37900,
+          "call_oi": 3707,
+          "put_oi": 99,
+          "total_payout_million": 730.6
+        },
+        {
+          "strike": 37950,
+          "call_oi": 12,
+          "put_oi": 6,
+          "total_payout_million": 769.9
+        },
+        {
+          "strike": 38000,
+          "call_oi": 225,
+          "put_oi": 611,
+          "total_payout_million": 809.3
+        },
+        {
+          "strike": 38050,
+          "call_oi": 25,
+          "put_oi": 58,
+          "total_payout_million": 850.7
+        },
+        {
+          "strike": 38100,
+          "call_oi": 156,
+          "put_oi": 85,
+          "total_payout_million": 892.3
+        },
+        {
+          "strike": 38150,
+          "call_oi": 32,
+          "put_oi": 15,
+          "total_payout_million": 934.6
+        },
+        {
+          "strike": 38200,
+          "call_oi": 58,
+          "put_oi": 52,
+          "total_payout_million": 976.9
+        },
+        {
+          "strike": 38250,
+          "call_oi": 53,
+          "put_oi": 25,
+          "total_payout_million": 1019.6
+        },
+        {
+          "strike": 38300,
+          "call_oi": 120,
+          "put_oi": 61,
+          "total_payout_million": 1062.4
+        },
+        {
+          "strike": 38350,
+          "call_oi": 57,
+          "put_oi": 31,
+          "total_payout_million": 1105.7
+        },
+        {
+          "strike": 38400,
+          "call_oi": 72,
+          "put_oi": 83,
+          "total_payout_million": 1149.2
+        },
+        {
+          "strike": 38450,
+          "call_oi": 53,
+          "put_oi": 24,
+          "total_payout_million": 1193.1
+        },
+        {
+          "strike": 38500,
+          "call_oi": 256,
+          "put_oi": 168,
+          "total_payout_million": 1237.1
+        },
+        {
+          "strike": 38550,
+          "call_oi": 74,
+          "put_oi": 18,
+          "total_payout_million": 1282.3
+        },
+        {
+          "strike": 38600,
+          "call_oi": 98,
+          "put_oi": 163,
+          "total_payout_million": 1327.7
+        },
+        {
+          "strike": 38650,
+          "call_oi": 17,
+          "put_oi": 24,
+          "total_payout_million": 1373.7
+        },
+        {
+          "strike": 38700,
+          "call_oi": 86,
+          "put_oi": 25,
+          "total_payout_million": 1419.8
+        },
+        {
+          "strike": 38750,
+          "call_oi": 28,
+          "put_oi": 19,
+          "total_payout_million": 1466.2
+        },
+        {
+          "strike": 38800,
+          "call_oi": 128,
+          "put_oi": 128,
+          "total_payout_million": 1512.7
+        },
+        {
+          "strike": 38850,
+          "call_oi": 40,
+          "put_oi": 15,
+          "total_payout_million": 1559.9
+        },
+        {
+          "strike": 38900,
+          "call_oi": 38,
+          "put_oi": 17,
+          "total_payout_million": 1607.2
+        },
+        {
+          "strike": 38950,
+          "call_oi": 44,
+          "put_oi": 8,
+          "total_payout_million": 1654.6
+        },
+        {
+          "strike": 39000,
+          "call_oi": 1000,
+          "put_oi": 198,
+          "total_payout_million": 1702.2
+        },
+        {
+          "strike": 39050,
+          "call_oi": 17,
+          "put_oi": 1,
+          "total_payout_million": 1752.7
+        },
+        {
+          "strike": 39100,
+          "call_oi": 148,
+          "put_oi": 50,
+          "total_payout_million": 1803.3
+        },
+        {
+          "strike": 39150,
+          "call_oi": 28,
+          "put_oi": 5,
+          "total_payout_million": 1854.4
+        },
+        {
+          "strike": 39200,
+          "call_oi": 128,
+          "put_oi": 12,
+          "total_payout_million": 1905.6
+        },
+        {
+          "strike": 39250,
+          "call_oi": 30,
+          "put_oi": 27,
+          "total_payout_million": 1957.2
+        },
+        {
+          "strike": 39300,
+          "call_oi": 102,
+          "put_oi": 8,
+          "total_payout_million": 2008.8
+        },
+        {
+          "strike": 39350,
+          "call_oi": 12,
+          "put_oi": 2,
+          "total_payout_million": 2060.8
+        },
+        {
+          "strike": 39400,
+          "call_oi": 208,
+          "put_oi": 15,
+          "total_payout_million": 2112.8
+        },
+        {
+          "strike": 39450,
+          "call_oi": 29,
+          "put_oi": 2,
+          "total_payout_million": 2165.3
+        },
+        {
+          "strike": 39500,
+          "call_oi": 417,
+          "put_oi": 133,
+          "total_payout_million": 2217.9
+        },
+        {
+          "strike": 39550,
+          "call_oi": 58,
+          "put_oi": 2,
+          "total_payout_million": 2271.9
+        },
+        {
+          "strike": 39600,
+          "call_oi": 90,
+          "put_oi": 3,
+          "total_payout_million": 2326.1
+        },
+        {
+          "strike": 39650,
+          "call_oi": 25,
+          "put_oi": 0,
+          "total_payout_million": 2380.4
+        },
+        {
+          "strike": 39700,
+          "call_oi": 45,
+          "put_oi": 0,
+          "total_payout_million": 2434.9
+        },
+        {
+          "strike": 39750,
+          "call_oi": 12,
+          "put_oi": 0,
+          "total_payout_million": 2489.4
+        },
+        {
+          "strike": 39800,
+          "call_oi": 101,
+          "put_oi": 2,
+          "total_payout_million": 2544.0
+        },
+        {
+          "strike": 39850,
+          "call_oi": 31,
+          "put_oi": 0,
+          "total_payout_million": 2598.9
+        },
+        {
+          "strike": 39900,
+          "call_oi": 65,
+          "put_oi": 0,
+          "total_payout_million": 2653.8
+        },
+        {
+          "strike": 39950,
+          "call_oi": 15,
+          "put_oi": 2,
+          "total_payout_million": 2708.9
+        },
+        {
+          "strike": 40000,
+          "call_oi": 1376,
+          "put_oi": 15,
+          "total_payout_million": 2764.0
+        },
+        {
+          "strike": 40050,
+          "call_oi": 90,
+          "put_oi": 2,
+          "total_payout_million": 2822.6
+        },
+        {
+          "strike": 40100,
+          "call_oi": 177,
+          "put_oi": 10,
+          "total_payout_million": 2881.4
+        },
+        {
+          "strike": 40200,
+          "call_oi": 193,
+          "put_oi": 8,
+          "total_payout_million": 3000.0
+        },
+        {
+          "strike": 40300,
+          "call_oi": 168,
+          "put_oi": 2,
+          "total_payout_million": 3119.6
+        },
+        {
+          "strike": 40400,
+          "call_oi": 137,
+          "put_oi": 1,
+          "total_payout_million": 3240.1
+        },
+        {
+          "strike": 40500,
+          "call_oi": 510,
+          "put_oi": 9,
+          "total_payout_million": 3361.2
+        },
+        {
+          "strike": 40600,
+          "call_oi": 91,
+          "put_oi": 6,
+          "total_payout_million": 3484.9
+        },
+        {
+          "strike": 40700,
+          "call_oi": 99,
+          "put_oi": 3,
+          "total_payout_million": 3609.2
+        },
+        {
+          "strike": 40800,
+          "call_oi": 209,
+          "put_oi": 7,
+          "total_payout_million": 3733.9
+        },
+        {
+          "strike": 40900,
+          "call_oi": 333,
+          "put_oi": 3,
+          "total_payout_million": 3859.7
+        },
+        {
+          "strike": 41000,
+          "call_oi": 1487,
+          "put_oi": 3,
+          "total_payout_million": 3987.2
+        },
+        {
+          "strike": 41100,
+          "call_oi": 333,
+          "put_oi": 3,
+          "total_payout_million": 4122.1
+        },
+        {
+          "strike": 41200,
+          "call_oi": 146,
+          "put_oi": 2,
+          "total_payout_million": 4258.7
+        },
+        {
+          "strike": 41300,
+          "call_oi": 132,
+          "put_oi": 0,
+          "total_payout_million": 4396.1
+        },
+        {
+          "strike": 41400,
+          "call_oi": 193,
+          "put_oi": 0,
+          "total_payout_million": 4534.1
+        },
+        {
+          "strike": 41500,
+          "call_oi": 397,
+          "put_oi": 2,
+          "total_payout_million": 4673.1
+        },
+        {
+          "strike": 41600,
+          "call_oi": 154,
+          "put_oi": 1,
+          "total_payout_million": 4814.1
+        },
+        {
+          "strike": 41700,
+          "call_oi": 122,
+          "put_oi": 1,
+          "total_payout_million": 4955.8
+        },
+        {
+          "strike": 41800,
+          "call_oi": 119,
+          "put_oi": 0,
+          "total_payout_million": 5098.2
+        },
+        {
+          "strike": 41900,
+          "call_oi": 142,
+          "put_oi": 1,
+          "total_payout_million": 5241.2
+        },
+        {
+          "strike": 42000,
+          "call_oi": 842,
+          "put_oi": 2,
+          "total_payout_million": 5384.9
+        },
+        {
+          "strike": 42100,
+          "call_oi": 123,
+          "put_oi": 0,
+          "total_payout_million": 5532.8
+        },
+        {
+          "strike": 42200,
+          "call_oi": 566,
+          "put_oi": 0,
+          "total_payout_million": 5681.3
+        },
+        {
+          "strike": 42300,
+          "call_oi": 68,
+          "put_oi": 0,
+          "total_payout_million": 5832.6
+        },
+        {
+          "strike": 42400,
+          "call_oi": 73,
+          "put_oi": 0,
+          "total_payout_million": 5984.3
+        },
+        {
+          "strike": 42500,
+          "call_oi": 513,
+          "put_oi": 0,
+          "total_payout_million": 6136.4
+        },
+        {
+          "strike": 42600,
+          "call_oi": 31,
+          "put_oi": 0,
+          "total_payout_million": 6291.0
+        },
+        {
+          "strike": 42700,
+          "call_oi": 13,
+          "put_oi": 0,
+          "total_payout_million": 6445.7
+        },
+        {
+          "strike": 42800,
+          "call_oi": 71,
+          "put_oi": 0,
+          "total_payout_million": 6600.6
+        },
+        {
+          "strike": 42900,
+          "call_oi": 9515,
+          "put_oi": 0,
+          "total_payout_million": 6755.8
+        }
+      ]
+    },
+    "monthly": {
+      "contract_name": "TXO 202612F3 (期交所真實 OI)",
+      "max_pain_strike": 38100,
+      "pain_gap": -337.38,
+      "pain_gap_pct": -0.88,
+      "pcr_ratio": 0.696,
+      "pcr_stage": "偏空警戒",
+      "total_call_oi": 108556,
+      "total_put_oi": 75521,
+      "max_call_oi_strike": 40500,
+      "max_put_oi_strike": 38000,
+      "estimated_box_low": 38000,
+      "estimated_box_high": 40500,
+      "strikes_data": [
+        {
+          "strike": 32400,
+          "call_oi": 1,
+          "put_oi": 1121,
+          "total_payout_million": 17919.0
+        },
+        {
+          "strike": 32500,
+          "call_oi": 0,
+          "put_oi": 152,
+          "total_payout_million": 17547.0
+        },
+        {
+          "strike": 32600,
+          "call_oi": 0,
+          "put_oi": 55,
+          "total_payout_million": 17175.8
+        },
+        {
+          "strike": 32700,
+          "call_oi": 0,
+          "put_oi": 63,
+          "total_payout_million": 16804.8
+        },
+        {
+          "strike": 32800,
+          "call_oi": 0,
+          "put_oi": 154,
+          "total_payout_million": 16434.2
+        },
+        {
+          "strike": 32900,
+          "call_oi": 0,
+          "put_oi": 85,
+          "total_payout_million": 16064.3
+        },
+        {
+          "strike": 33000,
+          "call_oi": 0,
+          "put_oi": 395,
+          "total_payout_million": 15694.9
+        },
+        {
+          "strike": 33100,
+          "call_oi": 0,
+          "put_oi": 431,
+          "total_payout_million": 15327.4
+        },
+        {
+          "strike": 33200,
+          "call_oi": 0,
+          "put_oi": 335,
+          "total_payout_million": 14962.1
+        },
+        {
+          "strike": 33300,
+          "call_oi": 0,
+          "put_oi": 177,
+          "total_payout_million": 14598.4
+        },
+        {
+          "strike": 33400,
+          "call_oi": 0,
+          "put_oi": 182,
+          "total_payout_million": 14235.7
+        },
+        {
+          "strike": 33500,
+          "call_oi": 15,
+          "put_oi": 450,
+          "total_payout_million": 13873.8
+        },
+        {
+          "strike": 33600,
+          "call_oi": 0,
+          "put_oi": 130,
+          "total_payout_million": 13514.3
+        },
+        {
+          "strike": 33700,
+          "call_oi": 0,
+          "put_oi": 143,
+          "total_payout_million": 13155.4
+        },
+        {
+          "strike": 33800,
+          "call_oi": 15,
+          "put_oi": 117,
+          "total_payout_million": 12797.3
+        },
+        {
+          "strike": 33900,
+          "call_oi": 0,
+          "put_oi": 158,
+          "total_payout_million": 12439.8
+        },
+        {
+          "strike": 34000,
+          "call_oi": 40,
+          "put_oi": 1806,
+          "total_payout_million": 12083.1
+        },
+        {
+          "strike": 34100,
+          "call_oi": 1,
+          "put_oi": 221,
+          "total_payout_million": 11735.6
+        },
+        {
+          "strike": 34200,
+          "call_oi": 17,
+          "put_oi": 414,
+          "total_payout_million": 11389.2
+        },
+        {
+          "strike": 34300,
+          "call_oi": 0,
+          "put_oi": 121,
+          "total_payout_million": 11045.0
+        },
+        {
+          "strike": 34400,
+          "call_oi": 0,
+          "put_oi": 178,
+          "total_payout_million": 10701.4
+        },
+        {
+          "strike": 34500,
+          "call_oi": 12,
+          "put_oi": 819,
+          "total_payout_million": 10358.7
+        },
+        {
+          "strike": 34600,
+          "call_oi": 9,
+          "put_oi": 111,
+          "total_payout_million": 10020.1
+        },
+        {
+          "strike": 34700,
+          "call_oi": 1,
+          "put_oi": 109,
+          "total_payout_million": 9682.1
+        },
+        {
+          "strike": 34800,
+          "call_oi": 47,
+          "put_oi": 305,
+          "total_payout_million": 9344.7
+        },
+        {
+          "strike": 34900,
+          "call_oi": 3,
+          "put_oi": 163,
+          "total_payout_million": 9009.1
+        },
+        {
+          "strike": 35000,
+          "call_oi": 49,
+          "put_oi": 2509,
+          "total_payout_million": 8674.2
+        },
+        {
+          "strike": 35050,
+          "call_oi": 5,
+          "put_oi": 40,
+          "total_payout_million": 8513.2
+        },
+        {
+          "strike": 35100,
+          "call_oi": 5,
+          "put_oi": 164,
+          "total_payout_million": 8352.3
+        },
+        {
+          "strike": 35150,
+          "call_oi": 2,
+          "put_oi": 30,
+          "total_payout_million": 8191.8
+        },
+        {
+          "strike": 35200,
+          "call_oi": 13,
+          "put_oi": 391,
+          "total_payout_million": 8031.4
+        },
+        {
+          "strike": 35250,
+          "call_oi": 19,
+          "put_oi": 44,
+          "total_payout_million": 7872.0
+        },
+        {
+          "strike": 35300,
+          "call_oi": 36,
+          "put_oi": 300,
+          "total_payout_million": 7712.8
+        },
+        {
+          "strike": 35350,
+          "call_oi": 11,
+          "put_oi": 107,
+          "total_payout_million": 7554.4
+        },
+        {
+          "strike": 35400,
+          "call_oi": 5,
+          "put_oi": 236,
+          "total_payout_million": 7396.3
+        },
+        {
+          "strike": 35450,
+          "call_oi": 1,
+          "put_oi": 53,
+          "total_payout_million": 7238.8
+        },
+        {
+          "strike": 35500,
+          "call_oi": 59,
+          "put_oi": 1417,
+          "total_payout_million": 7081.4
+        },
+        {
+          "strike": 35550,
+          "call_oi": 18,
+          "put_oi": 179,
+          "total_payout_million": 6927.8
+        },
+        {
+          "strike": 35600,
+          "call_oi": 15,
+          "put_oi": 321,
+          "total_payout_million": 6774.6
+        },
+        {
+          "strike": 35650,
+          "call_oi": 14,
+          "put_oi": 73,
+          "total_payout_million": 6622.2
+        },
+        {
+          "strike": 35700,
+          "call_oi": 26,
+          "put_oi": 147,
+          "total_payout_million": 6470.1
+        },
+        {
+          "strike": 35750,
+          "call_oi": 16,
+          "put_oi": 57,
+          "total_payout_million": 6318.4
+        },
+        {
+          "strike": 35800,
+          "call_oi": 93,
+          "put_oi": 533,
+          "total_payout_million": 6166.9
+        },
+        {
+          "strike": 35850,
+          "call_oi": 12,
+          "put_oi": 161,
+          "total_payout_million": 6017.0
+        },
+        {
+          "strike": 35900,
+          "call_oi": 3609,
+          "put_oi": 505,
+          "total_payout_million": 5867.5
+        },
+        {
+          "strike": 35950,
+          "call_oi": 4,
+          "put_oi": 70,
+          "total_payout_million": 5728.3
+        },
+        {
+          "strike": 36000,
+          "call_oi": 3649,
+          "put_oi": 2606,
+          "total_payout_million": 5589.2
+        },
+        {
+          "strike": 36050,
+          "call_oi": 25,
+          "put_oi": 78,
+          "total_payout_million": 5465.8
+        },
+        {
+          "strike": 36100,
+          "call_oi": 48,
+          "put_oi": 318,
+          "total_payout_million": 5342.7
+        },
+        {
+          "strike": 36150,
+          "call_oi": 29,
+          "put_oi": 172,
+          "total_payout_million": 5220.4
+        },
+        {
+          "strike": 36200,
+          "call_oi": 70,
+          "put_oi": 380,
+          "total_payout_million": 5098.7
+        },
+        {
+          "strike": 36250,
+          "call_oi": 10,
+          "put_oi": 114,
+          "total_payout_million": 4978.1
+        },
+        {
+          "strike": 36300,
+          "call_oi": 100,
+          "put_oi": 265,
+          "total_payout_million": 4857.8
+        },
+        {
+          "strike": 36350,
+          "call_oi": 35,
+          "put_oi": 100,
+          "total_payout_million": 4738.4
+        },
+        {
+          "strike": 36400,
+          "call_oi": 3665,
+          "put_oi": 717,
+          "total_payout_million": 4619.4
+        },
+        {
+          "strike": 36450,
+          "call_oi": 26,
+          "put_oi": 174,
+          "total_payout_million": 4511.3
+        },
+        {
+          "strike": 36500,
+          "call_oi": 3753,
+          "put_oi": 1426,
+          "total_payout_million": 4403.7
+        },
+        {
+          "strike": 36550,
+          "call_oi": 41,
+          "put_oi": 272,
+          "total_payout_million": 4309.1
+        },
+        {
+          "strike": 36600,
+          "call_oi": 2692,
+          "put_oi": 456,
+          "total_payout_million": 4215.2
+        },
+        {
+          "strike": 36650,
+          "call_oi": 34,
+          "put_oi": 319,
+          "total_payout_million": 4129.2
+        },
+        {
+          "strike": 36700,
+          "call_oi": 130,
+          "put_oi": 526,
+          "total_payout_million": 4044.1
+        },
+        {
+          "strike": 36750,
+          "call_oi": 90,
+          "put_oi": 192,
+          "total_payout_million": 3960.7
+        },
+        {
+          "strike": 36800,
+          "call_oi": 269,
+          "put_oi": 534,
+          "total_payout_million": 3877.9
+        },
+        {
+          "strike": 36850,
+          "call_oi": 85,
+          "put_oi": 356,
+          "total_payout_million": 3797.1
+        },
+        {
+          "strike": 36900,
+          "call_oi": 110,
+          "put_oi": 395,
+          "total_payout_million": 3717.5
+        },
+        {
+          "strike": 36950,
+          "call_oi": 79,
+          "put_oi": 366,
+          "total_payout_million": 3639.1
+        },
+        {
+          "strike": 37000,
+          "call_oi": 1315,
+          "put_oi": 3131,
+          "total_payout_million": 3561.8
+        },
+        {
+          "strike": 37050,
+          "call_oi": 112,
+          "put_oi": 606,
+          "total_payout_million": 3495.7
+        },
+        {
+          "strike": 37100,
+          "call_oi": 192,
+          "put_oi": 295,
+          "total_payout_million": 3431.3
+        },
+        {
+          "strike": 37150,
+          "call_oi": 67,
+          "put_oi": 191,
+          "total_payout_million": 3368.2
+        },
+        {
+          "strike": 37200,
+          "call_oi": 240,
+          "put_oi": 641,
+          "total_payout_million": 3305.7
+        },
+        {
+          "strike": 37250,
+          "call_oi": 103,
+          "put_oi": 219,
+          "total_payout_million": 3245.4
+        },
+        {
+          "strike": 37300,
+          "call_oi": 308,
+          "put_oi": 542,
+          "total_payout_million": 3185.9
+        },
+        {
+          "strike": 37350,
+          "call_oi": 145,
+          "put_oi": 265,
+          "total_payout_million": 3128.5
+        },
+        {
+          "strike": 37400,
+          "call_oi": 181,
+          "put_oi": 677,
+          "total_payout_million": 3072.1
+        },
+        {
+          "strike": 37450,
+          "call_oi": 57,
+          "put_oi": 288,
+          "total_payout_million": 3017.9
+        },
+        {
+          "strike": 37500,
+          "call_oi": 609,
+          "put_oi": 2795,
+          "total_payout_million": 2964.6
+        },
+        {
+          "strike": 37550,
+          "call_oi": 107,
+          "put_oi": 204,
+          "total_payout_million": 2919.8
+        },
+        {
+          "strike": 37600,
+          "call_oi": 249,
+          "put_oi": 860,
+          "total_payout_million": 2875.7
+        },
+        {
+          "strike": 37650,
+          "call_oi": 115,
+          "put_oi": 574,
+          "total_payout_million": 2834.5
+        },
+        {
+          "strike": 37700,
+          "call_oi": 454,
+          "put_oi": 965,
+          "total_payout_million": 2794.9
+        },
+        {
+          "strike": 37750,
+          "call_oi": 199,
+          "put_oi": 410,
+          "total_payout_million": 2758.9
+        },
+        {
+          "strike": 37800,
+          "call_oi": 303,
+          "put_oi": 1158,
+          "total_payout_million": 2724.4
+        },
+        {
+          "strike": 37850,
+          "call_oi": 108,
+          "put_oi": 568,
+          "total_payout_million": 2693.6
+        },
+        {
+          "strike": 37900,
+          "call_oi": 234,
+          "put_oi": 1579,
+          "total_payout_million": 2664.4
+        },
+        {
+          "strike": 37950,
+          "call_oi": 163,
+          "put_oi": 616,
+          "total_payout_million": 2639.8
+        },
+        {
+          "strike": 38000,
+          "call_oi": 849,
+          "put_oi": 5456,
+          "total_payout_million": 2617.2
+        },
+        {
+          "strike": 38050,
+          "call_oi": 141,
+          "put_oi": 1068,
+          "total_payout_million": 2610.3
+        },
+        {
+          "strike": 38100,
+          "call_oi": 201,
+          "put_oi": 1839,
+          "total_payout_million": 2606.4
+        },
+        {
+          "strike": 38150,
+          "call_oi": 183,
+          "put_oi": 987,
+          "total_payout_million": 2607.6
+        },
+        {
+          "strike": 38200,
+          "call_oi": 471,
+          "put_oi": 2435,
+          "total_payout_million": 2611.8
+        },
+        {
+          "strike": 38250,
+          "call_oi": 318,
+          "put_oi": 1611,
+          "total_payout_million": 2623.2
+        },
+        {
+          "strike": 38300,
+          "call_oi": 849,
+          "put_oi": 2707,
+          "total_payout_million": 2639.4
+        },
+        {
+          "strike": 38350,
+          "call_oi": 1011,
+          "put_oi": 2076,
+          "total_payout_million": 2664.5
+        },
+        {
+          "strike": 38400,
+          "call_oi": 2978,
+          "put_oi": 2230,
+          "total_payout_million": 2697.4
+        },
+        {
+          "strike": 38450,
+          "call_oi": 1582,
+          "put_oi": 697,
+          "total_payout_million": 2743.2
+        },
+        {
+          "strike": 38500,
+          "call_oi": 2851,
+          "put_oi": 2315,
+          "total_payout_million": 2794.8
+        },
+        {
+          "strike": 38550,
+          "call_oi": 1697,
+          "put_oi": 437,
+          "total_payout_million": 2859.3
+        },
+        {
+          "strike": 38600,
+          "call_oi": 2079,
+          "put_oi": 968,
+          "total_payout_million": 2929.1
+        },
+        {
+          "strike": 38650,
+          "call_oi": 891,
+          "put_oi": 224,
+          "total_payout_million": 3006.5
+        },
+        {
+          "strike": 38700,
+          "call_oi": 2533,
+          "put_oi": 1219,
+          "total_payout_million": 3086.7
+        },
+        {
+          "strike": 38750,
+          "call_oi": 889,
+          "put_oi": 194,
+          "total_payout_million": 3176.3
+        },
+        {
+          "strike": 38800,
+          "call_oi": 2435,
+          "put_oi": 724,
+          "total_payout_million": 3268.6
+        },
+        {
+          "strike": 38850,
+          "call_oi": 700,
+          "put_oi": 208,
+          "total_payout_million": 3368.8
+        },
+        {
+          "strike": 38900,
+          "call_oi": 1531,
+          "put_oi": 440,
+          "total_payout_million": 3471.3
+        },
+        {
+          "strike": 38950,
+          "call_oi": 618,
+          "put_oi": 232,
+          "total_payout_million": 3578.7
+        },
+        {
+          "strike": 39000,
+          "call_oi": 5505,
+          "put_oi": 1069,
+          "total_payout_million": 3688.2
+        },
+        {
+          "strike": 39050,
+          "call_oi": 644,
+          "put_oi": 202,
+          "total_payout_million": 3814.2
+        },
+        {
+          "strike": 39100,
+          "call_oi": 2167,
+          "put_oi": 612,
+          "total_payout_million": 3942.2
+        },
+        {
+          "strike": 39150,
+          "call_oi": 511,
+          "put_oi": 549,
+          "total_payout_million": 4077.3
+        },
+        {
+          "strike": 39200,
+          "call_oi": 2025,
+          "put_oi": 361,
+          "total_payout_million": 4214.9
+        },
+        {
+          "strike": 39250,
+          "call_oi": 383,
+          "put_oi": 133,
+          "total_payout_million": 4358.6
+        },
+        {
+          "strike": 39300,
+          "call_oi": 2164,
+          "put_oi": 298,
+          "total_payout_million": 4503.5
+        },
+        {
+          "strike": 39350,
+          "call_oi": 499,
+          "put_oi": 123,
+          "total_payout_million": 4654.6
+        },
+        {
+          "strike": 39400,
+          "call_oi": 1965,
+          "put_oi": 304,
+          "total_payout_million": 4807.2
+        },
+        {
+          "strike": 39450,
+          "call_oi": 512,
+          "put_oi": 63,
+          "total_payout_million": 4965.5
+        },
+        {
+          "strike": 39500,
+          "call_oi": 4183,
+          "put_oi": 366,
+          "total_payout_million": 5125.3
+        },
+        {
+          "strike": 39550,
+          "call_oi": 551,
+          "put_oi": 89,
+          "total_payout_million": 5296.4
+        },
+        {
+          "strike": 39600,
+          "call_oi": 1574,
+          "put_oi": 173,
+          "total_payout_million": 5469.1
+        },
+        {
+          "strike": 39650,
+          "call_oi": 756,
+          "put_oi": 162,
+          "total_payout_million": 5646.2
+        },
+        {
+          "strike": 39700,
+          "call_oi": 873,
+          "put_oi": 106,
+          "total_payout_million": 5825.6
+        },
+        {
+          "strike": 39750,
+          "call_oi": 457,
+          "put_oi": 42,
+          "total_payout_million": 6007.4
+        },
+        {
+          "strike": 39800,
+          "call_oi": 1190,
+          "put_oi": 109,
+          "total_payout_million": 6190.5
+        },
+        {
+          "strike": 39850,
+          "call_oi": 292,
+          "put_oi": 30,
+          "total_payout_million": 6376.8
+        },
+        {
+          "strike": 39900,
+          "call_oi": 839,
+          "put_oi": 38,
+          "total_payout_million": 6563.9
+        },
+        {
+          "strike": 39950,
+          "call_oi": 349,
+          "put_oi": 18,
+          "total_payout_million": 6753.2
+        },
+        {
+          "strike": 40000,
+          "call_oi": 8782,
+          "put_oi": 153,
+          "total_payout_million": 6943.5
+        },
+        {
+          "strike": 40050,
+          "call_oi": 343,
+          "put_oi": 13,
+          "total_payout_million": 7156.0
+        },
+        {
+          "strike": 40100,
+          "call_oi": 627,
+          "put_oi": 8,
+          "total_payout_million": 7369.5
+        },
+        {
+          "strike": 40150,
+          "call_oi": 218,
+          "put_oi": 3,
+          "total_payout_million": 7584.6
+        },
+        {
+          "strike": 40200,
+          "call_oi": 861,
+          "put_oi": 97,
+          "total_payout_million": 7800.2
+        },
+        {
+          "strike": 40250,
+          "call_oi": 240,
+          "put_oi": 0,
+          "total_payout_million": 8018.2
+        },
+        {
+          "strike": 40300,
+          "call_oi": 898,
+          "put_oi": 3,
+          "total_payout_million": 8236.8
+        },
+        {
+          "strike": 40350,
+          "call_oi": 295,
+          "put_oi": 1,
+          "total_payout_million": 8457.6
+        },
+        {
+          "strike": 40400,
+          "call_oi": 792,
+          "put_oi": 1,
+          "total_payout_million": 8679.2
+        },
+        {
+          "strike": 40450,
+          "call_oi": 246,
+          "put_oi": 0,
+          "total_payout_million": 8902.8
+        },
+        {
+          "strike": 40500,
+          "call_oi": 9435,
+          "put_oi": 233,
+          "total_payout_million": 9127.0
+        },
+        {
+          "strike": 40550,
+          "call_oi": 509,
+          "put_oi": 0,
+          "total_payout_million": 9375.3
+        },
+        {
+          "strike": 40600,
+          "call_oi": 725,
+          "put_oi": 1,
+          "total_payout_million": 9625.0
+        },
+        {
+          "strike": 40650,
+          "call_oi": 316,
+          "put_oi": 1,
+          "total_payout_million": 9876.4
+        },
+        {
+          "strike": 40700,
+          "call_oi": 526,
+          "put_oi": 1,
+          "total_payout_million": 10128.7
+        },
+        {
+          "strike": 40750,
+          "call_oi": 215,
+          "put_oi": 0,
+          "total_payout_million": 10382.2
+        },
+        {
+          "strike": 40800,
+          "call_oi": 712,
+          "put_oi": 0,
+          "total_payout_million": 10636.3
+        },
+        {
+          "strike": 40850,
+          "call_oi": 223,
+          "put_oi": 0,
+          "total_payout_million": 10892.2
+        },
+        {
+          "strike": 40900,
+          "call_oi": 215,
+          "put_oi": 0,
+          "total_payout_million": 11148.6
+        },
+        {
+          "strike": 40950,
+          "call_oi": 213,
+          "put_oi": 0,
+          "total_payout_million": 11405.6
+        },
+        {
+          "strike": 41000,
+          "call_oi": 2869,
+          "put_oi": 6,
+          "total_payout_million": 11663.1
+        },
+        {
+          "strike": 41050,
+          "call_oi": 17,
+          "put_oi": 1,
+          "total_payout_million": 11927.8
+        },
+        {
+          "strike": 41100,
+          "call_oi": 55,
+          "put_oi": 0,
+          "total_payout_million": 12192.5
+        },
+        {
+          "strike": 41150,
+          "call_oi": 5,
+          "put_oi": 0,
+          "total_payout_million": 12457.4
+        },
+        {
+          "strike": 41200,
+          "call_oi": 78,
+          "put_oi": 0,
+          "total_payout_million": 12722.3
+        },
+        {
+          "strike": 41250,
+          "call_oi": 0,
+          "put_oi": 0,
+          "total_payout_million": 12987.3
+        },
+        {
+          "strike": 41300,
+          "call_oi": 4,
+          "put_oi": 0,
+          "total_payout_million": 13252.4
+        },
+        {
+          "strike": 41350,
+          "call_oi": 1,
+          "put_oi": 0,
+          "total_payout_million": 13517.5
+        },
+        {
+          "strike": 41400,
+          "call_oi": 14,
+          "put_oi": 0,
+          "total_payout_million": 13782.6
+        },
+        {
+          "strike": 41450,
+          "call_oi": 6,
+          "put_oi": 0,
+          "total_payout_million": 14047.7
+        },
+        {
+          "strike": 41500,
+          "call_oi": 87,
+          "put_oi": 0,
+          "total_payout_million": 14312.9
+        },
+        {
+          "strike": 41550,
+          "call_oi": 16,
+          "put_oi": 0,
+          "total_payout_million": 14578.2
+        },
+        {
+          "strike": 41600,
+          "call_oi": 14,
+          "put_oi": 0,
+          "total_payout_million": 14843.6
+        },
+        {
+          "strike": 41650,
+          "call_oi": 16,
+          "put_oi": 1,
+          "total_payout_million": 15109.1
+        },
+        {
+          "strike": 41700,
+          "call_oi": 3,
+          "put_oi": 0,
+          "total_payout_million": 15374.6
+        },
+        {
+          "strike": 41750,
+          "call_oi": 3,
+          "put_oi": 0,
+          "total_payout_million": 15640.0
+        },
+        {
+          "strike": 41800,
+          "call_oi": 66,
+          "put_oi": 0,
+          "total_payout_million": 15905.5
+        },
+        {
+          "strike": 41850,
+          "call_oi": 0,
+          "put_oi": 0,
+          "total_payout_million": 16171.2
+        },
+        {
+          "strike": 41900,
+          "call_oi": 0,
+          "put_oi": 0,
+          "total_payout_million": 16436.8
+        },
+        {
+          "strike": 41950,
+          "call_oi": 0,
+          "put_oi": 0,
+          "total_payout_million": 16702.5
+        },
+        {
+          "strike": 42000,
+          "call_oi": 628,
+          "put_oi": 0,
+          "total_payout_million": 16968.2
+        },
+        {
+          "strike": 42050,
+          "call_oi": 2,
+          "put_oi": 0,
+          "total_payout_million": 17235.4
+        },
+        {
+          "strike": 42100,
+          "call_oi": 62,
+          "put_oi": 0,
+          "total_payout_million": 17502.6
+        },
+        {
+          "strike": 42150,
+          "call_oi": 1,
+          "put_oi": 0,
+          "total_payout_million": 17770.0
+        },
+        {
+          "strike": 42200,
+          "call_oi": 7,
+          "put_oi": 0,
+          "total_payout_million": 18037.4
+        },
+        {
+          "strike": 42250,
+          "call_oi": 0,
+          "put_oi": 0,
+          "total_payout_million": 18304.8
+        },
+        {
+          "strike": 42300,
+          "call_oi": 2,
+          "put_oi": 0,
+          "total_payout_million": 18572.2
+        },
+        {
+          "strike": 42350,
+          "call_oi": 1,
+          "put_oi": 0,
+          "total_payout_million": 18839.6
+        },
+        {
+          "strike": 42400,
+          "call_oi": 6,
+          "put_oi": 1,
+          "total_payout_million": 19107.0
+        },
+        {
+          "strike": 42450,
+          "call_oi": 2,
+          "put_oi": 0,
+          "total_payout_million": 19374.5
+        },
+        {
+          "strike": 42500,
+          "call_oi": 25,
+          "put_oi": 0,
+          "total_payout_million": 19641.9
+        },
+        {
+          "strike": 42550,
+          "call_oi": 51,
+          "put_oi": 0,
+          "total_payout_million": 19909.4
+        },
+        {
+          "strike": 42600,
+          "call_oi": 61,
+          "put_oi": 0,
+          "total_payout_million": 20177.0
+        },
+        {
+          "strike": 42650,
+          "call_oi": 2,
+          "put_oi": 0,
+          "total_payout_million": 20444.8
+        },
+        {
+          "strike": 42700,
+          "call_oi": 0,
+          "put_oi": 0,
+          "total_payout_million": 20712.6
+        },
+        {
+          "strike": 42750,
+          "call_oi": 0,
+          "put_oi": 0,
+          "total_payout_million": 20980.4
+        },
+        {
+          "strike": 42800,
+          "call_oi": 0,
+          "put_oi": 0,
+          "total_payout_million": 21248.2
+        },
+        {
+          "strike": 42850,
+          "call_oi": 0,
+          "put_oi": 0,
+          "total_payout_million": 21516.0
+        },
+        {
+          "strike": 42900,
+          "call_oi": 6,
+          "put_oi": 0,
+          "total_payout_million": 21783.7
+        },
+        {
+          "strike": 42950,
+          "call_oi": 2,
+          "put_oi": 0,
+          "total_payout_million": 22051.5
+        },
+        {
+          "strike": 43000,
+          "call_oi": 65,
+          "put_oi": 0,
+          "total_payout_million": 22319.3
+        },
+        {
+          "strike": 43050,
+          "call_oi": 0,
+          "put_oi": 0,
+          "total_payout_million": 22587.3
+        },
+        {
+          "strike": 43100,
+          "call_oi": 3,
+          "put_oi": 0,
+          "total_payout_million": 22855.3
+        },
+        {
+          "strike": 43150,
+          "call_oi": 1,
+          "put_oi": 0,
+          "total_payout_million": 23123.3
+        },
+        {
+          "strike": 43200,
+          "call_oi": 1,
+          "put_oi": 0,
+          "total_payout_million": 23391.2
+        },
+        {
+          "strike": 43250,
+          "call_oi": 1,
+          "put_oi": 0,
+          "total_payout_million": 23659.2
+        },
+        {
+          "strike": 43300,
+          "call_oi": 2,
+          "put_oi": 0,
+          "total_payout_million": 23927.2
+        },
+        {
+          "strike": 43400,
+          "call_oi": 7,
+          "put_oi": 0,
+          "total_payout_million": 24463.2
+        },
+        {
+          "strike": 43500,
+          "call_oi": 7,
+          "put_oi": 0,
+          "total_payout_million": 24999.2
+        },
+        {
+          "strike": 43600,
+          "call_oi": 1,
+          "put_oi": 0,
+          "total_payout_million": 25535.2
+        },
+        {
+          "strike": 43700,
+          "call_oi": 0,
+          "put_oi": 0,
+          "total_payout_million": 26071.3
+        },
+        {
+          "strike": 43800,
+          "call_oi": 5,
+          "put_oi": 0,
+          "total_payout_million": 26607.3
+        },
+        {
+          "strike": 43900,
+          "call_oi": 4,
+          "put_oi": 0,
+          "total_payout_million": 27143.4
+        },
+        {
+          "strike": 44000,
+          "call_oi": 170,
+          "put_oi": 0,
+          "total_payout_million": 27679.5
+        },
+        {
+          "strike": 44100,
+          "call_oi": 1,
+          "put_oi": 0,
+          "total_payout_million": 28216.4
+        },
+        {
+          "strike": 44200,
+          "call_oi": 64,
+          "put_oi": 0,
+          "total_payout_million": 28753.4
+        },
+        {
+          "strike": 44300,
+          "call_oi": 3,
+          "put_oi": 0,
+          "total_payout_million": 29290.7
+        },
+        {
+          "strike": 44400,
+          "call_oi": 4,
+          "put_oi": 0,
+          "total_payout_million": 29827.9
+        },
+        {
+          "strike": 44500,
+          "call_oi": 410,
+          "put_oi": 0,
+          "total_payout_million": 30365.3
+        },
+        {
+          "strike": 44600,
+          "call_oi": 3,
+          "put_oi": 0,
+          "total_payout_million": 30904.6
+        },
+        {
+          "strike": 44700,
+          "call_oi": 0,
+          "put_oi": 0,
+          "total_payout_million": 31444.0
+        },
+        {
+          "strike": 44800,
+          "call_oi": 4,
+          "put_oi": 0,
+          "total_payout_million": 31983.3
+        },
+        {
+          "strike": 44900,
+          "call_oi": 2,
+          "put_oi": 0,
+          "total_payout_million": 32522.7
+        },
+        {
+          "strike": 45000,
+          "call_oi": 616,
+          "put_oi": 0,
+          "total_payout_million": 33062.1
+        },
+        {
+          "strike": 45100,
+          "call_oi": 8,
+          "put_oi": 0,
+          "total_payout_million": 33604.6
+        },
+        {
+          "strike": 45200,
+          "call_oi": 0,
+          "put_oi": 0,
+          "total_payout_million": 34147.1
+        },
+        {
+          "strike": 45300,
+          "call_oi": 6,
+          "put_oi": 0,
+          "total_payout_million": 34689.7
+        },
+        {
+          "strike": 45400,
+          "call_oi": 0,
+          "put_oi": 0,
+          "total_payout_million": 35232.2
+        },
+        {
+          "strike": 45500,
+          "call_oi": 1,
+          "put_oi": 0,
+          "total_payout_million": 35774.8
+        },
+        {
+          "strike": 45600,
+          "call_oi": 0,
+          "put_oi": 0,
+          "total_payout_million": 36317.3
+        },
+        {
+          "strike": 45700,
+          "call_oi": 1,
+          "put_oi": 0,
+          "total_payout_million": 36859.9
+        },
+        {
+          "strike": 45800,
+          "call_oi": 0,
+          "put_oi": 0,
+          "total_payout_million": 37402.4
+        },
+        {
+          "strike": 45900,
+          "call_oi": 0,
+          "put_oi": 0,
+          "total_payout_million": 37945.0
+        },
+        {
+          "strike": 46000,
+          "call_oi": 13,
+          "put_oi": 0,
+          "total_payout_million": 38487.5
+        },
+        {
+          "strike": 46100,
+          "call_oi": 0,
+          "put_oi": 0,
+          "total_payout_million": 39030.2
+        },
+        {
+          "strike": 46200,
+          "call_oi": 0,
+          "put_oi": 0,
+          "total_payout_million": 39572.8
+        },
+        {
+          "strike": 46300,
+          "call_oi": 30,
+          "put_oi": 1,
+          "total_payout_million": 40115.4
+        }
+      ]
+    }
+  },
   "state_owned_banks": {},
   "trust_targeting": {},
   "_quality_metadata": {
     "engine_version": "2.0-verified",
     "fallback_used": false,
-    "timestamp": "2026-12-20 06:46:26"
+    "timestamp": "2026-12-20 13:23:22"
   }
 }
