@@ -306,6 +306,24 @@
       "verified": false,
       "hit": null,
       "miss_reason": null
+    },
+    {
+      "date": "2026-12-18",
+      "stress_score": 38.8,
+      "regime": "挑客戶（信用分層、只針對弱借款人收費）",
+      "regime_key": "selective_credit",
+      "signal_scores": {
+        "ccc_yield": 50.0,
+        "hy_oas_mom": 50.0,
+        "ig_oas_mom": 50.0,
+        "sofr_iorb": 30.0,
+        "fed_reserves": 40.0,
+        "move_index": 21.9,
+        "us10y_mom": 15.1
+      },
+      "verified": false,
+      "hit": null,
+      "miss_reason": null
     }
   ],
   "evolution_log": [
