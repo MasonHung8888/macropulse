@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-21T02:30:35Z",
+  "updated_at": "2026-12-21T02:48:45Z",
   "as_of": "2026-12-18",
   "summary": {
-    "stress_score": 38.8,
+    "stress_score": 34.9,
     "regime": "挑客戶（信用分層、只針對弱借款人收費）",
     "regime_key": "selective_credit",
-    "conclusion": "壓力分數 39/100：銀行準備金與 SOFR-IORB 仍屬平穩，但高收益／CCC 級高風險借款人融資成本偏高，屬於信用分層而非系統性危機。",
+    "conclusion": "壓力分數 35/100：銀行準備金與 SOFR-IORB 仍屬平穩，但高收益／CCC 級高風險借款人融資成本偏高，屬於信用分層而非系統性危機。",
     "signals": [
       {
         "key": "ccc_yield",
@@ -20,22 +20,22 @@
       {
         "key": "hy_oas_mom",
         "label": "高收益利差 30 日動能",
-        "value": null,
+        "value": 24,
         "unit": " bps",
-        "score": 50.0,
+        "score": 41.5,
         "weight": 0.1864,
         "status": "注意",
-        "note": "暫無資料"
+        "note": "近 30 日 HY OAS 變動 +24 bps，高收債利差尚稱穩定。"
       },
       {
         "key": "ig_oas_mom",
         "label": "投資級利差 30 日動能",
-        "value": null,
+        "value": 6,
         "unit": " bps",
-        "score": 50.0,
+        "score": 30.3,
         "weight": 0.1176,
-        "status": "注意",
-        "note": "暫無資料"
+        "status": "平穩",
+        "note": "近 30 日 IG OAS 變動 +6 bps，投資級信用極為穩健（僅弱信用承壓）。"
       },
       {
         "key": "sofr_iorb",
@@ -3075,9 +3075,9 @@
       },
       {
         "name": "銅金比 (×1000)",
-        "latest": 1.503,
-        "d1_pct": 2.77,
-        "chg_30d_pct": -1.42,
+        "latest": 1.502,
+        "d1_pct": 2.69,
+        "chg_30d_pct": -1.5,
         "as_of": "2026-12-20",
         "labels": [
           "2026-08-14",
@@ -3261,7 +3261,7 @@
           1.4345,
           1.4486,
           1.4628,
-          1.5033
+          1.5021
         ],
         "desc": "實體經濟景氣與工業需求溫度計，同步領先長端美債殖利率"
       },

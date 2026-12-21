@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-20T19:20:45Z",
+  "updated_at": "2026-12-21T02:46:39Z",
   "timezone": "UTC",
   "tw_m1b_m2": {
     "labels": [
@@ -1005,7 +1005,7 @@
       "realtime": false,
       "validation": {
         "status": "valid",
-        "age_days": 2
+        "age_days": 3
       }
     },
     "nasdaq": {
@@ -1016,7 +1016,7 @@
       "realtime": false,
       "validation": {
         "status": "valid",
-        "age_days": 2
+        "age_days": 3
       }
     },
     "taiex": {
@@ -1027,42 +1027,42 @@
       "realtime": false,
       "validation": {
         "status": "valid",
-        "age_days": 2
+        "age_days": 3
       }
     },
     "nikkei": {
-      "price": 60482.35,
-      "d1": 1.2,
-      "as_of": "2026-12-18",
+      "price": 61236.37,
+      "d1": 1.25,
+      "as_of": "2026-12-21",
       "source": "Yahoo Finance daily close (may be delayed)",
       "realtime": false
     },
     "gold": {
-      "price": 3677.9,
-      "d1": -1.52,
-      "as_of": "2026-12-18",
+      "price": 3667.9,
+      "d1": -0.27,
+      "as_of": "2026-12-20",
       "source": "Yahoo Finance daily close (may be delayed)",
       "realtime": false,
       "validation": {
         "status": "valid",
-        "age_days": 2
+        "age_days": 1
       }
     },
     "wti": {
-      "price": 80.69,
-      "d1": -1.01,
-      "as_of": "2026-12-18",
+      "price": 81.37,
+      "d1": 0.15,
+      "as_of": "2026-12-20",
       "source": "Yahoo Finance daily close (may be delayed)",
       "realtime": false,
       "validation": {
         "status": "valid",
-        "age_days": 2
+        "age_days": 1
       }
     },
     "copper": {
-      "price": 5.45,
-      "d1": 0.71,
-      "as_of": "2026-12-18",
+      "price": 5.51,
+      "d1": 2.41,
+      "as_of": "2026-12-20",
       "source": "Yahoo Finance daily close (may be delayed)",
       "realtime": false
     },
@@ -1074,7 +1074,7 @@
       "realtime": false,
       "validation": {
         "status": "valid",
-        "age_days": 2
+        "age_days": 3
       }
     },
     "vix9d": {
@@ -1156,15 +1156,15 @@
     },
     "dxy": {
       "price": 106.29,
-      "d1": 0.23,
-      "as_of": "2026-12-18",
+      "d1": 0.0,
+      "as_of": "2026-12-20",
       "source": "Yahoo Finance daily close (may be delayed)",
       "realtime": false
     },
     "usdtwd": {
-      "price": 33.1,
-      "d1": 0.01,
-      "as_of": "2026-12-20",
+      "price": 33.07,
+      "d1": -0.08,
+      "as_of": "2026-12-21",
       "source": "Yahoo Finance daily close (may be delayed)",
       "realtime": false
     },
@@ -1370,6 +1370,301 @@
         -0.04,
         -0.03
       ]
+    },
+    "us_cpi_yoy": {
+      "name": "美國 CPI 年增率 [FRED]",
+      "unit": "%",
+      "labels": [
+        "2024-11",
+        "2024-12",
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-11",
+        "2025-12",
+        "2026-01",
+        "2026-02",
+        "2026-03",
+        "2026-04",
+        "2026-05",
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09",
+        "2026-10",
+        "2026-11"
+      ],
+      "data": [
+        2.72,
+        2.87,
+        2.99,
+        2.8,
+        2.38,
+        2.33,
+        2.38,
+        2.68,
+        2.74,
+        2.94,
+        3.02,
+        2.99,
+        3.0,
+        2.83,
+        2.66,
+        3.32,
+        3.95,
+        4.27,
+        3.73,
+        3.54,
+        3.71,
+        4.02,
+        4.08,
+        3.73
+      ],
+      "source": "Federal Reserve Bank of St. Louis (FRED)",
+      "source_url": "https://fred.stlouisfed.org/series/CPIAUCSL",
+      "as_of": "2026-11-01"
+    },
+    "us_core_cpi_yoy": {
+      "name": "美國核心 CPI 年增率 [FRED]",
+      "unit": "%",
+      "labels": [
+        "2024-11",
+        "2024-12",
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-11",
+        "2025-12",
+        "2026-01",
+        "2026-02",
+        "2026-03",
+        "2026-04",
+        "2026-05",
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09",
+        "2026-10",
+        "2026-11"
+      ],
+      "data": [
+        3.29,
+        3.21,
+        3.28,
+        3.14,
+        2.81,
+        2.78,
+        2.77,
+        2.91,
+        3.05,
+        3.11,
+        3.02,
+        2.89,
+        2.84,
+        2.95,
+        2.73,
+        2.67,
+        2.99,
+        2.96,
+        2.81,
+        2.79,
+        2.76,
+        2.79,
+        2.87,
+        2.93
+      ],
+      "source": "Federal Reserve Bank of St. Louis (FRED)",
+      "source_url": "https://fred.stlouisfed.org/series/CPILFESL",
+      "as_of": "2026-11-01"
+    },
+    "us_unemployment": {
+      "name": "美國失業率 [FRED]",
+      "unit": "%",
+      "labels": [
+        "2024-11",
+        "2024-12",
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-11",
+        "2025-12",
+        "2026-01",
+        "2026-02",
+        "2026-03",
+        "2026-04",
+        "2026-05",
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09",
+        "2026-10",
+        "2026-11"
+      ],
+      "data": [
+        4.2,
+        4.1,
+        4.0,
+        4.2,
+        4.2,
+        4.2,
+        4.3,
+        4.1,
+        4.3,
+        4.3,
+        4.4,
+        4.5,
+        4.4,
+        4.3,
+        4.4,
+        4.3,
+        4.3,
+        4.3,
+        4.2,
+        4.1,
+        4.1,
+        4.2,
+        4.1,
+        4.0
+      ],
+      "source": "Federal Reserve Bank of St. Louis (FRED)",
+      "source_url": "https://fred.stlouisfed.org/series/UNRATE",
+      "as_of": "2026-11-01"
+    },
+    "us_fed_funds": {
+      "name": "美國聯邦基金有效利率 [FRED]",
+      "unit": "%",
+      "labels": [
+        "2024-12",
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-10",
+        "2025-11",
+        "2025-12",
+        "2026-01",
+        "2026-02",
+        "2026-03",
+        "2026-04",
+        "2026-05",
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09",
+        "2026-10",
+        "2026-11"
+      ],
+      "data": [
+        4.48,
+        4.33,
+        4.33,
+        4.33,
+        4.33,
+        4.33,
+        4.33,
+        4.33,
+        4.33,
+        4.22,
+        4.09,
+        3.88,
+        3.72,
+        3.64,
+        3.64,
+        3.64,
+        3.64,
+        3.63,
+        3.63,
+        3.63,
+        3.63,
+        3.75,
+        3.88,
+        3.88
+      ],
+      "source": "Federal Reserve Bank of St. Louis (FRED)",
+      "source_url": "https://fred.stlouisfed.org/series/FEDFUNDS",
+      "as_of": "2026-11-01"
+    },
+    "us_industrial_yoy": {
+      "name": "美國工業生產年增率 [FRED]",
+      "unit": "%",
+      "labels": [
+        "2024-12",
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-10",
+        "2025-11",
+        "2025-12",
+        "2026-01",
+        "2026-02",
+        "2026-03",
+        "2026-04",
+        "2026-05",
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09",
+        "2026-10",
+        "2026-11"
+      ],
+      "data": [
+        -0.05,
+        1.17,
+        0.93,
+        0.62,
+        0.74,
+        -0.05,
+        0.28,
+        1.48,
+        0.7,
+        1.36,
+        1.25,
+        1.11,
+        0.54,
+        0.03,
+        0.13,
+        0.24,
+        0.83,
+        1.21,
+        0.91,
+        0.96,
+        1.31,
+        1.81,
+        1.83,
+        1.84
+      ],
+      "source": "Federal Reserve Bank of St. Louis (FRED)",
+      "source_url": "https://fred.stlouisfed.org/series/INDPRO",
+      "as_of": "2026-11-01"
     },
     "wb_us_gdp_growth": {
       "name": "美國 實質 GDP 成長率 [World Bank]",
@@ -1910,7 +2205,7 @@
         47940.13,
         45211.83,
         41119.55,
-        38437.38
+        39564.93
       ],
       "source": "Yahoo Finance monthly history",
       "as_of": "2026-12"
@@ -1960,7 +2255,7 @@
         4481.5,
         4186.7,
         3898.9,
-        3677.9
+        3667.9
       ],
       "source": "Yahoo Finance monthly history",
       "as_of": "2026-12"
@@ -2010,7 +2305,7 @@
         85.76,
         90.42,
         104.12,
-        80.69
+        81.37
       ],
       "source": "Yahoo Finance monthly history",
       "as_of": "2026-12"
@@ -2126,7 +2421,7 @@
         101.45,
         101.88,
         104.39,
-        106.44
+        106.29
       ],
       "source": "Yahoo Finance monthly history",
       "as_of": "2026-12"
@@ -2184,305 +2479,10 @@
         31.85,
         32.61,
         32.99,
-        33.1
+        33.07
       ],
       "source": "Yahoo Finance monthly history",
       "as_of": "2026-12"
-    },
-    "us_cpi_yoy": {
-      "name": "美國 CPI 年增率 [FRED]",
-      "unit": "%",
-      "labels": [
-        "2024-11",
-        "2024-12",
-        "2025-01",
-        "2025-02",
-        "2025-03",
-        "2025-04",
-        "2025-05",
-        "2025-06",
-        "2025-07",
-        "2025-08",
-        "2025-09",
-        "2025-11",
-        "2025-12",
-        "2026-01",
-        "2026-02",
-        "2026-03",
-        "2026-04",
-        "2026-05",
-        "2026-06",
-        "2026-07",
-        "2026-08",
-        "2026-09",
-        "2026-10",
-        "2026-11"
-      ],
-      "data": [
-        2.72,
-        2.87,
-        2.99,
-        2.8,
-        2.38,
-        2.33,
-        2.38,
-        2.68,
-        2.74,
-        2.94,
-        3.02,
-        2.99,
-        3.0,
-        2.83,
-        2.66,
-        3.32,
-        3.95,
-        4.27,
-        3.73,
-        3.54,
-        3.71,
-        4.02,
-        4.08,
-        3.73
-      ],
-      "source": "Federal Reserve Bank of St. Louis (FRED)",
-      "source_url": "https://fred.stlouisfed.org/series/CPIAUCSL",
-      "as_of": "2026-11-01"
-    },
-    "us_core_cpi_yoy": {
-      "name": "美國核心 CPI 年增率 [FRED]",
-      "unit": "%",
-      "labels": [
-        "2024-11",
-        "2024-12",
-        "2025-01",
-        "2025-02",
-        "2025-03",
-        "2025-04",
-        "2025-05",
-        "2025-06",
-        "2025-07",
-        "2025-08",
-        "2025-09",
-        "2025-11",
-        "2025-12",
-        "2026-01",
-        "2026-02",
-        "2026-03",
-        "2026-04",
-        "2026-05",
-        "2026-06",
-        "2026-07",
-        "2026-08",
-        "2026-09",
-        "2026-10",
-        "2026-11"
-      ],
-      "data": [
-        3.29,
-        3.21,
-        3.28,
-        3.14,
-        2.81,
-        2.78,
-        2.77,
-        2.91,
-        3.05,
-        3.11,
-        3.02,
-        2.89,
-        2.84,
-        2.95,
-        2.73,
-        2.67,
-        2.99,
-        2.96,
-        2.81,
-        2.79,
-        2.76,
-        2.79,
-        2.87,
-        2.93
-      ],
-      "source": "Federal Reserve Bank of St. Louis (FRED)",
-      "source_url": "https://fred.stlouisfed.org/series/CPILFESL",
-      "as_of": "2026-11-01"
-    },
-    "us_unemployment": {
-      "name": "美國失業率 [FRED]",
-      "unit": "%",
-      "labels": [
-        "2024-11",
-        "2024-12",
-        "2025-01",
-        "2025-02",
-        "2025-03",
-        "2025-04",
-        "2025-05",
-        "2025-06",
-        "2025-07",
-        "2025-08",
-        "2025-09",
-        "2025-11",
-        "2025-12",
-        "2026-01",
-        "2026-02",
-        "2026-03",
-        "2026-04",
-        "2026-05",
-        "2026-06",
-        "2026-07",
-        "2026-08",
-        "2026-09",
-        "2026-10",
-        "2026-11"
-      ],
-      "data": [
-        4.2,
-        4.1,
-        4.0,
-        4.2,
-        4.2,
-        4.2,
-        4.3,
-        4.1,
-        4.3,
-        4.3,
-        4.4,
-        4.5,
-        4.4,
-        4.3,
-        4.4,
-        4.3,
-        4.3,
-        4.3,
-        4.2,
-        4.1,
-        4.1,
-        4.2,
-        4.1,
-        4.0
-      ],
-      "source": "Federal Reserve Bank of St. Louis (FRED)",
-      "source_url": "https://fred.stlouisfed.org/series/UNRATE",
-      "as_of": "2026-11-01"
-    },
-    "us_fed_funds": {
-      "name": "美國聯邦基金有效利率 [FRED]",
-      "unit": "%",
-      "labels": [
-        "2024-12",
-        "2025-01",
-        "2025-02",
-        "2025-03",
-        "2025-04",
-        "2025-05",
-        "2025-06",
-        "2025-07",
-        "2025-08",
-        "2025-09",
-        "2025-10",
-        "2025-11",
-        "2025-12",
-        "2026-01",
-        "2026-02",
-        "2026-03",
-        "2026-04",
-        "2026-05",
-        "2026-06",
-        "2026-07",
-        "2026-08",
-        "2026-09",
-        "2026-10",
-        "2026-11"
-      ],
-      "data": [
-        4.48,
-        4.33,
-        4.33,
-        4.33,
-        4.33,
-        4.33,
-        4.33,
-        4.33,
-        4.33,
-        4.22,
-        4.09,
-        3.88,
-        3.72,
-        3.64,
-        3.64,
-        3.64,
-        3.64,
-        3.63,
-        3.63,
-        3.63,
-        3.63,
-        3.75,
-        3.88,
-        3.88
-      ],
-      "source": "Federal Reserve Bank of St. Louis (FRED)",
-      "source_url": "https://fred.stlouisfed.org/series/FEDFUNDS",
-      "as_of": "2026-11-01"
-    },
-    "us_industrial_yoy": {
-      "name": "美國工業生產年增率 [FRED]",
-      "unit": "%",
-      "labels": [
-        "2024-12",
-        "2025-01",
-        "2025-02",
-        "2025-03",
-        "2025-04",
-        "2025-05",
-        "2025-06",
-        "2025-07",
-        "2025-08",
-        "2025-09",
-        "2025-10",
-        "2025-11",
-        "2025-12",
-        "2026-01",
-        "2026-02",
-        "2026-03",
-        "2026-04",
-        "2026-05",
-        "2026-06",
-        "2026-07",
-        "2026-08",
-        "2026-09",
-        "2026-10",
-        "2026-11"
-      ],
-      "data": [
-        -0.05,
-        1.17,
-        0.93,
-        0.62,
-        0.74,
-        -0.05,
-        0.28,
-        1.48,
-        0.7,
-        1.36,
-        1.25,
-        1.11,
-        0.54,
-        0.03,
-        0.13,
-        0.24,
-        0.83,
-        1.21,
-        0.91,
-        0.96,
-        1.31,
-        1.81,
-        1.83,
-        1.84
-      ],
-      "source": "Federal Reserve Bank of St. Louis (FRED)",
-      "source_url": "https://fred.stlouisfed.org/series/INDPRO",
-      "as_of": "2026-11-01"
     },
     "us_m2_yoy": {
       "name": "美國 M2 年增率 [FRED]",
@@ -3480,11 +3480,11 @@
     "EUR": 0.93423,
     "GBP": 0.78146,
     "JPY": 161.5,
-    "TWD": 33.12
+    "TWD": 33.11
   },
   "crypto": {
-    "btc_price": 46882,
-    "stablecoin_market_cap_b": 239.4
+    "btc_price": 45824,
+    "stablecoin_market_cap_b": 239.5
   },
   "macro_indicators": {
     "us_cpi_yoy": {
@@ -3500,7 +3500,7 @@
       "evidence": "official_observation",
       "validation": {
         "status": "valid",
-        "age_days": 49,
+        "age_days": 50,
         "freshness_limit_days": 150,
         "expected_range": [
           -10,
@@ -3521,7 +3521,7 @@
       "evidence": "official_observation",
       "validation": {
         "status": "valid",
-        "age_days": 49,
+        "age_days": 50,
         "freshness_limit_days": 150,
         "expected_range": [
           -10,
@@ -3542,7 +3542,7 @@
       "evidence": "official_observation",
       "validation": {
         "status": "valid",
-        "age_days": 49,
+        "age_days": 50,
         "freshness_limit_days": 150,
         "expected_range": [
           0,
@@ -3563,7 +3563,7 @@
       "evidence": "official_observation",
       "validation": {
         "status": "valid",
-        "age_days": 49,
+        "age_days": 50,
         "freshness_limit_days": 150,
         "expected_range": [
           -2,
@@ -3584,7 +3584,7 @@
       "evidence": "official_observation",
       "validation": {
         "status": "valid",
-        "age_days": 49,
+        "age_days": 50,
         "freshness_limit_days": 150,
         "expected_range": [
           -50,
@@ -3605,7 +3605,7 @@
       "evidence": "official_observation",
       "validation": {
         "status": "valid",
-        "age_days": 80,
+        "age_days": 81,
         "freshness_limit_days": 150,
         "expected_range": [
           -30,
@@ -3626,7 +3626,7 @@
       "evidence": "official_observation",
       "validation": {
         "status": "valid",
-        "age_days": 49,
+        "age_days": 50,
         "freshness_limit_days": 150,
         "expected_range": [
           -5000,
@@ -3647,7 +3647,7 @@
       "evidence": "official_observation",
       "validation": {
         "status": "valid",
-        "age_days": 3,
+        "age_days": 4,
         "freshness_limit_days": 14,
         "expected_range": [
           -5,
@@ -3668,7 +3668,7 @@
       "evidence": "official_observation",
       "validation": {
         "status": "valid",
-        "age_days": 3,
+        "age_days": 4,
         "freshness_limit_days": 14,
         "expected_range": [
           -5,
@@ -3689,7 +3689,7 @@
       "evidence": "official_observation",
       "validation": {
         "status": "valid",
-        "age_days": 2,
+        "age_days": 3,
         "freshness_limit_days": 14,
         "expected_range": [
           -10,
@@ -3715,7 +3715,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 718,
+            "age_days": 719,
             "freshness_limit_days": 1200,
             "expected_range": [
               -30,
@@ -3736,7 +3736,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 1084,
+            "age_days": 1085,
             "freshness_limit_days": 1200,
             "expected_range": [
               -20,
@@ -3757,7 +3757,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 718,
+            "age_days": 719,
             "freshness_limit_days": 1200,
             "expected_range": [
               0,
@@ -3783,7 +3783,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 718,
+            "age_days": 719,
             "freshness_limit_days": 1200,
             "expected_range": [
               -30,
@@ -3804,7 +3804,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 718,
+            "age_days": 719,
             "freshness_limit_days": 1200,
             "expected_range": [
               -20,
@@ -3825,7 +3825,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 718,
+            "age_days": 719,
             "freshness_limit_days": 1200,
             "expected_range": [
               0,
@@ -3851,7 +3851,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 718,
+            "age_days": 719,
             "freshness_limit_days": 1200,
             "expected_range": [
               -30,
@@ -3872,7 +3872,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 718,
+            "age_days": 719,
             "freshness_limit_days": 1200,
             "expected_range": [
               -20,
@@ -3893,7 +3893,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 718,
+            "age_days": 719,
             "freshness_limit_days": 1200,
             "expected_range": [
               0,
@@ -3919,7 +3919,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 718,
+            "age_days": 719,
             "freshness_limit_days": 1200,
             "expected_range": [
               -30,
@@ -3940,7 +3940,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 718,
+            "age_days": 719,
             "freshness_limit_days": 1200,
             "expected_range": [
               -20,
@@ -3961,7 +3961,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 718,
+            "age_days": 719,
             "freshness_limit_days": 1200,
             "expected_range": [
               0,
@@ -5280,7 +5280,7 @@
   },
   "data_quality": {
     "status": "valid",
-    "validated_at": "2026-12-20T19:22:15Z",
+    "validated_at": "2026-12-21T02:48:05Z",
     "errors": [],
     "warnings": [
       "市場價格為來源最新日線，不是券商即時報價",
@@ -5325,7 +5325,7 @@
     ]
   },
   "etf_monitor": {
-    "as_of": "2026-12-18",
+    "as_of": "2026-12-21",
     "sox": {
       "ticker": "^SOX",
       "price": 10194.41,
@@ -5383,11 +5383,11 @@
       },
       {
         "ticker": "0050.TW",
-        "price": 90.0,
-        "d1": 0.06,
-        "w1": 4.47,
-        "ytd": 37.16,
-        "as_of": "2026-12-18",
+        "price": 93.1,
+        "d1": 3.44,
+        "w1": 6.95,
+        "ytd": 41.88,
+        "as_of": "2026-12-21",
         "source": "Yahoo Finance daily close"
       },
       {
@@ -5555,7 +5555,7 @@
       "data_status": "published_official",
       "unit": "億美元 (USD 100M)",
       "is_projected": false,
-      "retrieved_at": "2026-12-20T19:21:44.002238+00:00"
+      "retrieved_at": "2026-12-21T02:47:27.642154+00:00"
     }
   },
   "macro_calendar": [
@@ -6157,7 +6157,7 @@
         "meeting": "2027-06",
         "label": "2027-06 FOMC",
         "ticker": "ZQM27.CBT",
-        "price": 95.33,
+        "price": 95.335,
         "implied_rate": 4.67,
         "target_exp": "4.00% - 4.25%",
         "stance": "偏緊或升息定價",
@@ -7147,12 +7147,12 @@
       [
         1.0,
         0.82,
-        0.78,
-        -0.05,
+        0.79,
         -0.04,
+        -0.03,
         -0.35,
         0.24,
-        -0.22
+        -0.23
       ],
       [
         0.82,
@@ -7161,11 +7161,11 @@
         -0.01,
         -0.15,
         -0.51,
-        0.16,
+        0.17,
         -0.16
       ],
       [
-        0.78,
+        0.79,
         0.95,
         1.0,
         0.16,
@@ -7175,7 +7175,7 @@
         -0.16
       ],
       [
-        -0.05,
+        -0.04,
         -0.01,
         0.16,
         1.0,
@@ -7185,28 +7185,28 @@
         0.41
       ],
       [
-        -0.04,
+        -0.03,
         -0.15,
         -0.07,
         0.25,
         1.0,
-        0.36,
+        0.35,
         -0.56,
-        0.1
+        0.11
       ],
       [
         -0.35,
         -0.51,
         -0.55,
         -0.03,
-        0.36,
+        0.35,
         1.0,
         -0.19,
         0.18
       ],
       [
         0.24,
-        0.16,
+        0.17,
         0.09,
         -0.35,
         -0.56,
@@ -7215,11 +7215,11 @@
         -0.18
       ],
       [
-        -0.22,
+        -0.23,
         -0.16,
         -0.16,
         0.41,
-        0.1,
+        0.11,
         0.18,
         -0.18,
         1.0
@@ -7230,10 +7230,10 @@
         1.0,
         0.94,
         0.92,
-        0.66,
-        -0.02,
+        0.67,
+        -0.01,
         0.32,
-        0.59,
+        0.58,
         0.67
       ],
       [
@@ -7257,7 +7257,7 @@
         0.5
       ],
       [
-        0.66,
+        0.67,
         0.56,
         0.52,
         1.0,
@@ -7267,13 +7267,13 @@
         0.63
       ],
       [
-        -0.02,
+        -0.01,
         -0.15,
         -0.19,
         0.42,
         1.0,
         0.73,
-        -0.58,
+        -0.59,
         0.16
       ],
       [
@@ -7287,11 +7287,11 @@
         0.41
       ],
       [
-        0.59,
+        0.58,
         0.64,
         0.65,
         -0.06,
-        -0.58,
+        -0.59,
         -0.09,
         1.0,
         0.31
@@ -7310,16 +7310,16 @@
     "matrix_returns_12m": [
       [
         1.0,
-        0.85,
-        0.8,
+        0.86,
+        0.81,
         -0.17,
-        -0.54,
-        -0.75,
-        0.47,
-        -0.32
+        -0.53,
+        -0.76,
+        0.48,
+        -0.33
       ],
       [
-        0.85,
+        0.86,
         1.0,
         0.93,
         -0.08,
@@ -7329,7 +7329,7 @@
         -0.29
       ],
       [
-        0.8,
+        0.81,
         0.93,
         1.0,
         0.13,
@@ -7349,59 +7349,59 @@
         0.4
       ],
       [
-        -0.54,
+        -0.53,
         -0.68,
         -0.47,
         0.09,
         1.0,
         0.44,
-        -0.64,
-        -0.19
+        -0.65,
+        -0.18
       ],
       [
-        -0.75,
+        -0.76,
         -0.72,
         -0.74,
         0.18,
         0.44,
         1.0,
         -0.68,
-        0.39
+        0.4
       ],
       [
-        0.47,
+        0.48,
         0.36,
         0.26,
         -0.29,
-        -0.64,
+        -0.65,
         -0.68,
         1.0,
-        -0.05
+        -0.04
       ],
       [
-        -0.32,
+        -0.33,
         -0.29,
         -0.27,
         0.4,
-        -0.19,
-        0.39,
-        -0.05,
+        -0.18,
+        0.4,
+        -0.04,
         1.0
       ]
     ],
     "matrix_levels_12m": [
       [
         1.0,
-        0.95,
-        0.92,
-        0.63,
-        0.27,
-        0.13,
-        -0.47,
+        0.96,
+        0.93,
+        0.65,
+        0.31,
+        0.17,
+        -0.5,
         0.17
       ],
       [
-        0.95,
+        0.96,
         1.0,
         0.96,
         0.66,
@@ -7411,49 +7411,49 @@
         0.1
       ],
       [
-        0.92,
+        0.93,
         0.96,
         1.0,
         0.58,
         0.2,
         0.03,
-        -0.42,
+        -0.41,
         0.09
       ],
       [
-        0.63,
+        0.65,
         0.66,
         0.58,
         1.0,
         0.71,
         0.65,
         -0.79,
-        0.34
+        0.35
       ],
       [
-        0.27,
+        0.31,
         0.29,
         0.2,
         0.71,
         1.0,
-        0.91,
+        0.9,
         -0.88,
-        0.11
+        0.12
       ],
       [
-        0.13,
+        0.17,
         0.18,
         0.03,
         0.65,
-        0.91,
+        0.9,
         1.0,
         -0.89,
-        0.24
+        0.25
       ],
       [
-        -0.47,
+        -0.5,
         -0.52,
-        -0.42,
+        -0.41,
         -0.79,
         -0.88,
         -0.89,
@@ -7464,9 +7464,9 @@
         0.17,
         0.1,
         0.09,
-        0.34,
-        0.11,
-        0.24,
+        0.35,
+        0.12,
+        0.25,
         -0.18,
         1.0
       ]
@@ -7496,7 +7496,7 @@
         47940.13,
         45211.83,
         41119.55,
-        38437.38
+        39557.74
       ],
       "sp500": [
         6040.53,
@@ -7626,7 +7626,7 @@
         31.85,
         32.57,
         32.99,
-        33.1
+        33.07
       ],
       "gold": [
         2812.5,
@@ -7652,7 +7652,7 @@
         4186.7,
         3898.9,
         3665.8,
-        3677.9
+        3668.1
       ],
       "wti": [
         72.53,
@@ -7678,7 +7678,7 @@
         90.42,
         104.12,
         82.4,
-        80.69
+        81.37
       ]
     },
     "source": "Yahoo Finance (日線月結重採樣)",
