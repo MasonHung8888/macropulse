@@ -1,40 +1,40 @@
 {
   "phase": 2,
-  "updated_at": "2026-12-21T03:20:44+08:00",
+  "updated_at": "2026-12-21T08:24:18+08:00",
   "as_of": "2026-12-21",
   "timezone": "Asia/Taipei",
   "unit": "USD/GPU/Hour",
   "source_health": [
     {
       "source": "Azure Cloud",
-      "last_attempt": "2026-12-21T03:20:44+08:00",
-      "last_success": "2026-12-21T03:20:44+08:00",
+      "last_attempt": "2026-12-21T08:24:18+08:00",
+      "last_success": "2026-12-21T08:24:18+08:00",
       "status": "ok",
       "records_count": 3,
       "error_msg": null
     },
     {
       "source": "Lambda",
-      "last_attempt": "2026-12-21T03:20:44+08:00",
-      "last_success": "2026-12-21T03:20:44+08:00",
+      "last_attempt": "2026-12-21T08:24:18+08:00",
+      "last_success": "2026-12-21T08:24:18+08:00",
       "status": "ok",
       "records_count": 0,
       "error_msg": null
     },
     {
       "source": "RunPod",
-      "last_attempt": "2026-12-21T03:20:44+08:00",
-      "last_success": "2026-12-21T03:20:44+08:00",
+      "last_attempt": "2026-12-21T08:24:18+08:00",
+      "last_success": "2026-12-21T08:24:18+08:00",
       "status": "ok",
       "records_count": 14,
       "error_msg": null
     },
     {
       "source": "Vast.ai",
-      "last_attempt": "2026-12-21T03:20:44+08:00",
-      "last_success": "2026-12-21T03:20:44+08:00",
+      "last_attempt": "2026-12-21T08:24:18+08:00",
+      "last_success": "2026-12-21T08:24:18+08:00",
       "status": "ok",
-      "records_count": 3,
+      "records_count": 4,
       "error_msg": null
     }
   ],
@@ -91,7 +91,7 @@
       "ma60": null,
       "ma90": null,
       "source": "RunPod (Secure)",
-      "quote_time": "2026-12-21T03:20:44+08:00",
+      "quote_time": "2026-12-21T08:24:18+08:00",
       "contract_type": "on_demand",
       "region": "Global",
       "available_gpus": 3,
@@ -121,7 +121,7 @@
       "ma60": null,
       "ma90": null,
       "source": "RunPod (Secure)",
-      "quote_time": "2026-12-21T03:20:44+08:00",
+      "quote_time": "2026-12-21T08:24:18+08:00",
       "contract_type": "on_demand",
       "region": "Global",
       "available_gpus": null,
@@ -180,7 +180,7 @@
       "ma60": null,
       "ma90": null,
       "source": "Azure Cloud",
-      "quote_time": "2026-12-21T03:20:44+08:00",
+      "quote_time": "2026-12-21T08:24:18+08:00",
       "contract_type": "cloud_on_demand",
       "region": "eastus",
       "available_gpus": null,
@@ -210,7 +210,7 @@
       "ma60": null,
       "ma90": null,
       "source": "RunPod (Secure)",
-      "quote_time": "2026-12-21T03:20:44+08:00",
+      "quote_time": "2026-12-21T08:24:18+08:00",
       "contract_type": "on_demand",
       "region": "Global",
       "available_gpus": 0,
@@ -240,7 +240,7 @@
       "ma60": null,
       "ma90": null,
       "source": "RunPod (Secure)",
-      "quote_time": "2026-12-21T03:20:44+08:00",
+      "quote_time": "2026-12-21T08:24:18+08:00",
       "contract_type": "on_demand",
       "region": "Global",
       "available_gpus": 0,
@@ -270,7 +270,7 @@
       "ma60": null,
       "ma90": null,
       "source": "RunPod (Secure)",
-      "quote_time": "2026-12-21T03:20:44+08:00",
+      "quote_time": "2026-12-21T08:24:18+08:00",
       "contract_type": "on_demand",
       "region": "Global",
       "available_gpus": 0,
@@ -300,10 +300,10 @@
       "ma60": null,
       "ma90": null,
       "source": "RunPod (Secure)",
-      "quote_time": "2026-12-21T03:20:44+08:00",
+      "quote_time": "2026-12-21T08:24:18+08:00",
       "contract_type": "on_demand",
       "region": "Global",
-      "available_gpus": 2,
+      "available_gpus": 6,
       "utilization_pct": null,
       "quotes_count": 3
     },
@@ -330,7 +330,7 @@
       "ma60": null,
       "ma90": null,
       "source": "RunPod (Secure)",
-      "quote_time": "2026-12-21T03:20:44+08:00",
+      "quote_time": "2026-12-21T08:24:18+08:00",
       "contract_type": "on_demand",
       "region": "Global",
       "available_gpus": null,
@@ -441,7 +441,7 @@
       ],
       "latest_price": 0.5,
       "latest_date": "2026-12-21",
-      "quote_time": "2026-12-21T03:20:44+08:00",
+      "quote_time": "2026-12-21T08:24:18+08:00",
       "available_gpus": null,
       "utilization_pct": null,
       "gpu_count": 1,
@@ -492,7 +492,7 @@
       ],
       "latest_price": 2.39,
       "latest_date": "2026-12-21",
-      "quote_time": "2026-12-21T03:20:44+08:00",
+      "quote_time": "2026-12-21T08:24:18+08:00",
       "available_gpus": null,
       "utilization_pct": null,
       "gpu_count": 1,
@@ -545,7 +545,7 @@
       ],
       "latest_price": 3.7396,
       "latest_date": "2026-12-21",
-      "quote_time": "2026-12-21T03:20:44+08:00",
+      "quote_time": "2026-12-21T08:24:18+08:00",
       "available_gpus": null,
       "utilization_pct": null,
       "gpu_count": 8,
@@ -598,7 +598,7 @@
       ],
       "latest_price": 1.39,
       "latest_date": "2026-12-21",
-      "quote_time": "2026-12-21T03:20:44+08:00",
+      "quote_time": "2026-12-21T08:24:18+08:00",
       "available_gpus": null,
       "utilization_pct": null,
       "gpu_count": 1,
@@ -651,7 +651,7 @@
       ],
       "latest_price": 2.19,
       "latest_date": "2026-12-21",
-      "quote_time": "2026-12-21T03:20:44+08:00",
+      "quote_time": "2026-12-21T08:24:18+08:00",
       "available_gpus": null,
       "utilization_pct": null,
       "gpu_count": 1,
@@ -698,11 +698,11 @@
         0.37,
         0.4281,
         0.2681,
-        0.3687
+        0.4281
       ],
-      "latest_price": 0.3687,
+      "latest_price": 0.4281,
       "latest_date": "2026-12-21",
-      "quote_time": "2026-12-21T03:20:44+08:00",
+      "quote_time": "2026-12-21T08:24:18+08:00",
       "available_gpus": 0,
       "utilization_pct": null,
       "gpu_count": 1,
@@ -755,7 +755,7 @@
       ],
       "latest_price": 5.98,
       "latest_date": "2026-12-21",
-      "quote_time": "2026-12-21T03:20:44+08:00",
+      "quote_time": "2026-12-21T08:24:18+08:00",
       "available_gpus": null,
       "utilization_pct": null,
       "gpu_count": 1,
@@ -808,7 +808,7 @@
       ],
       "latest_price": 8.99,
       "latest_date": "2026-12-21",
-      "quote_time": "2026-12-21T03:20:44+08:00",
+      "quote_time": "2026-12-21T08:24:18+08:00",
       "available_gpus": null,
       "utilization_pct": null,
       "gpu_count": 1,
@@ -861,7 +861,7 @@
       ],
       "latest_price": 6.94,
       "latest_date": "2026-12-21",
-      "quote_time": "2026-12-21T03:20:44+08:00",
+      "quote_time": "2026-12-21T08:24:18+08:00",
       "available_gpus": null,
       "utilization_pct": null,
       "gpu_count": 1,
@@ -914,7 +914,7 @@
       ],
       "latest_price": 9.29,
       "latest_date": "2026-12-21",
-      "quote_time": "2026-12-21T03:20:44+08:00",
+      "quote_time": "2026-12-21T08:24:18+08:00",
       "available_gpus": null,
       "utilization_pct": null,
       "gpu_count": 1,
@@ -988,7 +988,7 @@
       ],
       "latest_price": 27.04,
       "latest_date": "2026-12-21",
-      "quote_time": "2026-12-21T03:20:44+08:00",
+      "quote_time": "2026-12-21T08:24:18+08:00",
       "available_gpus": null,
       "utilization_pct": null,
       "gpu_count": 4,
@@ -1041,7 +1041,7 @@
       ],
       "latest_price": 12.29,
       "latest_date": "2026-12-21",
-      "quote_time": "2026-12-21T03:20:44+08:00",
+      "quote_time": "2026-12-21T08:24:18+08:00",
       "available_gpus": null,
       "utilization_pct": null,
       "gpu_count": 8,
@@ -1094,7 +1094,7 @@
       ],
       "latest_price": 2.69,
       "latest_date": "2026-12-21",
-      "quote_time": "2026-12-21T03:20:44+08:00",
+      "quote_time": "2026-12-21T08:24:18+08:00",
       "available_gpus": null,
       "utilization_pct": null,
       "gpu_count": 1,
@@ -1147,7 +1147,7 @@
       ],
       "latest_price": 4.39,
       "latest_date": "2026-12-21",
-      "quote_time": "2026-12-21T03:20:44+08:00",
+      "quote_time": "2026-12-21T08:24:18+08:00",
       "available_gpus": null,
       "utilization_pct": null,
       "gpu_count": 1,
@@ -1174,7 +1174,8 @@
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-20"
+        "2026-12-20",
+        "2026-12-21"
       ],
       "prices": [
         2.4741,
@@ -1190,15 +1191,16 @@
         2.4741,
         2.0001,
         2.0001,
-        2.4741
+        2.4741,
+        2.0001
       ],
-      "latest_price": 2.4741,
-      "latest_date": "2026-12-20",
-      "quote_time": "2026-12-20T21:21:12+08:00",
+      "latest_price": 2.0001,
+      "latest_date": "2026-12-21",
+      "quote_time": "2026-12-21T08:24:18+08:00",
       "available_gpus": 0,
       "utilization_pct": null,
       "gpu_count": 1,
-      "observation_count": 14,
+      "observation_count": 15,
       "first_date": "2026-12-02"
     },
     {
@@ -1247,7 +1249,7 @@
       ],
       "latest_price": 3.59,
       "latest_date": "2026-12-21",
-      "quote_time": "2026-12-21T03:20:44+08:00",
+      "quote_time": "2026-12-21T08:24:18+08:00",
       "available_gpus": null,
       "utilization_pct": null,
       "gpu_count": 1,
@@ -1300,7 +1302,7 @@
       ],
       "latest_price": 5.29,
       "latest_date": "2026-12-21",
-      "quote_time": "2026-12-21T03:20:44+08:00",
+      "quote_time": "2026-12-21T08:24:18+08:00",
       "available_gpus": null,
       "utilization_pct": null,
       "gpu_count": 1,
@@ -1341,11 +1343,11 @@
         3.2028,
         3.5356,
         3.3389,
-        3.4042
+        3.3361
       ],
-      "latest_price": 3.4042,
+      "latest_price": 3.3361,
       "latest_date": "2026-12-21",
-      "quote_time": "2026-12-21T03:20:44+08:00",
+      "quote_time": "2026-12-21T08:24:18+08:00",
       "available_gpus": 0,
       "utilization_pct": null,
       "gpu_count": 1,
@@ -1398,7 +1400,7 @@
       ],
       "latest_price": 1.69,
       "latest_date": "2026-12-21",
-      "quote_time": "2026-12-21T03:20:44+08:00",
+      "quote_time": "2026-12-21T08:24:18+08:00",
       "available_gpus": null,
       "utilization_pct": null,
       "gpu_count": 1,
@@ -1451,7 +1453,7 @@
       ],
       "latest_price": 2.69,
       "latest_date": "2026-12-21",
-      "quote_time": "2026-12-21T03:20:44+08:00",
+      "quote_time": "2026-12-21T08:24:18+08:00",
       "available_gpus": null,
       "utilization_pct": null,
       "gpu_count": 1,
@@ -1500,12 +1502,12 @@
         1.4019,
         1.5008,
         1.3356,
-        1.4003
+        1.2824
       ],
-      "latest_price": 1.4003,
+      "latest_price": 1.2824,
       "latest_date": "2026-12-21",
-      "quote_time": "2026-12-21T03:20:44+08:00",
-      "available_gpus": 2,
+      "quote_time": "2026-12-21T08:24:18+08:00",
+      "available_gpus": 6,
       "utilization_pct": null,
       "gpu_count": 1,
       "observation_count": 17,
@@ -2458,7 +2460,7 @@
           "region": "Global",
           "price": 6.94,
           "quote_date": "2026-12-21",
-          "quote_time": "2026-12-21T03:20:44+08:00",
+          "quote_time": "2026-12-21T08:24:18+08:00",
           "gpu_count": 1
         },
         {
@@ -2467,7 +2469,7 @@
           "region": "Global",
           "price": 9.29,
           "quote_date": "2026-12-21",
-          "quote_time": "2026-12-21T03:20:44+08:00",
+          "quote_time": "2026-12-21T08:24:18+08:00",
           "gpu_count": 1
         }
       ],
@@ -2484,7 +2486,7 @@
           "region": "Global",
           "price": 5.98,
           "quote_date": "2026-12-21",
-          "quote_time": "2026-12-21T03:20:44+08:00",
+          "quote_time": "2026-12-21T08:24:18+08:00",
           "gpu_count": 1
         },
         {
@@ -2493,7 +2495,7 @@
           "region": "Global",
           "price": 8.99,
           "quote_date": "2026-12-21",
-          "quote_time": "2026-12-21T03:20:44+08:00",
+          "quote_time": "2026-12-21T08:24:18+08:00",
           "gpu_count": 1
         }
       ],
@@ -2517,7 +2519,7 @@
           "region": "eastus",
           "price": 27.04,
           "quote_date": "2026-12-21",
-          "quote_time": "2026-12-21T03:20:44+08:00",
+          "quote_time": "2026-12-21T08:24:18+08:00",
           "gpu_count": 4
         }
       ],
@@ -2532,9 +2534,9 @@
           "source": "Vast.ai",
           "contract_type": "marketplace_spot",
           "region": "Global",
-          "price": 3.4042,
+          "price": 3.3361,
           "quote_date": "2026-12-21",
-          "quote_time": "2026-12-21T03:20:44+08:00",
+          "quote_time": "2026-12-21T08:24:18+08:00",
           "gpu_count": 1
         },
         {
@@ -2543,7 +2545,7 @@
           "region": "Global",
           "price": 3.59,
           "quote_date": "2026-12-21",
-          "quote_time": "2026-12-21T03:20:44+08:00",
+          "quote_time": "2026-12-21T08:24:18+08:00",
           "gpu_count": 1
         },
         {
@@ -2552,11 +2554,11 @@
           "region": "Global",
           "price": 5.29,
           "quote_date": "2026-12-21",
-          "quote_time": "2026-12-21T03:20:44+08:00",
+          "quote_time": "2026-12-21T08:24:18+08:00",
           "gpu_count": 1
         }
       ],
-      "min_price": 3.4042,
+      "min_price": 3.3361,
       "max_price": 5.29,
       "spread_pct": null
     },
@@ -2567,9 +2569,9 @@
           "source": "Vast.ai",
           "contract_type": "marketplace_spot",
           "region": "Global",
-          "price": 2.4741,
-          "quote_date": "2026-12-20",
-          "quote_time": "2026-12-20T21:21:12+08:00",
+          "price": 2.0001,
+          "quote_date": "2026-12-21",
+          "quote_time": "2026-12-21T08:24:18+08:00",
           "gpu_count": 1
         },
         {
@@ -2578,7 +2580,7 @@
           "region": "Global",
           "price": 2.69,
           "quote_date": "2026-12-21",
-          "quote_time": "2026-12-21T03:20:44+08:00",
+          "quote_time": "2026-12-21T08:24:18+08:00",
           "gpu_count": 1
         },
         {
@@ -2587,7 +2589,7 @@
           "region": "Global",
           "price": 4.39,
           "quote_date": "2026-12-21",
-          "quote_time": "2026-12-21T03:20:44+08:00",
+          "quote_time": "2026-12-21T08:24:18+08:00",
           "gpu_count": 1
         },
         {
@@ -2596,11 +2598,11 @@
           "region": "eastus",
           "price": 12.29,
           "quote_date": "2026-12-21",
-          "quote_time": "2026-12-21T03:20:44+08:00",
+          "quote_time": "2026-12-21T08:24:18+08:00",
           "gpu_count": 8
         }
       ],
-      "min_price": 2.4741,
+      "min_price": 2.0001,
       "max_price": 12.29,
       "spread_pct": null
     },
@@ -2611,9 +2613,9 @@
           "source": "Vast.ai",
           "contract_type": "marketplace_spot",
           "region": "Global",
-          "price": 0.3687,
+          "price": 0.4281,
           "quote_date": "2026-12-21",
-          "quote_time": "2026-12-21T03:20:44+08:00",
+          "quote_time": "2026-12-21T08:24:18+08:00",
           "gpu_count": 1
         },
         {
@@ -2622,7 +2624,7 @@
           "region": "Global",
           "price": 1.39,
           "quote_date": "2026-12-21",
-          "quote_time": "2026-12-21T03:20:44+08:00",
+          "quote_time": "2026-12-21T08:24:18+08:00",
           "gpu_count": 1
         },
         {
@@ -2631,7 +2633,7 @@
           "region": "Global",
           "price": 2.19,
           "quote_date": "2026-12-21",
-          "quote_time": "2026-12-21T03:20:44+08:00",
+          "quote_time": "2026-12-21T08:24:18+08:00",
           "gpu_count": 1
         },
         {
@@ -2640,11 +2642,11 @@
           "region": "eastus",
           "price": 3.7396,
           "quote_date": "2026-12-21",
-          "quote_time": "2026-12-21T03:20:44+08:00",
+          "quote_time": "2026-12-21T08:24:18+08:00",
           "gpu_count": 8
         }
       ],
-      "min_price": 0.3687,
+      "min_price": 0.4281,
       "max_price": 3.7396,
       "spread_pct": null
     },
@@ -2655,9 +2657,9 @@
           "source": "Vast.ai",
           "contract_type": "marketplace_spot",
           "region": "Global",
-          "price": 1.4003,
+          "price": 1.2824,
           "quote_date": "2026-12-21",
-          "quote_time": "2026-12-21T03:20:44+08:00",
+          "quote_time": "2026-12-21T08:24:18+08:00",
           "gpu_count": 1
         },
         {
@@ -2666,7 +2668,7 @@
           "region": "Global",
           "price": 1.69,
           "quote_date": "2026-12-21",
-          "quote_time": "2026-12-21T03:20:44+08:00",
+          "quote_time": "2026-12-21T08:24:18+08:00",
           "gpu_count": 1
         },
         {
@@ -2675,11 +2677,11 @@
           "region": "Global",
           "price": 2.69,
           "quote_date": "2026-12-21",
-          "quote_time": "2026-12-21T03:20:44+08:00",
+          "quote_time": "2026-12-21T08:24:18+08:00",
           "gpu_count": 1
         }
       ],
-      "min_price": 1.4003,
+      "min_price": 1.2824,
       "max_price": 2.69,
       "spread_pct": null
     },
@@ -2692,7 +2694,7 @@
           "region": "Global",
           "price": 0.5,
           "quote_date": "2026-12-21",
-          "quote_time": "2026-12-21T03:20:44+08:00",
+          "quote_time": "2026-12-21T08:24:18+08:00",
           "gpu_count": 1
         },
         {
@@ -2701,7 +2703,7 @@
           "region": "Global",
           "price": 2.39,
           "quote_date": "2026-12-21",
-          "quote_time": "2026-12-21T03:20:44+08:00",
+          "quote_time": "2026-12-21T08:24:18+08:00",
           "gpu_count": 1
         }
       ],
@@ -2786,7 +2788,7 @@
       "utilization_pct": null,
       "idle_gpus": null,
       "lead_time_weeks": null,
-      "spot_price": 3.4042,
+      "spot_price": 3.3361,
       "on_demand_price": 5.29,
       "long_term_price": null,
       "secondary_market_price": null
@@ -2797,7 +2799,7 @@
       "utilization_pct": null,
       "idle_gpus": null,
       "lead_time_weeks": null,
-      "spot_price": 2.4741,
+      "spot_price": 2.0001,
       "on_demand_price": 4.39,
       "long_term_price": null,
       "secondary_market_price": null
@@ -2808,18 +2810,18 @@
       "utilization_pct": null,
       "idle_gpus": null,
       "lead_time_weeks": null,
-      "spot_price": 0.3687,
+      "spot_price": 0.4281,
       "on_demand_price": 2.19,
       "long_term_price": null,
       "secondary_market_price": null
     },
     {
       "gpu_model": "NVIDIA RTX PRO 6000",
-      "available_gpus": 2,
+      "available_gpus": 6,
       "utilization_pct": null,
       "idle_gpus": null,
       "lead_time_weeks": null,
-      "spot_price": 1.4003,
+      "spot_price": 1.2824,
       "on_demand_price": 2.69,
       "long_term_price": null,
       "secondary_market_price": null
