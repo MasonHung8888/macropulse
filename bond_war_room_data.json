@@ -1,61 +1,61 @@
 {
-  "updated_at": "2026-12-21T00:27:26Z",
+  "updated_at": "2026-12-21T01:31:06Z",
   "as_of": "2026-12-18",
   "summary": {
-    "stress_score": 49.1,
+    "stress_score": 34.9,
     "regime": "挑客戶（信用分層、只針對弱借款人收費）",
     "regime_key": "selective_credit",
-    "conclusion": "壓力分數 49/100：銀行準備金與 SOFR-IORB 仍屬平穩，但高收益／CCC 級高風險借款人融資成本偏高，屬於信用分層而非系統性危機。",
+    "conclusion": "壓力分數 35/100：銀行準備金與 SOFR-IORB 仍屬平穩，但高收益／CCC 級高風險借款人融資成本偏高，屬於信用分層而非系統性危機。",
     "signals": [
       {
         "key": "ccc_yield",
         "label": "CCC 有效殖利率",
-        "value": 18.29,
+        "value": null,
         "unit": "%",
-        "score": 100.0,
+        "score": 50.0,
         "weight": 0.1862,
-        "status": "警戒",
-        "note": "CCC 級有效殖利率 18.29%，高於 15% 顯示弱信用借款人融資成本明顯承壓。"
+        "status": "注意",
+        "note": "暫無資料"
       },
       {
         "key": "hy_oas_mom",
         "label": "高收益利差 30 日動能",
-        "value": null,
+        "value": 24,
         "unit": " bps",
-        "score": 50.0,
+        "score": 41.5,
         "weight": 0.1864,
         "status": "注意",
-        "note": "暫無資料"
+        "note": "近 30 日 HY OAS 變動 +24 bps，高收債利差尚稱穩定。"
       },
       {
         "key": "ig_oas_mom",
         "label": "投資級利差 30 日動能",
-        "value": null,
+        "value": 6,
         "unit": " bps",
-        "score": 50.0,
+        "score": 30.3,
         "weight": 0.1176,
-        "status": "注意",
-        "note": "暫無資料"
+        "status": "平穩",
+        "note": "近 30 日 IG OAS 變動 +6 bps，投資級信用極為穩健（僅弱信用承壓）。"
       },
       {
         "key": "sofr_iorb",
         "label": "SOFR − IORB 資金利差",
-        "value": 2.0,
+        "value": null,
         "unit": " bps",
-        "score": 35.0,
+        "score": 30.0,
         "weight": 0.1569,
-        "status": "注意",
-        "note": "回購利率與準備金利率差 +2.0 bps，銀行體系短端流動性充裕。"
+        "status": "平穩",
+        "note": "暫無資料"
       },
       {
         "key": "fed_reserves",
         "label": "聯準會準備金餘額",
-        "value": 2.996,
+        "value": null,
         "unit": " 兆$",
-        "score": 41.6,
+        "score": 40.0,
         "weight": 0.1373,
         "status": "注意",
-        "note": "銀行準備金 $3.00 兆美元（30日 -2.2%），準備金水位安全。"
+        "note": "暫無資料"
       },
       {
         "key": "move_index",
@@ -3075,9 +3075,9 @@
       },
       {
         "name": "銅金比 (×1000)",
-        "latest": 1.486,
-        "d1_pct": 1.6,
-        "chg_30d_pct": -2.54,
+        "latest": 1.494,
+        "d1_pct": 2.1,
+        "chg_30d_pct": -2.06,
         "as_of": "2026-12-20",
         "labels": [
           "2026-08-14",
@@ -3261,7 +3261,7 @@
           1.4345,
           1.4486,
           1.4628,
-          1.4862
+          1.4935
         ],
         "desc": "實體經濟景氣與工業需求溫度計，同步領先長端美債殖利率"
       },
