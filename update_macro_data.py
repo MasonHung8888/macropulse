@@ -2555,9 +2555,10 @@ def main(output_file: str = None):
 
     # 2. FRED 美國官方總經資料
     fred_indicators, fred_series = fetch_fred_macro()
-    if not fred_indicators and "macro_indicators" in existing_payload:
-        fred_indicators = existing_payload["macro_indicators"]
-        print("  -> 使用上一份有效的 FRED 美國總經資料")
+    for key, indicator in existing_payload.get("macro_indicators", {}).items():
+        if key not in fred_indicators:
+            fred_indicators[key] = indicator
+            print(f"  -> FRED {key} 本次缺漏，保留上一份觀測值 ({indicator.get('period', '未知日期')})")
     payload["macro_indicators"].update(fred_indicators)
     payload["series"].update(fred_series)
 
