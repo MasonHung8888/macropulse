@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T04:04:30Z",
+  "updated_at": "2026-12-22T11:39:48Z",
   "as_of": "2026-12-21",
   "summary": {
     "stress_score": 44.7,
@@ -2475,12 +2475,11 @@
     "vix": {
       "label": "VIX 股市波動",
       "symbol": "^VIX",
-      "latest": 17.0,
-      "d1_pct": -2.24,
-      "chg_30d_pct": -14.66,
-      "as_of": "2026-12-21",
+      "latest": 17.74,
+      "d1_pct": 4.35,
+      "chg_30d_pct": -8.84,
+      "as_of": "2026-12-22",
       "labels": [
-        "2026-08-18",
         "2026-08-19",
         "2026-08-20",
         "2026-08-21",
@@ -2569,10 +2568,10 @@
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-22"
       ],
       "data": [
-        15.84,
         14.89,
         16.01,
         15.13,
@@ -2661,7 +2660,8 @@
         23.77,
         20.38,
         17.39,
-        17.0
+        17.0,
+        17.74
       ],
       "source": "Yahoo Finance"
     },
@@ -2669,7 +2669,7 @@
       "label": "MOVE 債市波動",
       "symbol": "^MOVE",
       "latest": 86.93,
-      "d1_pct": -0.12,
+      "d1_pct": -0.13,
       "chg_30d_pct": -11.22,
       "as_of": "2026-12-21",
       "labels": [
@@ -3075,12 +3075,11 @@
       },
       {
         "name": "銅金比 (×1000)",
-        "latest": 1.51,
-        "d1_pct": 3.26,
-        "chg_30d_pct": -0.94,
-        "as_of": "2026-12-21",
+        "latest": 1.508,
+        "d1_pct": 1.18,
+        "chg_30d_pct": -3.25,
+        "as_of": "2026-12-22",
         "labels": [
-          "2026-08-14",
           "2026-08-17",
           "2026-08-18",
           "2026-08-19",
@@ -3169,10 +3168,10 @@
           "2026-12-16",
           "2026-12-17",
           "2026-12-18",
-          "2026-12-21"
+          "2026-12-21",
+          "2026-12-22"
         ],
         "data": [
-          1.4874,
           1.4753,
           1.4659,
           1.4278,
@@ -3261,7 +3260,8 @@
           1.4345,
           1.4486,
           1.4628,
-          1.5105
+          1.4907,
+          1.5083
         ],
         "desc": "實體經濟景氣與工業需求溫度計，同步領先長端美債殖利率"
       },
@@ -3884,15 +3884,6 @@
       "auto_classified": true
     },
     {
-      "title": "Municipal Bond 2027 Outlook - Morgan Stanley",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORlJtT0I1cnlCZXQ0bE5oMTZVRXR6U200Ym0yOXp2a3Qybm1PaXNnSk5PclgtbGFTZGRxT2xvLThhU2tCZVFJdnd6UGgyb2ZsanJYbmRkak1oam94eGxUS09Wd1dVZ05WQVJ6QWUtZmJMSmFVbndEb1VJaUlGTXc4NHdPZ3FIcGNHZk94RFVOMm1JR0pHdnRwSTg4QUdfdWR6MmllR285Q0c5VXM?oc=5",
-      "published_at": "Tue, 15 Dec 2026 05:00:00 GMT",
-      "source": "Morgan Stanley",
-      "sentiment": "中性",
-      "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
-      "auto_classified": true
-    },
-    {
       "title": "Treasury Yields Snapshot: December 18, 2026 - Advisor Perspectives",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRWcxR3Frd0JDaWNkNEpRZmNwYTI2MGFsWUdieUhUQWNWZnVZbk4tUW1Yb2duT3hZcXNTWkRoSTNPaTB0YXFkcVotX1AzdnVPRVp0SUdrYm0tcmJCVnpnSHlVUERDQWlYQk93Y2xWbWxWejlEOTNnTkJ5TnlPX2dLYjYyblBVSzIyQWFoRTNFMnBTcmMtMENBaVA5Um04RV9Ma3R4a01n?oc=5",
       "published_at": "Fri, 18 Dec 2026 08:00:00 GMT",
@@ -3929,19 +3920,28 @@
       "auto_classified": true
     },
     {
-      "title": "Bond-market warnings about an economic slowdown are growing louder by the day - MarketWatch",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYVNRVzBKY0l0TDVfRE85MmRzMTg2UVRYeVlrMWhEZU5PeFRkR0h0RkUxOThkWGtGSGdnWTlFNk01dF9ST0k1NzRkakVvVkJKaWhnTXBoSV9KenFlYlRrSzFzdEJqZUQyNUVYekNKcUpvdlVuS2p0cDF1d0ZpR3lDWDdMY3VqbWRaRkhZUl9NeEJyRjFKSTh0WlBVMThjSjFramdKMG5xNXhNNnpKbEQtZTR2VGM0SW9PeFZwT3dsckhUTW5WcU9Xckpxb0Q?oc=5",
-      "published_at": "Wed, 16 Dec 2026 18:49:00 GMT",
-      "source": "MarketWatch",
+      "title": "What’s happening this week in economics? - Deloitte",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcV9VYnV0R0RPcWN0d2g1SHJIVlNmaVA1TV9nXzRKdVlFcWtSMjQ1T1B0djE4dDNRanZvSVFGX0ZBNUd6cnZkVnAtenFuMnFzdU9zYzg5cFdkTVRxU1F5YVVXVFhVWGdhd2RsTDBkNS1Xcm9ub1FnMFp5NnB3WVBYa3JJa1FVbG5IT0ZRRHphTUhtNThkenVJS1ZrdWNDdw?oc=5",
+      "published_at": "Wed, 16 Dec 2026 08:00:00 GMT",
+      "source": "Deloitte",
       "sentiment": "中性",
       "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
       "auto_classified": true
     },
     {
-      "title": "What’s happening this week in economics? - Deloitte",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcV9VYnV0R0RPcWN0d2g1SHJIVlNmaVA1TV9nXzRKdVlFcWtSMjQ1T1B0djE4dDNRanZvSVFGX0ZBNUd6cnZkVnAtenFuMnFzdU9zYzg5cFdkTVRxU1F5YVVXVFhVWGdhd2RsTDBkNS1Xcm9ub1FnMFp5NnB3WVBYa3JJa1FVbG5IT0ZRRHphTUhtNThkenVJS1ZrdWNDdw?oc=5",
-      "published_at": "Wed, 16 Dec 2026 08:00:00 GMT",
-      "source": "Deloitte",
+      "title": "After a year of shocks, family offices rewrite the plan for 2027 - Crain Currency",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRHVVRUFlR2VoZjlUaWt0OEZaeVFlR2hkNXdBWmc4Q0FXOWVTZjdOWnRfMEVmR21qUzR3SXlhOGF2cHRCclJ3eXhNWlprYk5MeV90VkVHLWoyTC1BZzVWemxjN1NxY3NOVXE0NWZ3ZjNTU25pQlh3RzhuRE5BZXFYNlozajF6MnY1R3l3MzlIcHdZWVp3RGpjSzViUjk0R1RmNENCSg?oc=5",
+      "published_at": "Fri, 18 Dec 2026 11:00:00 GMT",
+      "source": "Crain Currency",
+      "sentiment": "中性",
+      "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
+      "auto_classified": true
+    },
+    {
+      "title": "Treasury Issues Report And Recommendations On Capital Markets - Legal 500",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSzVfUU1Mc09vUHdrQzk0aUpxNTNOdmdrU2xCNmhnZ2ZjZHMzcDIxeGZIUlVhY2tycFN5Sk9YaVdMZXp2Q29nakRtWkFaWDZnUmpSalFHb2drb0M0MXI2cHEzX1NNX1dhRks3dXVPdFZrTUw2Tzl5SklweTJXWm5fb3hobDJHOHlCdzhEaHBiUy1UZ3J0MWV3V09jRllSMTFLUml3ZFhxc3ZVT0Nfa3dmbE5aZjV5eFA5RDRQWkVvUGl0b3lqOUJtcUZhY1JPQQ?oc=5",
+      "published_at": "Fri, 18 Dec 2026 04:18:13 GMT",
+      "source": "Legal 500",
       "sentiment": "中性",
       "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
       "auto_classified": true
