@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-23T11:30:53Z",
+  "updated_at": "2026-12-23T19:38:13Z",
   "as_of": "2026-12-22",
   "summary": {
-    "stress_score": 40.1,
+    "stress_score": 41.9,
     "regime": "挑客戶（信用分層、只針對弱借款人收費）",
     "regime_key": "selective_credit",
-    "conclusion": "壓力分數 40/100：銀行準備金與 SOFR-IORB 仍屬平穩，但高收益／CCC 級高風險借款人融資成本偏高，屬於信用分層而非系統性危機。",
+    "conclusion": "壓力分數 42/100：銀行準備金與 SOFR-IORB 仍屬平穩，但高收益／CCC 級高風險借款人融資成本偏高，屬於信用分層而非系統性危機。",
     "signals": [
       {
         "key": "ccc_yield",
         "label": "CCC 有效殖利率",
-        "value": 18.2,
+        "value": 18.17,
         "unit": "%",
         "score": 100.0,
         "weight": 0.1862,
         "status": "警戒",
-        "note": "CCC 級有效殖利率 18.20%，高於 15% 顯示弱信用借款人融資成本明顯承壓。"
+        "note": "CCC 級有效殖利率 18.17%，高於 15% 顯示弱信用借款人融資成本明顯承壓。"
       },
       {
         "key": "hy_oas_mom",
         "label": "高收益利差 30 日動能",
-        "value": -19,
+        "value": -5,
         "unit": " bps",
-        "score": 11.9,
+        "score": 21.6,
         "weight": 0.1864,
         "status": "平穩",
-        "note": "近 30 日 HY OAS 變動 -19 bps，高收債利差尚稱穩定。"
+        "note": "近 30 日 HY OAS 變動 -5 bps，高收債利差尚稱穩定。"
       },
       {
         "key": "ig_oas_mom",
         "label": "投資級利差 30 日動能",
-        "value": -2,
+        "value": 0,
         "unit": " bps",
-        "score": 16.6,
+        "score": 20.0,
         "weight": 0.1176,
         "status": "平穩",
-        "note": "近 30 日 IG OAS 變動 -2 bps，投資級信用極為穩健（僅弱信用承壓）。"
+        "note": "近 30 日 IG OAS 變動 +0 bps，投資級信用極為穩健（僅弱信用承壓）。"
       },
       {
         "key": "sofr_iorb",
@@ -60,12 +60,12 @@
       {
         "key": "move_index",
         "label": "MOVE 美債波動指數",
-        "value": 86.93,
+        "value": 85.09,
         "unit": "",
-        "score": 21.7,
+        "score": 18.3,
         "weight": 0.1176,
         "status": "平穩",
-        "note": "MOVE 指數報 86.9，公債市場波動維持溫和。"
+        "note": "MOVE 指數報 85.1，公債市場波動維持溫和。"
       },
       {
         "key": "us10y_mom",
@@ -432,39 +432,38 @@
     "source": "FRED (DGS3MO, DGS2, DGS5, DGS10, DGS30, T10Y2Y)"
   },
   "credit_spreads": {
-    "as_of": "2026-12-21",
+    "as_of": "2026-12-22",
     "items": [
       {
         "key": "ig",
         "name": "投資級 (IG)",
-        "date": "2026-12-21",
+        "date": "2026-12-22",
         "yield": 5.97,
-        "yield_chg_30d_bps": 13,
-        "oas_bps": 96,
-        "oas_chg_30d_bps": -2
+        "yield_chg_30d_bps": 14,
+        "oas_bps": 97,
+        "oas_chg_30d_bps": 0
       },
       {
         "key": "hy",
         "name": "高收益 (HY)",
-        "date": "2026-12-21",
+        "date": "2026-12-22",
         "yield": 8.41,
-        "yield_chg_30d_bps": -5,
-        "oas_bps": 357,
-        "oas_chg_30d_bps": -19
+        "yield_chg_30d_bps": 5,
+        "oas_bps": 358,
+        "oas_chg_30d_bps": -5
       },
       {
         "key": "ccc",
         "name": "CCC 以下",
-        "date": "2026-12-21",
-        "yield": 18.2,
-        "yield_chg_30d_bps": -41,
-        "oas_bps": 1342,
-        "oas_chg_30d_bps": -60
+        "date": "2026-12-22",
+        "yield": 18.17,
+        "yield_chg_30d_bps": -31,
+        "oas_bps": 1341,
+        "oas_chg_30d_bps": -46
       }
     ],
     "history": {
       "labels": [
-        "2026-08-18",
         "2026-08-19",
         "2026-08-20",
         "2026-08-21",
@@ -553,10 +552,10 @@
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-22"
       ],
       "ig_yield": [
-        5.42,
         5.36,
         5.41,
         5.43,
@@ -645,10 +644,10 @@
         5.91,
         5.97,
         5.94,
+        5.97,
         5.97
       ],
       "ig_oas": [
-        82,
         81,
         82,
         81,
@@ -737,10 +736,10 @@
         103,
         99,
         97,
-        96
+        96,
+        97
       ],
       "hy_yield": [
-        7.09,
         7.04,
         7.09,
         7.08,
@@ -829,10 +828,10 @@
         8.6,
         8.52,
         8.45,
+        8.41,
         8.41
       ],
       "hy_oas": [
-        275,
         273,
         275,
         270,
@@ -921,10 +920,10 @@
         389,
         371,
         365,
-        357
+        357,
+        358
       ],
       "ccc_yield": [
-        14.52,
         14.53,
         14.61,
         14.67,
@@ -1013,10 +1012,10 @@
         18.35,
         18.29,
         18.24,
-        18.2
+        18.2,
+        18.17
       ],
       "ccc_oas": [
-        1027,
         1030,
         1035,
         1037,
@@ -1105,7 +1104,8 @@
         1370,
         1354,
         1349,
-        1342
+        1342,
+        1341
       ]
     },
     "source": "ICE Data Indices via FRED"
@@ -1117,9 +1117,9 @@
     "sofr": 4.17,
     "iorb": 4.15,
     "sofr_iorb_bps": 2.0,
-    "sofr_date": "2026-12-21",
-    "on_rrp_billions": 0.26,
-    "on_rrp_date": "2026-12-22",
+    "sofr_date": "2026-12-22",
+    "on_rrp_billions": 1.42,
+    "on_rrp_date": "2026-12-23",
     "fed_assets_trillions": 6.75,
     "fed_assets_date": "2026-12-16",
     "source": "FRED (WRESBAL, SOFR, IORB, RRPONTSYD, WALCL)"
@@ -1896,12 +1896,11 @@
     "sp500": {
       "label": "S&P 500",
       "symbol": "^GSPC",
-      "latest": 7349.16,
-      "d1_pct": 0.66,
-      "chg_30d_pct": -0.38,
-      "as_of": "2026-12-21",
+      "latest": 7360.09,
+      "d1_pct": 0.15,
+      "chg_30d_pct": -2.51,
+      "as_of": "2026-12-23",
       "labels": [
-        "2026-08-14",
         "2026-08-17",
         "2026-08-18",
         "2026-08-19",
@@ -1990,10 +1989,10 @@
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-23"
       ],
       "data": [
-        7785.76,
         7745.06,
         7691.76,
         7707.98,
@@ -2082,19 +2081,19 @@
         6974.08,
         7196.6,
         7301.33,
-        7349.16
+        7349.16,
+        7360.09
       ],
       "source": "Yahoo Finance"
     },
     "nasdaq": {
       "label": "Nasdaq",
       "symbol": "^IXIC",
-      "latest": 25017.28,
-      "d1_pct": 0.52,
-      "chg_30d_pct": 1.78,
-      "as_of": "2026-12-21",
+      "latest": 24951.01,
+      "d1_pct": -0.26,
+      "chg_30d_pct": -1.2,
+      "as_of": "2026-12-23",
       "labels": [
-        "2026-08-14",
         "2026-08-17",
         "2026-08-18",
         "2026-08-19",
@@ -2183,10 +2182,10 @@
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-23"
       ],
       "data": [
-        26729.16,
         26644.91,
         26289.71,
         26331.09,
@@ -2275,19 +2274,19 @@
         23448.5,
         24420.18,
         24888.18,
-        25017.28
+        25017.28,
+        24951.01
       ],
       "source": "Yahoo Finance"
     },
     "sox": {
       "label": "費城半導體",
       "symbol": "^SOX",
-      "latest": 10125.62,
-      "d1_pct": -0.67,
-      "chg_30d_pct": 7.83,
-      "as_of": "2026-12-21",
+      "latest": 9716.39,
+      "d1_pct": -4.04,
+      "chg_30d_pct": -3.16,
+      "as_of": "2026-12-23",
       "labels": [
-        "2026-08-14",
         "2026-08-17",
         "2026-08-18",
         "2026-08-19",
@@ -2376,10 +2375,10 @@
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-23"
       ],
       "data": [
-        12417.05,
         12621.0,
         11992.46,
         11738.23,
@@ -2468,16 +2467,17 @@
         9369.93,
         10180.03,
         10194.41,
-        10125.62
+        10125.62,
+        9716.39
       ],
       "source": "Yahoo Finance"
     },
     "vix": {
       "label": "VIX 股市波動",
       "symbol": "^VIX",
-      "latest": 17.24,
-      "d1_pct": 1.41,
-      "chg_30d_pct": -11.41,
+      "latest": 15.86,
+      "d1_pct": -6.71,
+      "chg_30d_pct": -18.5,
       "as_of": "2026-12-23",
       "labels": [
         "2026-08-19",
@@ -2661,19 +2661,18 @@
         20.38,
         17.39,
         17.0,
-        17.24
+        15.86
       ],
       "source": "Yahoo Finance"
     },
     "move": {
       "label": "MOVE 債市波動",
       "symbol": "^MOVE",
-      "latest": 86.93,
-      "d1_pct": -0.13,
-      "chg_30d_pct": -11.22,
-      "as_of": "2026-12-21",
+      "latest": 85.09,
+      "d1_pct": -2.12,
+      "chg_30d_pct": -8.28,
+      "as_of": "2026-12-23",
       "labels": [
-        "2026-08-12",
         "2026-08-13",
         "2026-08-14",
         "2026-08-17",
@@ -2762,10 +2761,10 @@
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-23"
       ],
       "data": [
-        72.09,
         69.23,
         69.58,
         75.63,
@@ -2854,7 +2853,8 @@
         86.56,
         87.84,
         87.04,
-        86.93
+        86.93,
+        85.09
       ],
       "source": "Yahoo Finance"
     },
@@ -2866,13 +2866,13 @@
       },
       {
         "pair": "MOVE 債市波動 ↔ VIX 股市波動",
-        "corr_30d": 0.5,
+        "corr_30d": 0.49,
         "corr_90d": 0.41
       },
       {
         "pair": "10Y 美債殖利率 ↔ 費城半導體",
         "corr_30d": 0.48,
-        "corr_90d": 0.37
+        "corr_90d": 0.36
       },
       {
         "pair": "10Y 美債殖利率 ↔ Nasdaq",
@@ -2884,11 +2884,10 @@
       {
         "name": "HYG / IEF 信用風險偏好",
         "latest": 0.84,
-        "d1_pct": 0.41,
-        "chg_30d_pct": -0.01,
-        "as_of": "2026-12-21",
+        "d1_pct": 0.04,
+        "chg_30d_pct": 1.21,
+        "as_of": "2026-12-23",
         "labels": [
-          "2026-08-14",
           "2026-08-17",
           "2026-08-18",
           "2026-08-19",
@@ -2977,10 +2976,10 @@
           "2026-12-16",
           "2026-12-17",
           "2026-12-18",
-          "2026-12-21"
+          "2026-12-21",
+          "2026-12-23"
         ],
         "data": [
-          0.8496,
           0.8504,
           0.8487,
           0.8465,
@@ -3069,15 +3068,16 @@
           0.8273,
           0.8349,
           0.8361,
-          0.8395
+          0.8395,
+          0.8398
         ],
         "desc": "上升代表資金追逐高收益債（Risk-On），下降代表信用避險"
       },
       {
         "name": "銅金比 (×1000)",
-        "latest": 1.507,
-        "d1_pct": 0.86,
-        "chg_30d_pct": -2.26,
+        "latest": 1.511,
+        "d1_pct": 1.12,
+        "chg_30d_pct": -2.01,
         "as_of": "2026-12-23",
         "labels": [
           "2026-08-18",
@@ -3261,18 +3261,17 @@
           1.4628,
           1.4907,
           1.4942,
-          1.507
+          1.5109
         ],
         "desc": "實體經濟景氣與工業需求溫度計，同步領先長端美債殖利率"
       },
       {
         "name": "TLT / SPY 股債輪動比",
         "latest": 0.109,
-        "d1_pct": -1.0,
-        "chg_30d_pct": -2.15,
-        "as_of": "2026-12-21",
+        "d1_pct": -0.46,
+        "chg_30d_pct": -7.4,
+        "as_of": "2026-12-23",
         "labels": [
-          "2026-08-14",
           "2026-08-17",
           "2026-08-18",
           "2026-08-19",
@@ -3361,10 +3360,10 @@
           "2026-12-16",
           "2026-12-17",
           "2026-12-18",
-          "2026-12-21"
+          "2026-12-21",
+          "2026-12-23"
         ],
         "data": [
-          0.1042,
           0.1038,
           0.1049,
           0.1064,
@@ -3453,7 +3452,8 @@
           0.1172,
           0.112,
           0.1104,
-          0.1093
+          0.1093,
+          0.1088
         ],
         "desc": "上升代表長債跑贏美股（防禦避險），下降代表風險資產領漲"
       }
@@ -3895,15 +3895,6 @@
   },
   "news": [
     {
-      "title": "Is now a good time to invest in bonds? - Chase Bank",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYkE2Wnk4Z1RaMWctYnRKbzFOZWx1V0tXOUFQMHVUOWZubERYVDBzeGdBZ0R4RS1ZZVV2Z0JpLVBkX3VXdUNLYUV2Z0JxYUNYa005LWFLZ0sxTDFwMmlEVkdfRzlmbFFzLTdnN3hTcnpRX3VWakk0Ymtfa0xOMkFBdzlFdDBGbkxRTGhtRGZ6XzRhSzA1VFVNTU9HNHFPejJmdWplSHNWTXBDaFZHYW53?oc=5",
-      "published_at": "Thu, 17 Dec 2026 18:11:24 GMT",
-      "source": "Chase Bank",
-      "sentiment": "中性",
-      "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
-      "auto_classified": true
-    },
-    {
       "title": "Treasury Yields Snapshot: December 18, 2026 - Advisor Perspectives",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRWcxR3Frd0JDaWNkNEpRZmNwYTI2MGFsWUdieUhUQWNWZnVZbk4tUW1Yb2duT3hZcXNTWkRoSTNPaTB0YXFkcVotX1AzdnVPRVp0SUdrYm0tcmJCVnpnSHlVUERDQWlYQk93Y2xWbWxWejlEOTNnTkJ5TnlPX2dLYjYyblBVSzIyQWFoRTNFMnBTcmMtMENBaVA5Um04RV9Ma3R4a01n?oc=5",
       "published_at": "Fri, 18 Dec 2026 08:00:00 GMT",
@@ -3931,15 +3922,6 @@
       "auto_classified": true
     },
     {
-      "title": "30-Year Treasury Yield Hits 2007 High as Bond Market Doubts the Fed - BeInCrypto",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qYklkZW5rMlFmYW5kQ09jaVlMLUtkSkFkaVdRM0gya2NnREpXMVdWVHFvTklfMS1KTGEwVU82dW15QkRWV0U0VTFVMGc3YmhfckJFTEc4aVE0d09GX3dFMnJHZHJJMDA?oc=5",
-      "published_at": "Wed, 16 Dec 2026 16:49:35 GMT",
-      "source": "BeInCrypto",
-      "sentiment": "中性",
-      "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
-      "auto_classified": true
-    },
-    {
       "title": "EXCLUSIVE: US bank regulators shelve long-awaited liquidity rules, sources say - Reuters",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRmFRSmpiblJWN25iZTg2MEJUdE9GMHRXYVJfRC1LaEtYRjZVU2RUOWZBTlcyLW5DQm5BQzhSX3FxcUJSdl9zbnh6eXBRSXd0TXpjcTNHSjI4dWxJS3l4TlE5Z2o0SjU4SzJjVnEwM2RvM3ZEN1VvNE8tVUJlN2pLMHVSSHRMREZWNVJBWGd2S2hEY0pwZXQ0aFk0a3JPYzd6SFdlS1hiNjNfNGZ6VjdNemNsREp3enVYeFBr?oc=5",
       "published_at": "Mon, 21 Dec 2026 17:01:55 GMT",
@@ -3962,6 +3944,24 @@
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRHVVRUFlR2VoZjlUaWt0OEZaeVFlR2hkNXdBWmc4Q0FXOWVTZjdOWnRfMEVmR21qUzR3SXlhOGF2cHRCclJ3eXhNWlprYk5MeV90VkVHLWoyTC1BZzVWemxjN1NxY3NOVXE0NWZ3ZjNTU25pQlh3RzhuRE5BZXFYNlozajF6MnY1R3l3MzlIcHdZWVp3RGpjSzViUjk0R1RmNENCSg?oc=5",
       "published_at": "Fri, 18 Dec 2026 11:00:00 GMT",
       "source": "Crain Currency",
+      "sentiment": "中性",
+      "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
+      "auto_classified": true
+    },
+    {
+      "title": "Treasury 1-Year Yield Hits 4.74%, Highest since 2024. Yield Curve Could Re-Invert as Short-Term Treasury Yields Surge - Wolf Street",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNlZNQXIwVC13eGl4b2F3c09LU3VJLXRIQVgtMkJIZVlKSXREN2Q0WFVVbjd1WlhFdWFXUktJWWhPNXNON3QxeWdLVVlvTFY4V0VfcWR3SEt5SWExV0Z1YTdVQU5xS2hWTEtvMFpxbFFldTdIdkFleXFXWVk4NXJNOTZ6SGVPMGV0dk5OZVBUTG54akNUUUJ2ajIzNEtHeVJyU1h0bEVTRlV2WlhkYzQ5TjBheFJzWjlucHFDVG80Y2xIZXd6bUxkVkFqMnlnX2RyVXNZTks5YndDdmp1bnAwQUY0dw?oc=5",
+      "published_at": "Sun, 20 Dec 2026 00:00:32 GMT",
+      "source": "Wolf Street",
+      "sentiment": "利空",
+      "reason": "自動初判：標題出現利率彈升、利差擴大或鷹派風險訊號（surge），增加債市壓力。",
+      "auto_classified": true
+    },
+    {
+      "title": "IGBH: Hedged Corporate Bonds For A Hiking Fed (Rating Upgrade) - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVGdnaUp0Z1d0U1Y2ZFFEMzFDZkdDT2lqVXdnU3Q4RlJ2bXlQdE81TE1Dd1o4bWpVX0N1ZFNHMHkyMWY1Z2NoM1NGdDBUU0t6bUVITVpNbnE0YkY0NzRHazNZSDdFejNna1ZkM2lQWDIzRmp6NXA0eEZqMVNsUEZuS1FXYjlqaER3MlVwRWhvckRVSVFCd2E0cGhWcDk0UkQ2dnVqN01kYU5fSzJ1enNZTTZBemRBM2ZYYjFrQWFyZzE5OVo1TE9hUkhyek5ReURy?oc=5",
+      "published_at": "Wed, 23 Dec 2026 17:27:05 GMT",
+      "source": "Seeking Alpha",
       "sentiment": "中性",
       "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
       "auto_classified": true
