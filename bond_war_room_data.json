@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T02:52:16Z",
+  "updated_at": "2026-12-24T03:36:43Z",
   "as_of": "2026-12-23",
   "summary": {
     "stress_score": 42.0,
@@ -3076,8 +3076,8 @@
       {
         "name": "銅金比 (×1000)",
         "latest": 1.511,
-        "d1_pct": 1.13,
-        "chg_30d_pct": -2.0,
+        "d1_pct": 1.14,
+        "chg_30d_pct": -1.99,
         "as_of": "2026-12-23",
         "labels": [
           "2026-08-18",
@@ -3261,7 +3261,7 @@
           1.4628,
           1.4907,
           1.4942,
-          1.5111
+          1.5112
         ],
         "desc": "實體經濟景氣與工業需求溫度計，同步領先長端美債殖利率"
       },
@@ -3943,8 +3943,8 @@
     },
     {
       "title": "Why AI's Impact on Markets No Longer Stays in One Asset Class - www.stonex.com",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOGtTMDA0UGNGWGlBcG5XbUY0VlB6Q2I1MFRUTURZYU8xWm14elpwd04wdXREYUpiSXZpQ1JuMkV3MDhBaDVhMzg1c1J4QjQ5WUtpakxFOURMeUtfQWpxYkM2QW40NjRxc3J0TzZlLUtoNTJfVE1KY3NTR0xFb2NoUVFEVjdUUEtDcW90V0Y2X19DUGRla0RnOERTMVRPdw?oc=5",
-      "published_at": "Tue, 22 Dec 2026 17:38:36 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYUU1bzFrNU5UU0FnYWdQbnQ1dUpYVnZ0OHVOaXQzSzhKQlQyU29MUVRpS09BNEY1WWZPMDFFTXlXQ3NTYzlqNlBWZXJGTHhFaVVGZ1NJN3hLNGRGWXdHRFNlUUt5djE2bmV2WkdIVXhFZXRyZ2lBd2pUdm1pTlVic2M5Yk51Uk4wdnJWREZNajRnQ2IxdVZoTEt4dlBlSVFLVFE?oc=5",
+      "published_at": "Tue, 22 Dec 2026 20:22:56 GMT",
       "source": "www.stonex.com",
       "sentiment": "中性",
       "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
