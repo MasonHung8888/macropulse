@@ -2598,6 +2598,12 @@ def main(output_file: str = None):
         print(f"  美股與市場數據處理失敗: {e}")
     if not payload["sp500_heatmap"] and "sp500_heatmap" in existing_payload:
         payload["sp500_heatmap"] = existing_payload["sp500_heatmap"]
+    us_dates = {row.get("as_of") for row in payload["sp500_heatmap"]}
+    previous_us = existing_payload.get("sp500_heatmap", [])
+    previous_dates = {row.get("as_of") for row in previous_us}
+    if len(us_dates) != 1 and len(previous_us) == len(SP500_WATCHLIST) and len(previous_dates) == 1 and None not in previous_dates:
+        print(f"  美股熱力圖資料日不一致 {sorted(str(date) for date in us_dates)}，保留上一份同日快照 {next(iter(previous_dates))}")
+        payload["sp500_heatmap"] = previous_us
     if not payload["snapshots"] and "snapshots" in existing_payload:
         payload["snapshots"].update(existing_payload["snapshots"])
     try:
