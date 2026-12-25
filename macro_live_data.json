@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-25T11:33:05Z",
+  "updated_at": "2026-12-25T19:20:09Z",
   "timezone": "UTC",
   "tw_m1b_m2": {
     "labels": [
@@ -1031,9 +1031,9 @@
       }
     },
     "nikkei": {
-      "price": 60245.04,
-      "d1": -0.61,
-      "as_of": "2026-12-25",
+      "price": 60615.39,
+      "d1": 0.7,
+      "as_of": "2026-12-24",
       "source": "Yahoo Finance daily close (may be delayed)",
       "realtime": false
     },
@@ -1162,8 +1162,8 @@
       "realtime": false
     },
     "usdtwd": {
-      "price": 32.99,
-      "d1": -0.2,
+      "price": 32.98,
+      "d1": -0.21,
       "as_of": "2026-12-25",
       "source": "Yahoo Finance daily close (may be delayed)",
       "realtime": false
@@ -2774,7 +2774,7 @@
         31.85,
         32.61,
         32.99,
-        32.99
+        32.98
       ],
       "source": "Yahoo Finance monthly history",
       "as_of": "2026-12"
@@ -3529,8 +3529,8 @@
     "TWD": 33.03
   },
   "crypto": {
-    "btc_price": 50208,
-    "stablecoin_market_cap_b": 239.2
+    "btc_price": 49394,
+    "stablecoin_market_cap_b": 239.1
   },
   "macro_indicators": {
     "us_cpi_yoy": {
@@ -4318,7 +4318,7 @@
   },
   "corporate_bonds": {
     "as_of": "2026-12-23",
-    "updated_at": "2026-12-25T11:33:14Z",
+    "updated_at": "2026-12-25T19:20:22Z",
     "frequency": "daily_business_day",
     "source": "ICE Data Indices, LLC via FRED",
     "source_url": "https://fred.stlouisfed.org/categories/32348",
@@ -5354,7 +5354,7 @@
   },
   "data_quality": {
     "status": "valid",
-    "validated_at": "2026-12-25T11:33:32Z",
+    "validated_at": "2026-12-25T19:20:48Z",
     "errors": [],
     "warnings": [
       "市場價格為來源最新日線，不是券商即時報價",
@@ -5629,7 +5629,7 @@
       "data_status": "published_official",
       "unit": "億美元 (USD 100M)",
       "is_projected": false,
-      "retrieved_at": "2026-12-25T11:33:24.295869+00:00"
+      "retrieved_at": "2026-12-25T19:20:37.325627+00:00"
     }
   },
   "macro_calendar": [
@@ -6150,7 +6150,7 @@
     }
   },
   "fedwatch": {
-    "as_of": "2026-12-24",
+    "as_of": "2026-12-25",
     "target_lower": 4.0,
     "target_upper": 4.25,
     "effective_rate": 4.14,
@@ -7718,7 +7718,7 @@
         31.85,
         32.57,
         32.99,
-        32.99
+        32.98
       ],
       "gold": [
         2812.5,
