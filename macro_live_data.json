@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-25T03:17:32Z",
+  "updated_at": "2026-12-25T11:33:05Z",
   "timezone": "UTC",
   "tw_m1b_m2": {
     "labels": [
@@ -1031,8 +1031,8 @@
       }
     },
     "nikkei": {
-      "price": 60316.32,
-      "d1": -0.49,
+      "price": 60245.04,
+      "d1": -0.61,
       "as_of": "2026-12-25",
       "source": "Yahoo Finance daily close (may be delayed)",
       "realtime": false
@@ -1060,8 +1060,8 @@
       }
     },
     "copper": {
-      "price": 5.51,
-      "d1": 1.89,
+      "price": 5.45,
+      "d1": 0.81,
       "as_of": "2026-12-24",
       "source": "Yahoo Finance daily close (may be delayed)",
       "realtime": false
@@ -1107,7 +1107,7 @@
     },
     "move": {
       "price": 82.73,
-      "d1": -2.72,
+      "d1": -2.73,
       "as_of": "2026-12-24",
       "source": "Yahoo Finance daily close (may be delayed)",
       "realtime": false
@@ -1163,7 +1163,7 @@
     },
     "usdtwd": {
       "price": 32.99,
-      "d1": -0.21,
+      "d1": -0.2,
       "as_of": "2026-12-25",
       "source": "Yahoo Finance daily close (may be delayed)",
       "realtime": false
@@ -1186,9 +1186,9 @@
     "fedwatch_terminal_rate": 4.7,
     "fear_and_greed": 56.0,
     "fear_and_greed_rating": "貪婪",
-    "buffett_ratio": 222.7,
+    "buffett_ratio": 224.3,
     "buffett_rating": "顯著高估 (泡沫警戒)",
-    "us_total_market_cap": 73.65,
+    "us_total_market_cap": 74.16,
     "us_nominal_gdp": 33.07,
     "tips_10y_real": 2.86,
     "breakeven_10y": 2.17,
@@ -3188,7 +3188,7 @@
         229.9,
         228.4,
         221.9,
-        222.7
+        224.3
       ]
     },
     "tipsRealYield": {
@@ -3529,8 +3529,8 @@
     "TWD": 33.03
   },
   "crypto": {
-    "btc_price": 49267,
-    "stablecoin_market_cap_b": 239.1
+    "btc_price": 50208,
+    "stablecoin_market_cap_b": 239.2
   },
   "macro_indicators": {
     "us_cpi_yoy": {
@@ -4318,7 +4318,7 @@
   },
   "corporate_bonds": {
     "as_of": "2026-12-23",
-    "updated_at": "2026-12-25T03:17:44Z",
+    "updated_at": "2026-12-25T11:33:14Z",
     "frequency": "daily_business_day",
     "source": "ICE Data Indices, LLC via FRED",
     "source_url": "https://fred.stlouisfed.org/categories/32348",
@@ -5354,7 +5354,7 @@
   },
   "data_quality": {
     "status": "valid",
-    "validated_at": "2026-12-25T03:18:08Z",
+    "validated_at": "2026-12-25T11:33:32Z",
     "errors": [],
     "warnings": [
       "市場價格為來源最新日線，不是券商即時報價",
@@ -5457,11 +5457,11 @@
       },
       {
         "ticker": "0050.TW",
-        "price": 87.05,
-        "d1": -3.76,
-        "w1": 2.41,
-        "ytd": 32.66,
-        "as_of": "2026-12-23",
+        "price": 89.25,
+        "d1": 2.53,
+        "w1": 3.18,
+        "ytd": 36.01,
+        "as_of": "2026-12-24",
         "source": "Yahoo Finance daily close"
       },
       {
@@ -5629,7 +5629,7 @@
       "data_status": "published_official",
       "unit": "億美元 (USD 100M)",
       "is_projected": false,
-      "retrieved_at": "2026-12-25T03:17:57.332036+00:00"
+      "retrieved_at": "2026-12-25T11:33:24.295869+00:00"
     }
   },
   "macro_calendar": [
@@ -6489,16 +6489,16 @@
   },
   "buffett_indicator": {
     "latest": {
-      "ratio": 222.7,
+      "ratio": 224.3,
       "rating": "顯著高估 (泡沫警戒)",
       "rating_key": "extreme_bubble",
       "color": "#ef4444",
       "as_of": "2026-12",
-      "market_cap_trillions": 73.65,
+      "market_cap_trillions": 74.16,
       "gdp_trillions": 33.07,
       "previous_1m": 221.9,
       "previous_1y": 216.8,
-      "desc": "巴菲特指標（美股市值 / GDP 比率）最新讀數為 222.7%，處於「顯著高估 (泡沫警戒)」區間。目前美股 Wilshire 5000 總市值約 $73.65 兆美元，對比美國名目 GDP $33.07 兆美元。歷史上該指標高於 140% 即進入顯著高估，當前比率 相較一年前 (216.8%) 擴張了 +5.9 個百分點，顯示受大型科技巨頭估值拉升影響，整體美股相對於實體經濟規模仍處於極端擴張期。",
+      "desc": "巴菲特指標（美股市值 / GDP 比率）最新讀數為 224.3%，處於「顯著高估 (泡沫警戒)」區間。目前美股 Wilshire 5000 總市值約 $74.16 兆美元，對比美國名目 GDP $33.07 兆美元。歷史上該指標高於 140% 即進入顯著高估，當前比率 相較一年前 (216.8%) 擴張了 +7.5 個百分點，顯示受大型科技巨頭估值拉升影響，整體美股相對於實體經濟規模仍處於極端擴張期。",
       "historical_avg": 125.0
     },
     "history_24m": {
@@ -6552,7 +6552,7 @@
         229.9,
         228.4,
         221.9,
-        222.7
+        224.3
       ],
       "mcaps": [
         60.78,
@@ -6578,7 +6578,7 @@
         76.04,
         75.52,
         73.37,
-        73.65
+        74.16
       ],
       "gdps": [
         30.17,
