@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-25T19:20:09Z",
+  "updated_at": "2026-12-26T01:12:21Z",
   "timezone": "UTC",
   "tw_m1b_m2": {
     "labels": [
@@ -124,8 +124,8 @@
       "cap": 31465122842.0,
       "price": 2120.0,
       "d1": 2.66,
-      "w1": 1.44,
-      "ytd": 35.39,
+      "w1": null,
+      "ytd": null,
       "as_of": "2026-12-24",
       "size_basis": "TWSE daily traded value (TWD)",
       "source": "TWSE daily close; Yahoo Finance historical returns",
@@ -1005,7 +1005,7 @@
       "realtime": false,
       "validation": {
         "status": "valid",
-        "age_days": 1
+        "age_days": 2
       }
     },
     "nasdaq": {
@@ -1016,7 +1016,7 @@
       "realtime": false,
       "validation": {
         "status": "valid",
-        "age_days": 1
+        "age_days": 2
       }
     },
     "taiex": {
@@ -1027,7 +1027,7 @@
       "realtime": false,
       "validation": {
         "status": "valid",
-        "age_days": 1
+        "age_days": 2
       }
     },
     "nikkei": {
@@ -1045,7 +1045,7 @@
       "realtime": false,
       "validation": {
         "status": "valid",
-        "age_days": 1
+        "age_days": 2
       }
     },
     "wti": {
@@ -1056,7 +1056,7 @@
       "realtime": false,
       "validation": {
         "status": "valid",
-        "age_days": 1
+        "age_days": 2
       }
     },
     "copper": {
@@ -1074,7 +1074,7 @@
       "realtime": false,
       "validation": {
         "status": "valid",
-        "age_days": 1
+        "age_days": 2
       }
     },
     "vix9d": {
@@ -1162,9 +1162,9 @@
       "realtime": false
     },
     "usdtwd": {
-      "price": 32.98,
-      "d1": -0.21,
-      "as_of": "2026-12-25",
+      "price": 33.05,
+      "d1": -0.07,
+      "as_of": "2026-12-24",
       "source": "Yahoo Finance daily close (may be delayed)",
       "realtime": false
     },
@@ -3529,7 +3529,7 @@
     "TWD": 33.03
   },
   "crypto": {
-    "btc_price": 49394,
+    "btc_price": 49789,
     "stablecoin_market_cap_b": 239.1
   },
   "macro_indicators": {
@@ -3546,7 +3546,7 @@
       "evidence": "official_observation",
       "validation": {
         "status": "valid",
-        "age_days": 54,
+        "age_days": 55,
         "freshness_limit_days": 150,
         "expected_range": [
           -10,
@@ -3567,7 +3567,7 @@
       "evidence": "official_observation",
       "validation": {
         "status": "valid",
-        "age_days": 54,
+        "age_days": 55,
         "freshness_limit_days": 150,
         "expected_range": [
           -10,
@@ -3588,7 +3588,7 @@
       "evidence": "official_observation",
       "validation": {
         "status": "valid",
-        "age_days": 54,
+        "age_days": 55,
         "freshness_limit_days": 150,
         "expected_range": [
           0,
@@ -3609,7 +3609,7 @@
       "evidence": "official_observation",
       "validation": {
         "status": "valid",
-        "age_days": 54,
+        "age_days": 55,
         "freshness_limit_days": 150,
         "expected_range": [
           -2,
@@ -3630,7 +3630,7 @@
       "evidence": "official_observation",
       "validation": {
         "status": "valid",
-        "age_days": 54,
+        "age_days": 55,
         "freshness_limit_days": 150,
         "expected_range": [
           -50,
@@ -3651,7 +3651,7 @@
       "evidence": "official_observation",
       "validation": {
         "status": "valid",
-        "age_days": 54,
+        "age_days": 55,
         "freshness_limit_days": 150,
         "expected_range": [
           -30,
@@ -3672,7 +3672,7 @@
       "evidence": "official_observation",
       "validation": {
         "status": "valid",
-        "age_days": 54,
+        "age_days": 55,
         "freshness_limit_days": 150,
         "expected_range": [
           -5000,
@@ -3693,7 +3693,7 @@
       "evidence": "official_observation",
       "validation": {
         "status": "valid",
-        "age_days": 3,
+        "age_days": 4,
         "freshness_limit_days": 14,
         "expected_range": [
           -5,
@@ -3714,7 +3714,7 @@
       "evidence": "official_observation",
       "validation": {
         "status": "valid",
-        "age_days": 3,
+        "age_days": 4,
         "freshness_limit_days": 14,
         "expected_range": [
           -5,
@@ -3735,7 +3735,7 @@
       "evidence": "official_observation",
       "validation": {
         "status": "valid",
-        "age_days": 1,
+        "age_days": 2,
         "freshness_limit_days": 14,
         "expected_range": [
           -10,
@@ -3761,7 +3761,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 723,
+            "age_days": 724,
             "freshness_limit_days": 1200,
             "expected_range": [
               -30,
@@ -3782,7 +3782,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 1089,
+            "age_days": 1090,
             "freshness_limit_days": 1200,
             "expected_range": [
               -20,
@@ -3803,7 +3803,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 723,
+            "age_days": 724,
             "freshness_limit_days": 1200,
             "expected_range": [
               0,
@@ -3829,7 +3829,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 723,
+            "age_days": 724,
             "freshness_limit_days": 1200,
             "expected_range": [
               -30,
@@ -3850,7 +3850,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 723,
+            "age_days": 724,
             "freshness_limit_days": 1200,
             "expected_range": [
               -20,
@@ -3871,7 +3871,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 723,
+            "age_days": 724,
             "freshness_limit_days": 1200,
             "expected_range": [
               0,
@@ -3897,7 +3897,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 723,
+            "age_days": 724,
             "freshness_limit_days": 1200,
             "expected_range": [
               -30,
@@ -3918,7 +3918,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 723,
+            "age_days": 724,
             "freshness_limit_days": 1200,
             "expected_range": [
               -20,
@@ -3939,7 +3939,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 723,
+            "age_days": 724,
             "freshness_limit_days": 1200,
             "expected_range": [
               0,
@@ -3965,7 +3965,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 723,
+            "age_days": 724,
             "freshness_limit_days": 1200,
             "expected_range": [
               -30,
@@ -3986,7 +3986,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 723,
+            "age_days": 724,
             "freshness_limit_days": 1200,
             "expected_range": [
               -20,
@@ -4007,7 +4007,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 723,
+            "age_days": 724,
             "freshness_limit_days": 1200,
             "expected_range": [
               0,
@@ -4318,7 +4318,7 @@
   },
   "corporate_bonds": {
     "as_of": "2026-12-23",
-    "updated_at": "2026-12-25T19:20:22Z",
+    "updated_at": "2026-12-26T01:12:34Z",
     "frequency": "daily_business_day",
     "source": "ICE Data Indices, LLC via FRED",
     "source_url": "https://fred.stlouisfed.org/categories/32348",
@@ -5354,7 +5354,7 @@
   },
   "data_quality": {
     "status": "valid",
-    "validated_at": "2026-12-25T19:20:48Z",
+    "validated_at": "2026-12-26T01:13:00Z",
     "errors": [],
     "warnings": [
       "市場價格為來源最新日線，不是券商即時報價",
@@ -5629,7 +5629,7 @@
       "data_status": "published_official",
       "unit": "億美元 (USD 100M)",
       "is_projected": false,
-      "retrieved_at": "2026-12-25T19:20:37.325627+00:00"
+      "retrieved_at": "2026-12-26T01:12:48.368179+00:00"
     }
   },
   "macro_calendar": [
@@ -7294,7 +7294,7 @@
         0.35,
         1.0,
         -0.19,
-        0.19
+        0.18
       ],
       [
         0.24,
@@ -7312,7 +7312,7 @@
         -0.16,
         0.41,
         0.11,
-        0.19,
+        0.18,
         -0.17,
         1.0
       ]
@@ -7334,7 +7334,7 @@
         0.99,
         0.57,
         -0.14,
-        0.14,
+        0.15,
         0.63,
         0.54
       ],
@@ -7370,7 +7370,7 @@
       ],
       [
         0.31,
-        0.14,
+        0.15,
         0.07,
         0.43,
         0.73,
@@ -7406,7 +7406,7 @@
         0.77,
         -0.18,
         -0.53,
-        -0.72,
+        -0.74,
         0.47,
         -0.31
       ],
@@ -7446,16 +7446,16 @@
         -0.46,
         0.1,
         1.0,
-        0.43,
+        0.44,
         -0.66,
         -0.18
       ],
       [
-        -0.72,
+        -0.74,
         -0.73,
         -0.74,
         0.18,
-        0.43,
+        0.44,
         1.0,
         -0.68,
         0.4
@@ -7488,7 +7488,7 @@
         0.91,
         0.61,
         0.27,
-        0.13,
+        0.12,
         -0.45,
         0.17
       ],
@@ -7533,7 +7533,7 @@
         0.12
       ],
       [
-        0.13,
+        0.12,
         0.24,
         0.06,
         0.66,
@@ -7718,7 +7718,7 @@
         31.85,
         32.57,
         32.99,
-        32.98
+        33.05
       ],
       "gold": [
         2812.5,
