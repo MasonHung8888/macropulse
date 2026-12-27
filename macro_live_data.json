@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-27T14:41:11Z",
+  "updated_at": "2026-12-27T19:48:52Z",
   "timezone": "UTC",
   "tw_m1b_m2": {
     "labels": [
@@ -922,7 +922,7 @@
       "price": 1051.81,
       "d1": 0.5,
       "w1": 3.15,
-      "ytd": 27.3,
+      "ytd": 27.29,
       "as_of": "2026-12-24",
       "size_basis": "Yahoo Finance daily traded value (USD)",
       "source": "Yahoo Finance adjusted daily history"
@@ -1162,9 +1162,9 @@
       "realtime": false
     },
     "usdtwd": {
-      "price": 32.98,
-      "d1": -0.21,
-      "as_of": "2026-12-26",
+      "price": 33.02,
+      "d1": -0.11,
+      "as_of": "2026-12-27",
       "source": "Yahoo Finance daily close (may be delayed)",
       "realtime": false
     },
@@ -2774,7 +2774,7 @@
         31.85,
         32.61,
         32.99,
-        32.98
+        33.02
       ],
       "source": "Yahoo Finance monthly history",
       "as_of": "2026-12"
@@ -3529,7 +3529,7 @@
     "TWD": 33.03
   },
   "crypto": {
-    "btc_price": 50019,
+    "btc_price": 50179,
     "stablecoin_market_cap_b": 239.2
   },
   "macro_indicators": {
@@ -4318,7 +4318,7 @@
   },
   "corporate_bonds": {
     "as_of": "2026-12-23",
-    "updated_at": "2026-12-27T14:41:25Z",
+    "updated_at": "2026-12-27T19:49:03Z",
     "frequency": "daily_business_day",
     "source": "ICE Data Indices, LLC via FRED",
     "source_url": "https://fred.stlouisfed.org/categories/32348",
@@ -5354,7 +5354,7 @@
   },
   "data_quality": {
     "status": "valid",
-    "validated_at": "2026-12-27T14:41:49Z",
+    "validated_at": "2026-12-27T19:49:28Z",
     "errors": [],
     "warnings": [
       "市場價格為來源最新日線，不是券商即時報價",
@@ -7406,7 +7406,7 @@
         0.77,
         -0.18,
         -0.53,
-        -0.72,
+        -0.73,
         0.47,
         -0.31
       ],
@@ -7436,7 +7436,7 @@
         0.13,
         1.0,
         0.1,
-        0.17,
+        0.18,
         -0.28,
         0.4
       ],
@@ -7446,16 +7446,16 @@
         -0.46,
         0.1,
         1.0,
-        0.43,
+        0.44,
         -0.66,
         -0.18
       ],
       [
-        -0.72,
+        -0.73,
         -0.73,
         -0.74,
-        0.17,
-        0.43,
+        0.18,
+        0.44,
         1.0,
         -0.68,
         0.4
@@ -7718,7 +7718,7 @@
         31.85,
         32.57,
         32.99,
-        32.98
+        33.02
       ],
       "gold": [
         2812.5,
