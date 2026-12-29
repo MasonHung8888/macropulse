@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T04:49:15Z",
+  "updated_at": "2026-12-29T12:36:37Z",
   "as_of": "2026-12-28",
   "summary": {
     "stress_score": 45.1,
@@ -2475,12 +2475,11 @@
     "vix": {
       "label": "VIX 股市波動",
       "symbol": "^VIX",
-      "latest": 15.43,
-      "d1_pct": 4.12,
-      "chg_30d_pct": -20.05,
-      "as_of": "2026-12-28",
+      "latest": 15.99,
+      "d1_pct": 3.63,
+      "chg_30d_pct": -30.21,
+      "as_of": "2026-12-29",
       "labels": [
-        "2026-08-24",
         "2026-08-25",
         "2026-08-26",
         "2026-08-27",
@@ -2569,10 +2568,10 @@
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "data": [
-        15.85,
         15.45,
         15.21,
         14.51,
@@ -2661,7 +2660,8 @@
         17.35,
         15.68,
         14.82,
-        15.43
+        15.43,
+        15.99
       ],
       "source": "Yahoo Finance"
     },
@@ -3075,12 +3075,11 @@
       },
       {
         "name": "銅金比 (×1000)",
-        "latest": 1.516,
-        "d1_pct": 1.47,
-        "chg_30d_pct": 0.6,
-        "as_of": "2026-12-28",
+        "latest": 1.521,
+        "d1_pct": 1.66,
+        "chg_30d_pct": 0.27,
+        "as_of": "2026-12-29",
         "labels": [
-          "2026-08-20",
           "2026-08-21",
           "2026-08-24",
           "2026-08-25",
@@ -3169,10 +3168,10 @@
           "2026-12-22",
           "2026-12-23",
           "2026-12-24",
-          "2026-12-28"
+          "2026-12-28",
+          "2026-12-29"
         ],
         "data": [
-          1.4131,
           1.4058,
           1.4049,
           1.4293,
@@ -3261,7 +3260,8 @@
           1.4942,
           1.4951,
           1.4945,
-          1.5164
+          1.4959,
+          1.5208
         ],
         "desc": "實體經濟景氣與工業需求溫度計，同步領先長端美債殖利率"
       },
@@ -3964,30 +3964,21 @@
       "auto_classified": true
     },
     {
-      "title": "Why AI's Impact on Markets No Longer Stays in One Asset Class - www.stonex.com",
+      "title": "Why AI's Impact on Markets No Longer Stays in One Asset Class - stonex.com",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOGtTMDA0UGNGWGlBcG5XbUY0VlB6Q2I1MFRUTURZYU8xWm14elpwd04wdXREYUpiSXZpQ1JuMkV3MDhBaDVhMzg1c1J4QjQ5WUtpakxFOURMeUtfQWpxYkM2QW40NjRxc3J0TzZlLUtoNTJfVE1KY3NTR0xFb2NoUVFEVjdUUEtDcW90V0Y2X19DUGRla0RnOERTMVRPdw?oc=5",
       "published_at": "Tue, 22 Dec 2026 17:38:36 GMT",
-      "source": "www.stonex.com",
+      "source": "stonex.com",
       "sentiment": "中性",
       "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
       "auto_classified": true
     },
     {
-      "title": "What’s happening this week in economics? - Deloitte",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcV9VYnV0R0RPcWN0d2g1SHJIVlNmaVA1TV9nXzRKdVlFcWtSMjQ1T1B0djE4dDNRanZvSVFGX0ZBNUd6cnZkVnAtenFuMnFzdU9zYzg5cFdkTVRxU1F5YVVXVFhVWGdhd2RsTDBkNS1Xcm9ub1FnMFp5NnB3WVBYa3JJa1FVbG5IT0ZRRHphTUhtNThkenVJS1ZrdWNDdw?oc=5",
-      "published_at": "Tue, 22 Dec 2026 08:00:00 GMT",
-      "source": "Deloitte",
-      "sentiment": "中性",
-      "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
-      "auto_classified": true
-    },
-    {
-      "title": "Municipal Bond 2027 Outlook - Morgan Stanley",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeUJwWm4wRmtHMW1iWVcwbnpvUVhZQUlkX0hvRngtbzhsbzU0UE9jUVVPVlp0SC1oN1duWUJRem1IVHpLcDhqV1NKTzlrWm4wLXBySFFhTFJNSXdwQ1lDNHRYU1NiWkQycl9NS1NaN09XdWNzV0wwNm5zdFBWRGlUZzFCNTFxYVNyUWZkeEZOT01uVDNXSHl5WEtIb2VVNHprMXkza0dDN0djNUgxamJYeF9R?oc=5",
-      "published_at": "Fri, 25 Dec 2026 02:13:21 GMT",
-      "source": "Morgan Stanley",
-      "sentiment": "中性",
-      "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
+      "title": "Oil Jump Sends 30-Year Yields to Two-Decade High - EnergyNow.com",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUWk2WC1hN18wT1RfM3dHUFA4N1RoVkNJSVNtdVJYaTZWQzhJbXlLV2RHcTlNVTRRa3dFcWJWMXkwQWI5QS1FdnFsTGg3ZjVQVE8xbjE3QjBuYUQyZEpzMHZzZGd2UzFfNlZqUnRXc1ljRGVWV25OUERiQnRiU0ZRMThjS1hWdw?oc=5",
+      "published_at": "Mon, 28 Dec 2026 22:18:25 GMT",
+      "source": "EnergyNow.com",
+      "sentiment": "利空",
+      "reason": "自動初判：標題出現利率彈升、利差擴大或鷹派風險訊號（jump），增加債市壓力。",
       "auto_classified": true
     },
     {
@@ -4009,10 +4000,10 @@
       "auto_classified": true
     },
     {
-      "title": "Bank Regulators Reportedly Shelve Liquidity Rules Overhaul - iShares 7-10 Year Treasury Bond ETF (NASDAQ - Benzinga",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMjhjWVBiOUszNURNOEM1TEtBdXhYZExTWGc3WVlJQl9MMXZTQ25Xb21OeTJjalNSQnlLdEpFQk1tdVA3eFpIVmFVd0NCR0dQM3ZKNDU4SjBpTFRMUi1paHpGYjdpa1ZiaGl4MkVnNE5GcFNJN2dRaDE1MUxQd21yVy1SWXNDdmdMenFFUXF3RktvYkpHX19sTmo0M0NkeGQ2QmliNzdYMzZMR2VJemVzUHpKc3h1dmxNQ3BvNDh4OEw0WEFvOExoeXhKRUNScXlfMHZVUC1MN2I?oc=5",
-      "published_at": "Tue, 22 Dec 2026 08:19:33 GMT",
-      "source": "Benzinga",
+      "title": "$22 Trillion in Bond Issuance to Test Debt Market Liquidity in 2027 - ASHARQ AL-AWSAT English",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcGw1SmE0VDU5eF9ZYnhUdnZQR0cxcUdiMlZrXzhpTFRoRVh1SG1vUndYVWtVcFlwcGNUS2NmeVpOVlVlX3NBU2V0dlpFbVZNQ05IdmtGUGx3TnNRd05LRWFrdFJreUV4MkFzOU5HQnRDNVc2NFRoM0xGQ21CSzQ0bG93OE9XZTJwUFpaUEtjSXBXOFRsNC1mZ0V0dEF4VWJuQmxJ?oc=5",
+      "published_at": "Tue, 29 Dec 2026 09:35:15 GMT",
+      "source": "ASHARQ AL-AWSAT English",
       "sentiment": "中性",
       "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
       "auto_classified": true
@@ -4022,6 +4013,15 @@
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPR0p4QmJaLU43ZTRGZGFacjAzVEtqT2VNSjhOMEtsR00xOEhYU0hTWEVaaXE1ZG8yTkk3WWFnRGdwenpPRFNaekpSRktGbEtKVHJpSmxIZjNTeWlPdTlNU2tXcFFIOEV5QnF6X3NQcC1yVHM5S0UtY21aT1ZOQmVqdHhpUWs3ajhQaDhJYnhXMlcxdVVNWUJoSUE1VGRFRl9pS19WaWdNQWZ6LTZ5NzcxRm04ajMyRFgtaTd6VEdZNWE2bFB3ZWxB?oc=5",
       "published_at": "Wed, 23 Dec 2026 18:13:09 GMT",
       "source": "TradingView",
+      "sentiment": "中性",
+      "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
+      "auto_classified": true
+    },
+    {
+      "title": "Deutsche Bank: The Digital Dollar Is Quietly Rewiring Global Finance - The Dark Side Of The Boom",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMERULUZsR3lHQkpVWEdqaTVJQlVXTGJmakR3UUVVblJ3b2stQUF3bWFuX1lXakRlTzZHbmFxMnFXei1TNnNXY1ZLeVJlZ29jeHVxbmFaRVNJWUZDSVJJTXdaNEt1R1p1blJvYVJLdDR5ZjhzQ29XMFY5Mmw5ZXFFMDhn?oc=5",
+      "published_at": "Sat, 26 Dec 2026 21:31:05 GMT",
+      "source": "The Dark Side Of The Boom",
       "sentiment": "中性",
       "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
       "auto_classified": true
