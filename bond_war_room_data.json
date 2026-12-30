@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T03:39:18Z",
+  "updated_at": "2026-12-30T11:56:32Z",
   "as_of": "2026-12-29",
   "summary": {
     "stress_score": 44.4,
@@ -2475,12 +2475,11 @@
     "vix": {
       "label": "VIX 股市波動",
       "symbol": "^VIX",
-      "latest": 15.55,
-      "d1_pct": 0.78,
-      "chg_30d_pct": -32.13,
-      "as_of": "2026-12-29",
+      "latest": 15.66,
+      "d1_pct": 0.71,
+      "chg_30d_pct": -38.49,
+      "as_of": "2026-12-30",
       "labels": [
-        "2026-08-25",
         "2026-08-26",
         "2026-08-27",
         "2026-08-28",
@@ -2569,10 +2568,10 @@
         "2026-12-23",
         "2026-12-24",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ],
       "data": [
-        15.45,
         15.21,
         14.51,
         14.43,
@@ -2661,7 +2660,8 @@
         15.68,
         14.82,
         15.43,
-        15.55
+        15.55,
+        15.66
       ],
       "source": "Yahoo Finance"
     },
@@ -3075,12 +3075,11 @@
       },
       {
         "name": "銅金比 (×1000)",
-        "latest": 1.528,
-        "d1_pct": 2.17,
-        "chg_30d_pct": 0.77,
-        "as_of": "2026-12-29",
+        "latest": 1.549,
+        "d1_pct": 2.62,
+        "chg_30d_pct": 4.01,
+        "as_of": "2026-12-30",
         "labels": [
-          "2026-08-21",
           "2026-08-24",
           "2026-08-25",
           "2026-08-26",
@@ -3169,10 +3168,10 @@
           "2026-12-23",
           "2026-12-24",
           "2026-12-28",
-          "2026-12-29"
+          "2026-12-29",
+          "2026-12-30"
         ],
         "data": [
-          1.4058,
           1.4049,
           1.4293,
           1.4162,
@@ -3261,7 +3260,8 @@
           1.4951,
           1.4945,
           1.4959,
-          1.5284
+          1.5095,
+          1.5491
         ],
         "desc": "實體經濟景氣與工業需求溫度計，同步領先長端美債殖利率"
       },
@@ -4011,19 +4011,19 @@
       "auto_classified": true
     },
     {
-      "title": "US Treasury sells $24 billion of 5-year TIPS at a high yield of 2.712% - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPR0p4QmJaLU43ZTRGZGFacjAzVEtqT2VNSjhOMEtsR00xOEhYU0hTWEVaaXE1ZG8yTkk3WWFnRGdwenpPRFNaekpSRktGbEtKVHJpSmxIZjNTeWlPdTlNU2tXcFFIOEV5QnF6X3NQcC1yVHM5S0UtY21aT1ZOQmVqdHhpUWs3ajhQaDhJYnhXMlcxdVVNWUJoSUE1VGRFRl9pS19WaWdNQWZ6LTZ5NzcxRm04ajMyRFgtaTd6VEdZNWE2bFB3ZWxB?oc=5",
-      "published_at": "Wed, 23 Dec 2026 18:13:09 GMT",
-      "source": "TradingView",
+      "title": "Sitting in Cash? This Treasury Bill ETF Pays a Low Risk 4%% Yield With State Tax Exempt Monthly Income - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYVZ6LTJBTVlIcU1Wdnl5QmFLZEt3SXpVYVVBX1I5MGJlTFV2MzZxcllpdjVWdTVILTZWNm4zSXAwX0tCYnMzc2NpMm9VRlozQlVJNjVneExOenVqNnpsVy1nVC02RThieHR1R3RnTFZGYmdnWFQ1STlvcER1cVZGNWVvakhta0xDNkltSnVCamhEX1F4TXhBdHFhMXN2aC02OTM4WkJXWUJhSjBTTHJMZDBMazFZOUlnNkI5bWFsaHkyVFVLbjJVSVFkbkFzR2hKTkJKTklzcy1Ta0wtUE9XMw?oc=5",
+      "published_at": "Tue, 29 Dec 2026 10:31:00 GMT",
+      "source": "24/7 Wall St.",
       "sentiment": "中性",
       "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
       "auto_classified": true
     },
     {
-      "title": "The margin for investing error in 2027 has narrowed - Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcDBuUnBhRWlxM2llYWlsTFVrZEFFMjVFVU9QMWVabEFWZVRkR211cTNraXVDeC1BUFAyanpVeVM4Vjc1SUVKZlg0UlJkSVlSd21xVjNfNnctZy1fNXc3NlR0bW5SOWl4d1NFQ0E5WTFCYUpsTWhoNm5yWlFuRHo2WkRxZFk2RnlPeDJhZm1R?oc=5",
-      "published_at": "Mon, 28 Dec 2026 11:00:00 GMT",
-      "source": "Yahoo! Finance Canada",
+      "title": "US Treasury sells $24 billion of 5-year TIPS at a high yield of 2.712% - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPR0p4QmJaLU43ZTRGZGFacjAzVEtqT2VNSjhOMEtsR00xOEhYU0hTWEVaaXE1ZG8yTkk3WWFnRGdwenpPRFNaekpSRktGbEtKVHJpSmxIZjNTeWlPdTlNU2tXcFFIOEV5QnF6X3NQcC1yVHM5S0UtY21aT1ZOQmVqdHhpUWs3ajhQaDhJYnhXMlcxdVVNWUJoSUE1VGRFRl9pS19WaWdNQWZ6LTZ5NzcxRm04ajMyRFgtaTd6VEdZNWE2bFB3ZWxB?oc=5",
+      "published_at": "Wed, 23 Dec 2026 18:13:09 GMT",
+      "source": "TradingView",
       "sentiment": "中性",
       "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
       "auto_classified": true
@@ -4038,10 +4038,10 @@
       "auto_classified": true
     },
     {
-      "title": "US Stock Futures Dip Amid AI Chip Tension, US Strikes on Cuba - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSTFvTjF2bkxFOUw5b1g5Q2NXT0xhWl8wX3M3Qk5oS1R5alFILVJNUEM0WHdLalJwSVluQkJlTTctcHoxeWJTamxrWjdsMWVUczgyY3FSc2ZqaXljcjN0d3EzVC1ZTUNLaGhxQU5lLXdKbjBocUtsbmJHZEVEY3NsbG5HUzVWRi1tS3FPSk1LLVVrT0t5dVNKd24xVnJmYUNqSkcxaTMtS1d6OTMyOWIzZg?oc=5",
-      "published_at": "Tue, 29 Dec 2026 21:02:26 GMT",
-      "source": "Bloomberg.com",
+      "title": "Record Dollars, No Bid: Why Bitcoin Is Losing the Liquidity Trade - Blockhead",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQM1RsSkRTZkJHbVlOM211WmtlWmZBSFNVVW81b29ZcG1UWTVaNmZQLVE4aF9SUEMwVjhsMWpDTTNIX2R1aDQ0QUdyNks3VmxwMlZIc3IxY0dRMnEzOWpCbFBaOUZEa1cxNDlkSWFaRDZPU1MwQVdEYTYzRmE4NnhCYXhIakpVV2ZnUEhJVklZdWlncmtIUlZfOGVKUG9YZXJ2RHc?oc=5",
+      "published_at": "Wed, 30 Dec 2026 03:20:51 GMT",
+      "source": "Blockhead",
       "sentiment": "中性",
       "reason": "自動初判：屬市場評論或雙向消息，暫無單邊壓力訊號。",
       "auto_classified": true
