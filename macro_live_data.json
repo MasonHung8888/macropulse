@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-30T20:15:55Z",
+  "updated_at": "2026-12-31T01:43:33Z",
   "timezone": "UTC",
   "tw_m1b_m2": {
     "labels": [
@@ -121,12 +121,12 @@
       "sector": "半導體",
       "ticker": "2330",
       "name": "台積電",
-      "cap": 38658130412.0,
-      "price": 2140.0,
-      "d1": 0.94,
-      "w1": -2.51,
-      "ytd": 36.67,
-      "as_of": "2026-12-29",
+      "cap": 36676243106.0,
+      "price": 2175.0,
+      "d1": 1.64,
+      "w1": 1.4,
+      "ytd": 38.9,
+      "as_of": "2026-12-30",
       "size_basis": "TWSE daily traded value (TWD)",
       "source": "TWSE daily close; Yahoo Finance historical returns",
       "realtime": false
@@ -135,12 +135,12 @@
       "sector": "半導體",
       "ticker": "2454",
       "name": "聯發科",
-      "cap": 20382947660.0,
-      "price": 3675.0,
-      "d1": 5.76,
-      "w1": -4.05,
-      "ytd": 156.37,
-      "as_of": "2026-12-29",
+      "cap": 12451313810.0,
+      "price": 3720.0,
+      "d1": 1.22,
+      "w1": -0.27,
+      "ytd": 159.51,
+      "as_of": "2026-12-30",
       "size_basis": "TWSE daily traded value (TWD)",
       "source": "TWSE daily close; Yahoo Finance historical returns",
       "realtime": false
@@ -149,12 +149,12 @@
       "sector": "半導體",
       "ticker": "3711",
       "name": "日月光投控",
-      "cap": 5158638023.0,
-      "price": 520.0,
-      "d1": 4.42,
-      "w1": -5.11,
-      "ytd": 103.39,
-      "as_of": "2026-12-29",
+      "cap": 4036903629.0,
+      "price": 514.0,
+      "d1": -1.15,
+      "w1": -3.02,
+      "ytd": 101.05,
+      "as_of": "2026-12-30",
       "size_basis": "TWSE daily traded value (TWD)",
       "source": "TWSE daily close; Yahoo Finance historical returns",
       "realtime": false
@@ -163,12 +163,12 @@
       "sector": "半導體",
       "ticker": "2303",
       "name": "聯電",
-      "cap": 4623405616.0,
-      "price": 84.8,
-      "d1": 3.92,
-      "w1": -4.29,
-      "ytd": 77.11,
-      "as_of": "2026-12-29",
+      "cap": 2982916919.0,
+      "price": 84.0,
+      "d1": -0.94,
+      "w1": -2.21,
+      "ytd": 75.44,
+      "as_of": "2026-12-30",
       "size_basis": "TWSE daily traded value (TWD)",
       "source": "TWSE daily close; Yahoo Finance historical returns",
       "realtime": false
@@ -177,12 +177,12 @@
       "sector": "半導體",
       "ticker": "2379",
       "name": "瑞昱",
-      "cap": 8298707665.0,
-      "price": 910.0,
-      "d1": 2.25,
-      "w1": 17.72,
-      "ytd": 93.3,
-      "as_of": "2026-12-29",
+      "cap": 8077189201.0,
+      "price": 917.0,
+      "d1": 0.77,
+      "w1": 7.88,
+      "ytd": 94.78,
+      "as_of": "2026-12-30",
       "size_basis": "TWSE daily traded value (TWD)",
       "source": "TWSE daily close; Yahoo Finance historical returns",
       "realtime": false
@@ -191,12 +191,12 @@
       "sector": "半導體",
       "ticker": "3034",
       "name": "聯詠",
-      "cap": 650013055.0,
-      "price": 448.0,
-      "d1": 3.46,
-      "w1": 0.0,
-      "ytd": 27.48,
-      "as_of": "2026-12-29",
+      "cap": 486376943.0,
+      "price": 439.5,
+      "d1": -1.9,
+      "w1": -1.24,
+      "ytd": 25.06,
+      "as_of": "2026-12-30",
       "size_basis": "TWSE daily traded value (TWD)",
       "source": "TWSE daily close; Yahoo Finance historical returns",
       "realtime": false
@@ -205,12 +205,12 @@
       "sector": "半導體",
       "ticker": "3661",
       "name": "世芯-KY",
-      "cap": 9553738760.0,
-      "price": 3855.0,
-      "d1": 1.18,
-      "w1": -17.89,
-      "ytd": 6.88,
-      "as_of": "2026-12-29",
+      "cap": 8253889075.0,
+      "price": 3920.0,
+      "d1": 1.69,
+      "w1": -15.97,
+      "ytd": 8.68,
+      "as_of": "2026-12-30",
       "size_basis": "TWSE daily traded value (TWD)",
       "source": "TWSE daily close; Yahoo Finance historical returns",
       "realtime": false
@@ -219,12 +219,12 @@
       "sector": "AI 伺服器/電子",
       "ticker": "2317",
       "name": "鴻海",
-      "cap": 6376592141.0,
-      "price": 229.0,
-      "d1": 2.69,
-      "w1": 0.44,
-      "ytd": 1.65,
-      "as_of": "2026-12-29",
+      "cap": 3709094881.0,
+      "price": 225.5,
+      "d1": -1.53,
+      "w1": 0.0,
+      "ytd": 0.09,
+      "as_of": "2026-12-30",
       "size_basis": "TWSE daily traded value (TWD)",
       "source": "TWSE daily close; Yahoo Finance historical returns",
       "realtime": false
@@ -233,12 +233,12 @@
       "sector": "AI 伺服器/電子",
       "ticker": "2382",
       "name": "廣達",
-      "cap": 2545648058.0,
-      "price": 292.0,
-      "d1": -1.18,
-      "w1": 2.28,
-      "ytd": 9.92,
-      "as_of": "2026-12-29",
+      "cap": 2594378802.0,
+      "price": 289.0,
+      "d1": -1.03,
+      "w1": 0.87,
+      "ytd": 8.79,
+      "as_of": "2026-12-30",
       "size_basis": "TWSE daily traded value (TWD)",
       "source": "TWSE daily close; Yahoo Finance historical returns",
       "realtime": false
@@ -247,12 +247,12 @@
       "sector": "AI 伺服器/電子",
       "ticker": "2308",
       "name": "台達電",
-      "cap": 10013744820.0,
-      "price": 1100.0,
-      "d1": 5.26,
-      "w1": -0.9,
-      "ytd": 11.13,
-      "as_of": "2026-12-29",
+      "cap": 7805120295.0,
+      "price": 1090.0,
+      "d1": -0.91,
+      "w1": 2.83,
+      "ytd": 10.12,
+      "as_of": "2026-12-30",
       "size_basis": "TWSE daily traded value (TWD)",
       "source": "TWSE daily close; Yahoo Finance historical returns",
       "realtime": false
@@ -261,12 +261,12 @@
       "sector": "AI 伺服器/電子",
       "ticker": "3231",
       "name": "緯創",
-      "cap": 2872886117.0,
-      "price": 151.0,
-      "d1": 3.07,
-      "w1": -0.98,
-      "ytd": 0.99,
-      "as_of": "2026-12-29",
+      "cap": 2651311141.0,
+      "price": 149.5,
+      "d1": -0.99,
+      "w1": 1.01,
+      "ytd": -0.01,
+      "as_of": "2026-12-30",
       "size_basis": "TWSE daily traded value (TWD)",
       "source": "TWSE daily close; Yahoo Finance historical returns",
       "realtime": false
@@ -275,12 +275,12 @@
       "sector": "AI 伺服器/電子",
       "ticker": "6669",
       "name": "緯穎",
-      "cap": 3825663695.0,
-      "price": 1640.0,
-      "d1": 3.47,
-      "w1": -2.09,
-      "ytd": 12.35,
-      "as_of": "2026-12-29",
+      "cap": 2973326520.0,
+      "price": 1650.0,
+      "d1": 0.61,
+      "w1": 1.54,
+      "ytd": 13.04,
+      "as_of": "2026-12-30",
       "size_basis": "TWSE daily traded value (TWD)",
       "source": "TWSE daily close; Yahoo Finance historical returns",
       "realtime": false
@@ -289,12 +289,12 @@
       "sector": "AI 伺服器/電子",
       "ticker": "2357",
       "name": "華碩",
-      "cap": 1530681925.0,
-      "price": 808.0,
-      "d1": 3.72,
-      "w1": 2.02,
-      "ytd": 54.88,
-      "as_of": "2026-12-29",
+      "cap": 1797732498.0,
+      "price": 800.0,
+      "d1": -0.99,
+      "w1": 1.27,
+      "ytd": 53.34,
+      "as_of": "2026-12-30",
       "size_basis": "TWSE daily traded value (TWD)",
       "source": "TWSE daily close; Yahoo Finance historical returns",
       "realtime": false
@@ -303,12 +303,12 @@
       "sector": "AI 伺服器/電子",
       "ticker": "2376",
       "name": "技嘉",
-      "cap": 1823807244.0,
-      "price": 260.0,
-      "d1": 3.79,
-      "w1": 9.24,
-      "ytd": 4.1,
-      "as_of": "2026-12-29",
+      "cap": 1642995596.0,
+      "price": 259.0,
+      "d1": -0.38,
+      "w1": 5.28,
+      "ytd": 3.7,
+      "as_of": "2026-12-30",
       "size_basis": "TWSE daily traded value (TWD)",
       "source": "TWSE daily close; Yahoo Finance historical returns",
       "realtime": false
@@ -317,12 +317,12 @@
       "sector": "金融保險",
       "ticker": "2881",
       "name": "富邦金",
-      "cap": 980831713.0,
-      "price": 126.5,
-      "d1": 3.27,
-      "w1": -2.32,
-      "ytd": 36.81,
-      "as_of": "2026-12-29",
+      "cap": 1211076092.0,
+      "price": 128.0,
+      "d1": 1.19,
+      "w1": 0.0,
+      "ytd": 38.43,
+      "as_of": "2026-12-30",
       "size_basis": "TWSE daily traded value (TWD)",
       "source": "TWSE daily close; Yahoo Finance historical returns",
       "realtime": false
@@ -331,12 +331,12 @@
       "sector": "金融保險",
       "ticker": "2882",
       "name": "國泰金",
-      "cap": 760307848.0,
-      "price": 94.3,
-      "d1": 1.51,
-      "w1": -2.28,
-      "ytd": 29.88,
-      "as_of": "2026-12-29",
+      "cap": 912605393.0,
+      "price": 94.7,
+      "d1": 0.42,
+      "w1": -1.25,
+      "ytd": 30.43,
+      "as_of": "2026-12-30",
       "size_basis": "TWSE daily traded value (TWD)",
       "source": "TWSE daily close; Yahoo Finance historical returns",
       "realtime": false
@@ -345,12 +345,12 @@
       "sector": "金融保險",
       "ticker": "2891",
       "name": "中信金",
-      "cap": 3339803454.0,
-      "price": 57.4,
-      "d1": 3.05,
-      "w1": 3.8,
-      "ytd": 17.18,
-      "as_of": "2026-12-29",
+      "cap": 2986706519.0,
+      "price": 58.3,
+      "d1": 1.57,
+      "w1": 5.81,
+      "ytd": 19.02,
+      "as_of": "2026-12-30",
       "size_basis": "TWSE daily traded value (TWD)",
       "source": "TWSE daily close; Yahoo Finance historical returns",
       "realtime": false
@@ -359,12 +359,12 @@
       "sector": "金融保險",
       "ticker": "2886",
       "name": "兆豐金",
-      "cap": 1819230345.0,
-      "price": 42.6,
-      "d1": 0.71,
-      "w1": -3.95,
-      "ytd": 9.65,
-      "as_of": "2026-12-29",
+      "cap": 1825488155.0,
+      "price": 43.15,
+      "d1": 1.29,
+      "w1": 2.25,
+      "ytd": 11.06,
+      "as_of": "2026-12-30",
       "size_basis": "TWSE daily traded value (TWD)",
       "source": "TWSE daily close; Yahoo Finance historical returns",
       "realtime": false
@@ -373,12 +373,12 @@
       "sector": "金融保險",
       "ticker": "2884",
       "name": "玉山金",
-      "cap": 517648832.0,
-      "price": 36.2,
-      "d1": 0.0,
-      "w1": -5.24,
-      "ytd": 10.66,
-      "as_of": "2026-12-29",
+      "cap": 534258269.0,
+      "price": 36.85,
+      "d1": 1.8,
+      "w1": -3.15,
+      "ytd": 12.64,
+      "as_of": "2026-12-30",
       "size_basis": "TWSE daily traded value (TWD)",
       "source": "TWSE daily close; Yahoo Finance historical returns",
       "realtime": false
@@ -387,12 +387,12 @@
       "sector": "金融保險",
       "ticker": "2885",
       "name": "元大金",
-      "cap": 593877215.0,
-      "price": 58.8,
-      "d1": 2.44,
-      "w1": -2.16,
-      "ytd": 58.77,
-      "as_of": "2026-12-29",
+      "cap": 596075433.0,
+      "price": 59.4,
+      "d1": 1.02,
+      "w1": 0.85,
+      "ytd": 60.39,
+      "as_of": "2026-12-30",
       "size_basis": "TWSE daily traded value (TWD)",
       "source": "TWSE daily close; Yahoo Finance historical returns",
       "realtime": false
@@ -401,12 +401,12 @@
       "sector": "航運/傳產",
       "ticker": "2603",
       "name": "長榮",
-      "cap": 1095310087.0,
-      "price": 261.0,
-      "d1": 2.15,
-      "w1": -0.38,
-      "ytd": 45.81,
-      "as_of": "2026-12-29",
+      "cap": 3357340969.0,
+      "price": 269.5,
+      "d1": 3.26,
+      "w1": 3.85,
+      "ytd": 50.56,
+      "as_of": "2026-12-30",
       "size_basis": "TWSE daily traded value (TWD)",
       "source": "TWSE daily close; Yahoo Finance historical returns",
       "realtime": false
@@ -415,12 +415,12 @@
       "sector": "航運/傳產",
       "ticker": "2609",
       "name": "陽明",
-      "cap": 539387619.0,
-      "price": 61.0,
-      "d1": 1.84,
-      "w1": 1.16,
-      "ytd": 13.46,
-      "as_of": "2026-12-29",
+      "cap": 1133474735.0,
+      "price": 62.5,
+      "d1": 2.46,
+      "w1": 2.8,
+      "ytd": 16.25,
+      "as_of": "2026-12-30",
       "size_basis": "TWSE daily traded value (TWD)",
       "source": "TWSE daily close; Yahoo Finance historical returns",
       "realtime": false
@@ -429,12 +429,12 @@
       "sector": "航運/傳產",
       "ticker": "2615",
       "name": "萬海",
-      "cap": 407926147.0,
-      "price": 105.5,
-      "d1": 1.93,
-      "w1": 1.44,
-      "ytd": 37.52,
-      "as_of": "2026-12-29",
+      "cap": 720826494.0,
+      "price": 108.5,
+      "d1": 2.84,
+      "w1": 3.33,
+      "ytd": 41.43,
+      "as_of": "2026-12-30",
       "size_basis": "TWSE daily traded value (TWD)",
       "source": "TWSE daily close; Yahoo Finance historical returns",
       "realtime": false
@@ -443,12 +443,12 @@
       "sector": "航運/傳產",
       "ticker": "1301",
       "name": "台塑",
-      "cap": 817770601.0,
-      "price": 59.8,
-      "d1": 2.57,
-      "w1": -2.13,
-      "ytd": 57.0,
-      "as_of": "2026-12-29",
+      "cap": 518554000.0,
+      "price": 60.2,
+      "d1": 0.67,
+      "w1": 2.73,
+      "ytd": 58.05,
+      "as_of": "2026-12-30",
       "size_basis": "TWSE daily traded value (TWD)",
       "source": "TWSE daily close; Yahoo Finance historical returns",
       "realtime": false
@@ -457,12 +457,12 @@
       "sector": "航運/傳產",
       "ticker": "2002",
       "name": "中鋼",
-      "cap": 169792978.0,
-      "price": 17.3,
-      "d1": 0.87,
-      "w1": -1.42,
-      "ytd": -7.0,
-      "as_of": "2026-12-29",
+      "cap": 171686488.0,
+      "price": 17.4,
+      "d1": 0.58,
+      "w1": 0.0,
+      "ytd": -6.47,
+      "as_of": "2026-12-30",
       "size_basis": "TWSE daily traded value (TWD)",
       "source": "TWSE daily close; Yahoo Finance historical returns",
       "realtime": false
@@ -471,12 +471,12 @@
       "sector": "電信/內需",
       "ticker": "2412",
       "name": "中華電",
-      "cap": 2149546458.0,
-      "price": 172.0,
-      "d1": 1.78,
-      "w1": -0.29,
-      "ytd": 35.35,
-      "as_of": "2026-12-29",
+      "cap": 2531023252.0,
+      "price": 175.0,
+      "d1": 1.74,
+      "w1": 1.45,
+      "ytd": 37.71,
+      "as_of": "2026-12-30",
       "size_basis": "TWSE daily traded value (TWD)",
       "source": "TWSE daily close; Yahoo Finance historical returns",
       "realtime": false
@@ -485,12 +485,12 @@
       "sector": "電信/內需",
       "ticker": "1216",
       "name": "統一",
-      "cap": 445869586.0,
-      "price": 76.9,
-      "d1": 0.0,
-      "w1": -0.65,
-      "ytd": 3.32,
-      "as_of": "2026-12-29",
+      "cap": 511340637.0,
+      "price": 78.0,
+      "d1": 1.43,
+      "w1": 1.04,
+      "ytd": 4.8,
+      "as_of": "2026-12-30",
       "size_basis": "TWSE daily traded value (TWD)",
       "source": "TWSE daily close; Yahoo Finance historical returns",
       "realtime": false
@@ -499,12 +499,12 @@
       "sector": "電信/內需",
       "ticker": "3045",
       "name": "台灣大",
-      "cap": 1139678080.0,
-      "price": 126.0,
-      "d1": 1.61,
-      "w1": -1.18,
-      "ytd": 21.78,
-      "as_of": "2026-12-29",
+      "cap": 906555249.0,
+      "price": 129.0,
+      "d1": 2.38,
+      "w1": 1.98,
+      "ytd": 24.68,
+      "as_of": "2026-12-30",
       "size_basis": "TWSE daily traded value (TWD)",
       "source": "TWSE daily close; Yahoo Finance historical returns",
       "realtime": false
@@ -515,12 +515,12 @@
       "sector": "TECHNOLOGY",
       "ticker": "NVDA",
       "name": "Nvidia Corp",
-      "cap": 15693597378.05,
-      "price": 135.92,
-      "d1": -2.99,
-      "w1": 0.73,
-      "ytd": -27.74,
-      "as_of": "2026-12-30",
+      "cap": 19066785367.06,
+      "price": 140.11,
+      "d1": -1.23,
+      "w1": -0.94,
+      "ytd": -25.52,
+      "as_of": "2026-12-29",
       "size_basis": "Yahoo Finance daily traded value (USD)",
       "source": "Yahoo Finance adjusted daily history"
     },
@@ -528,12 +528,12 @@
       "sector": "TECHNOLOGY",
       "ticker": "AAPL",
       "name": "Apple Inc",
-      "cap": 4593223910.56,
-      "price": 338.67,
-      "d1": -1.38,
-      "w1": -0.84,
-      "ytd": 25.4,
-      "as_of": "2026-12-30",
+      "cap": 7106147773.7,
+      "price": 343.4,
+      "d1": -0.1,
+      "w1": 0.41,
+      "ytd": 27.15,
+      "as_of": "2026-12-29",
       "size_basis": "Yahoo Finance daily traded value (USD)",
       "source": "Yahoo Finance adjusted daily history"
     },
@@ -541,12 +541,12 @@
       "sector": "TECHNOLOGY",
       "ticker": "MSFT",
       "name": "Microsoft Corp",
-      "cap": 3704319634.14,
-      "price": 459.43,
-      "d1": -0.52,
-      "w1": 0.11,
-      "ytd": -2.05,
-      "as_of": "2026-12-30",
+      "cap": 5427774556.96,
+      "price": 461.84,
+      "d1": -0.41,
+      "w1": 0.67,
+      "ytd": -1.54,
+      "as_of": "2026-12-29",
       "size_basis": "Yahoo Finance daily traded value (USD)",
       "source": "Yahoo Finance adjusted daily history"
     },
@@ -554,12 +554,12 @@
       "sector": "TECHNOLOGY",
       "ticker": "AVGO",
       "name": "Broadcom Inc",
-      "cap": 3686762342.08,
-      "price": 392.36,
-      "d1": -1.41,
-      "w1": 0.88,
-      "ytd": 13.7,
-      "as_of": "2026-12-30",
+      "cap": 5284458181.88,
+      "price": 397.98,
+      "d1": -1.52,
+      "w1": -0.45,
+      "ytd": 15.33,
+      "as_of": "2026-12-29",
       "size_basis": "Yahoo Finance daily traded value (USD)",
       "source": "Yahoo Finance adjusted daily history"
     },
@@ -567,12 +567,12 @@
       "sector": "TECHNOLOGY",
       "ticker": "MU",
       "name": "Micron Tech",
-      "cap": 14132250208.6,
-      "price": 696.53,
-      "d1": -2.22,
-      "w1": -9.98,
-      "ytd": 121.03,
-      "as_of": "2026-12-30",
+      "cap": 20546666520.81,
+      "price": 712.35,
+      "d1": -4.54,
+      "w1": -10.94,
+      "ytd": 126.05,
+      "as_of": "2026-12-29",
       "size_basis": "Yahoo Finance daily traded value (USD)",
       "source": "Yahoo Finance adjusted daily history"
     },
@@ -580,12 +580,12 @@
       "sector": "TECHNOLOGY",
       "ticker": "AMD",
       "name": "Advanced Micro Devices",
-      "cap": 4411129484.61,
-      "price": 471.67,
-      "d1": -1.11,
-      "w1": -0.83,
-      "ytd": 111.07,
-      "as_of": "2026-12-30",
+      "cap": 5203715413.18,
+      "price": 476.95,
+      "d1": -1.48,
+      "w1": -5.54,
+      "ytd": 113.43,
+      "as_of": "2026-12-29",
       "size_basis": "Yahoo Finance daily traded value (USD)",
       "source": "Yahoo Finance adjusted daily history"
     },
@@ -593,12 +593,12 @@
       "sector": "TECHNOLOGY",
       "ticker": "INTC",
       "name": "Intel Corp",
-      "cap": 2124742956.33,
-      "price": 56.49,
-      "d1": -1.75,
-      "w1": -0.66,
-      "ytd": 43.46,
-      "as_of": "2026-12-30",
+      "cap": 3398232750.0,
+      "price": 57.5,
+      "d1": -1.61,
+      "w1": -2.87,
+      "ytd": 46.01,
+      "as_of": "2026-12-29",
       "size_basis": "Yahoo Finance daily traded value (USD)",
       "source": "Yahoo Finance adjusted daily history"
     },
@@ -606,12 +606,12 @@
       "sector": "TECHNOLOGY",
       "ticker": "QCOM",
       "name": "Qualcomm Inc",
-      "cap": 400664192.75,
-      "price": 160.1,
-      "d1": -1.82,
-      "w1": -1.04,
-      "ytd": -5.47,
-      "as_of": "2026-12-30",
+      "cap": 668888935.51,
+      "price": 163.08,
+      "d1": -0.81,
+      "w1": -1.25,
+      "ytd": -3.72,
+      "as_of": "2026-12-29",
       "size_basis": "Yahoo Finance daily traded value (USD)",
       "source": "Yahoo Finance adjusted daily history"
     },
@@ -619,12 +619,12 @@
       "sector": "TECHNOLOGY",
       "ticker": "CRM",
       "name": "Salesforce Inc",
-      "cap": 705227374.57,
-      "price": 153.13,
-      "d1": -2.02,
-      "w1": -1.01,
-      "ytd": -39.04,
-      "as_of": "2026-12-30",
+      "cap": 933738935.89,
+      "price": 156.29,
+      "d1": 0.17,
+      "w1": 0.61,
+      "ytd": -37.78,
+      "as_of": "2026-12-29",
       "size_basis": "Yahoo Finance daily traded value (USD)",
       "source": "Yahoo Finance adjusted daily history"
     },
@@ -632,12 +632,12 @@
       "sector": "TECHNOLOGY",
       "ticker": "ORCL",
       "name": "Oracle Corp",
-      "cap": 1529823744.26,
-      "price": 112.76,
-      "d1": -2.17,
-      "w1": -4.49,
-      "ytd": -41.61,
-      "as_of": "2026-12-30",
+      "cap": 2435432319.14,
+      "price": 115.26,
+      "d1": -2.08,
+      "w1": -4.73,
+      "ytd": -40.32,
+      "as_of": "2026-12-29",
       "size_basis": "Yahoo Finance daily traded value (USD)",
       "source": "Yahoo Finance adjusted daily history"
     },
@@ -645,12 +645,12 @@
       "sector": "TECHNOLOGY",
       "ticker": "PLTR",
       "name": "Palantir Tech",
-      "cap": 3110384958.1,
-      "price": 210.57,
-      "d1": 0.98,
-      "w1": 2.34,
-      "ytd": 25.44,
-      "as_of": "2026-12-30",
+      "cap": 2380057141.07,
+      "price": 208.53,
+      "d1": 0.83,
+      "w1": 0.72,
+      "ytd": 24.23,
+      "as_of": "2026-12-29",
       "size_basis": "Yahoo Finance daily traded value (USD)",
       "source": "Yahoo Finance adjusted daily history"
     },
@@ -658,12 +658,12 @@
       "sector": "TECHNOLOGY",
       "ticker": "PANW",
       "name": "Palo Alto Networks",
-      "cap": 3066285302.92,
-      "price": 520.19,
-      "d1": 2.46,
-      "w1": 5.54,
-      "ytd": 190.01,
-      "as_of": "2026-12-30",
+      "cap": 2688629030.75,
+      "price": 507.71,
+      "d1": 1.52,
+      "w1": 2.93,
+      "ytd": 183.05,
+      "as_of": "2026-12-29",
       "size_basis": "Yahoo Finance daily traded value (USD)",
       "source": "Yahoo Finance adjusted daily history"
     },
@@ -671,12 +671,12 @@
       "sector": "TECHNOLOGY",
       "ticker": "CRWD",
       "name": "CrowdStrike",
-      "cap": 2318204495.35,
-      "price": 271.3,
-      "d1": 3.1,
-      "w1": 7.04,
-      "ytd": 139.25,
-      "as_of": "2026-12-30",
+      "cap": 1655956059.73,
+      "price": 263.13,
+      "d1": 1.48,
+      "w1": 2.74,
+      "ytd": 132.05,
+      "as_of": "2026-12-29",
       "size_basis": "Yahoo Finance daily traded value (USD)",
       "source": "Yahoo Finance adjusted daily history"
     },
@@ -684,12 +684,12 @@
       "sector": "TECHNOLOGY",
       "ticker": "AMAT",
       "name": "Applied Materials",
-      "cap": 851845700.66,
-      "price": 289.17,
-      "d1": -2.98,
-      "w1": -3.59,
-      "ytd": 8.1,
-      "as_of": "2026-12-30",
+      "cap": 1396466460.04,
+      "price": 298.04,
+      "d1": -1.96,
+      "w1": -6.2,
+      "ytd": 11.41,
+      "as_of": "2026-12-29",
       "size_basis": "Yahoo Finance daily traded value (USD)",
       "source": "Yahoo Finance adjusted daily history"
     },
@@ -697,12 +697,12 @@
       "sector": "COMMUNICATION SERVICES",
       "ticker": "GOOGL",
       "name": "Alphabet Inc",
-      "cap": 3797331523.72,
-      "price": 280.8,
-      "d1": -1.66,
-      "w1": -3.15,
-      "ytd": -10.66,
-      "as_of": "2026-12-30",
+      "cap": 6570733659.11,
+      "price": 285.55,
+      "d1": -1.59,
+      "w1": -1.59,
+      "ytd": -9.15,
+      "as_of": "2026-12-29",
       "size_basis": "Yahoo Finance daily traded value (USD)",
       "source": "Yahoo Finance adjusted daily history"
     },
@@ -710,12 +710,12 @@
       "sector": "COMMUNICATION SERVICES",
       "ticker": "META",
       "name": "Meta Platforms",
-      "cap": 4820597826.4,
-      "price": 700.35,
-      "d1": -3.01,
-      "w1": -4.33,
-      "ytd": 8.04,
-      "as_of": "2026-12-30",
+      "cap": 5569903622.5,
+      "price": 722.07,
+      "d1": -0.97,
+      "w1": -0.06,
+      "ytd": 11.39,
+      "as_of": "2026-12-29",
       "size_basis": "Yahoo Finance daily traded value (USD)",
       "source": "Yahoo Finance adjusted daily history"
     },
@@ -723,12 +723,12 @@
       "sector": "COMMUNICATION SERVICES",
       "ticker": "NFLX",
       "name": "Netflix Inc",
-      "cap": 1060885870.05,
-      "price": 62.24,
-      "d1": -1.25,
-      "w1": -1.52,
-      "ytd": -31.6,
-      "as_of": "2026-12-30",
+      "cap": 2111208718.11,
+      "price": 63.03,
+      "d1": -2.43,
+      "w1": -0.06,
+      "ytd": -30.73,
+      "as_of": "2026-12-29",
       "size_basis": "Yahoo Finance daily traded value (USD)",
       "source": "Yahoo Finance adjusted daily history"
     },
@@ -736,12 +736,12 @@
       "sector": "COMMUNICATION SERVICES",
       "ticker": "DIS",
       "name": "Walt Disney Co",
-      "cap": 534862813.21,
-      "price": 134.68,
-      "d1": -0.6,
-      "w1": 1.92,
-      "ytd": 22.28,
-      "as_of": "2026-12-30",
+      "cap": 690602850.0,
+      "price": 135.5,
+      "d1": 0.15,
+      "w1": 3.65,
+      "ytd": 23.02,
+      "as_of": "2026-12-29",
       "size_basis": "Yahoo Finance daily traded value (USD)",
       "source": "Yahoo Finance adjusted daily history"
     },
@@ -749,12 +749,12 @@
       "sector": "FINANCIAL",
       "ticker": "BRK-B",
       "name": "Berkshire Hathaway",
-      "cap": 835435114.13,
-      "price": 591.31,
-      "d1": 0.07,
-      "w1": 1.22,
-      "ytd": 19.01,
-      "as_of": "2026-12-30",
+      "cap": 1367178155.3,
+      "price": 590.88,
+      "d1": 0.29,
+      "w1": 2.27,
+      "ytd": 18.93,
+      "as_of": "2026-12-29",
       "size_basis": "Yahoo Finance daily traded value (USD)",
       "source": "Yahoo Finance adjusted daily history"
     },
@@ -762,12 +762,12 @@
       "sector": "FINANCIAL",
       "ticker": "JPM",
       "name": "JPMorgan Chase",
-      "cap": 611246819.83,
-      "price": 307.95,
-      "d1": -1.04,
-      "w1": 0.14,
-      "ytd": -3.57,
-      "as_of": "2026-12-30",
+      "cap": 1625158668.75,
+      "price": 311.19,
+      "d1": -0.07,
+      "w1": 1.72,
+      "ytd": -2.55,
+      "as_of": "2026-12-29",
       "size_basis": "Yahoo Finance daily traded value (USD)",
       "source": "Yahoo Finance adjusted daily history"
     },
@@ -775,12 +775,12 @@
       "sector": "FINANCIAL",
       "ticker": "V",
       "name": "Visa Inc",
-      "cap": 772874891.62,
-      "price": 442.88,
-      "d1": -0.9,
-      "w1": 0.95,
-      "ytd": 28.83,
-      "as_of": "2026-12-30",
+      "cap": 1818663603.61,
+      "price": 446.89,
+      "d1": -0.04,
+      "w1": 3.28,
+      "ytd": 29.99,
+      "as_of": "2026-12-29",
       "size_basis": "Yahoo Finance daily traded value (USD)",
       "source": "Yahoo Finance adjusted daily history"
     },
@@ -788,12 +788,12 @@
       "sector": "FINANCIAL",
       "ticker": "MA",
       "name": "Mastercard Inc",
-      "cap": 551040406.95,
-      "price": 676.28,
-      "d1": -1.01,
-      "w1": 0.96,
-      "ytd": 20.87,
-      "as_of": "2026-12-30",
+      "cap": 1665592822.14,
+      "price": 683.18,
+      "d1": 0.17,
+      "w1": 3.67,
+      "ytd": 22.1,
+      "as_of": "2026-12-29",
       "size_basis": "Yahoo Finance daily traded value (USD)",
       "source": "Yahoo Finance adjusted daily history"
     },
@@ -801,12 +801,12 @@
       "sector": "FINANCIAL",
       "ticker": "BAC",
       "name": "Bank of America",
-      "cap": 449641782.17,
-      "price": 46.69,
-      "d1": -1.07,
-      "w1": 0.33,
-      "ytd": -14.65,
-      "as_of": "2026-12-30",
+      "cap": 836787212.65,
+      "price": 47.19,
+      "d1": -0.08,
+      "w1": 0.62,
+      "ytd": -13.72,
+      "as_of": "2026-12-29",
       "size_basis": "Yahoo Finance daily traded value (USD)",
       "source": "Yahoo Finance adjusted daily history"
     },
@@ -814,12 +814,12 @@
       "sector": "FINANCIAL",
       "ticker": "GS",
       "name": "Goldman Sachs",
-      "cap": 484173058.9,
-      "price": 801.29,
-      "d1": -1.52,
-      "w1": -1.26,
-      "ytd": -10.55,
-      "as_of": "2026-12-30",
+      "cap": 1038504561.77,
+      "price": 813.62,
+      "d1": -0.46,
+      "w1": -0.86,
+      "ytd": -9.18,
+      "as_of": "2026-12-29",
       "size_basis": "Yahoo Finance daily traded value (USD)",
       "source": "Yahoo Finance adjusted daily history"
     },
@@ -827,12 +827,12 @@
       "sector": "CONSUMER CYCLICAL",
       "ticker": "AMZN",
       "name": "Amazon.com Inc",
-      "cap": 3763766165.61,
-      "price": 270.75,
-      "d1": -1.18,
-      "w1": -0.76,
-      "ytd": 19.54,
-      "as_of": "2026-12-30",
+      "cap": 5145285425.61,
+      "price": 273.99,
+      "d1": -0.02,
+      "w1": 1.62,
+      "ytd": 20.97,
+      "as_of": "2026-12-29",
       "size_basis": "Yahoo Finance daily traded value (USD)",
       "source": "Yahoo Finance adjusted daily history"
     },
@@ -840,12 +840,12 @@
       "sector": "CONSUMER CYCLICAL",
       "ticker": "TSLA",
       "name": "Tesla Inc",
-      "cap": 5298615892.11,
-      "price": 384.1,
-      "d1": -0.04,
-      "w1": -2.06,
-      "ytd": -12.32,
-      "as_of": "2026-12-30",
+      "cap": 6033490022.66,
+      "price": 384.24,
+      "d1": -0.41,
+      "w1": -1.86,
+      "ytd": -12.29,
+      "as_of": "2026-12-29",
       "size_basis": "Yahoo Finance daily traded value (USD)",
       "source": "Yahoo Finance adjusted daily history"
     },
@@ -853,12 +853,12 @@
       "sector": "CONSUMER CYCLICAL",
       "ticker": "HD",
       "name": "Home Depot",
-      "cap": 448942912.77,
-      "price": 324.9,
-      "d1": -1.65,
-      "w1": -1.68,
-      "ytd": -3.38,
-      "as_of": "2026-12-30",
+      "cap": 985232584.31,
+      "price": 330.36,
+      "d1": -0.36,
+      "w1": 0.85,
+      "ytd": -1.75,
+      "as_of": "2026-12-29",
       "size_basis": "Yahoo Finance daily traded value (USD)",
       "source": "Yahoo Finance adjusted daily history"
     },
@@ -866,12 +866,12 @@
       "sector": "HEALTHCARE",
       "ticker": "LLY",
       "name": "Eli Lilly & Co",
-      "cap": 947016962.24,
-      "price": 1339.28,
-      "d1": -0.82,
-      "w1": 1.33,
-      "ytd": 24.72,
-      "as_of": "2026-12-30",
+      "cap": 1941050607.06,
+      "price": 1350.39,
+      "d1": 0.31,
+      "w1": 2.73,
+      "ytd": 25.75,
+      "as_of": "2026-12-29",
       "size_basis": "Yahoo Finance daily traded value (USD)",
       "source": "Yahoo Finance adjusted daily history"
     },
@@ -879,12 +879,12 @@
       "sector": "HEALTHCARE",
       "ticker": "JNJ",
       "name": "Johnson & Johnson",
-      "cap": 382259674.48,
-      "price": 258.09,
-      "d1": -0.66,
-      "w1": 1.44,
-      "ytd": 27.1,
-      "as_of": "2026-12-30",
+      "cap": 1154421245.76,
+      "price": 259.8,
+      "d1": 0.26,
+      "w1": 2.11,
+      "ytd": 27.95,
+      "as_of": "2026-12-29",
       "size_basis": "Yahoo Finance daily traded value (USD)",
       "source": "Yahoo Finance adjusted daily history"
     },
@@ -892,12 +892,12 @@
       "sector": "HEALTHCARE",
       "ticker": "UNH",
       "name": "UnitedHealth Group",
-      "cap": 506207577.37,
-      "price": 349.89,
-      "d1": -1.12,
-      "w1": 1.68,
-      "ytd": 6.75,
-      "as_of": "2026-12-30",
+      "cap": 1212820895.92,
+      "price": 353.85,
+      "d1": -0.38,
+      "w1": 1.47,
+      "ytd": 7.96,
+      "as_of": "2026-12-29",
       "size_basis": "Yahoo Finance daily traded value (USD)",
       "source": "Yahoo Finance adjusted daily history"
     },
@@ -905,12 +905,12 @@
       "sector": "CONSUMER DEFENSIVE",
       "ticker": "WMT",
       "name": "Walmart Inc",
-      "cap": 613019745.26,
-      "price": 123.37,
-      "d1": -1.0,
-      "w1": 0.35,
-      "ytd": 10.33,
-      "as_of": "2026-12-30",
+      "cap": 1493463318.32,
+      "price": 124.61,
+      "d1": 0.23,
+      "w1": 2.42,
+      "ytd": 11.43,
+      "as_of": "2026-12-29",
       "size_basis": "Yahoo Finance daily traded value (USD)",
       "source": "Yahoo Finance adjusted daily history"
     },
@@ -918,12 +918,12 @@
       "sector": "CONSUMER DEFENSIVE",
       "ticker": "COST",
       "name": "Costco Wholesale",
-      "cap": 674826699.67,
-      "price": 1051.53,
-      "d1": -0.5,
-      "w1": 0.37,
-      "ytd": 27.26,
-      "as_of": "2026-12-30",
+      "cap": 1229304604.88,
+      "price": 1056.83,
+      "d1": 0.36,
+      "w1": 2.55,
+      "ytd": 27.9,
+      "as_of": "2026-12-29",
       "size_basis": "Yahoo Finance daily traded value (USD)",
       "source": "Yahoo Finance adjusted daily history"
     },
@@ -931,12 +931,12 @@
       "sector": "CONSUMER DEFENSIVE",
       "ticker": "KO",
       "name": "Coca-Cola Co",
-      "cap": 434049899.8,
-      "price": 94.11,
-      "d1": -0.62,
-      "w1": 0.9,
-      "ytd": 39.58,
-      "as_of": "2026-12-30",
+      "cap": 1279652648.76,
+      "price": 94.7,
+      "d1": -0.17,
+      "w1": 2.07,
+      "ytd": 40.45,
+      "as_of": "2026-12-29",
       "size_basis": "Yahoo Finance daily traded value (USD)",
       "source": "Yahoo Finance adjusted daily history"
     },
@@ -944,12 +944,12 @@
       "sector": "INDUSTRIALS",
       "ticker": "GE",
       "name": "GE Aerospace",
-      "cap": 707797011.74,
-      "price": 350.15,
-      "d1": -1.22,
-      "w1": 0.78,
-      "ytd": 9.77,
-      "as_of": "2026-12-30",
+      "cap": 1102330809.8,
+      "price": 354.47,
+      "d1": -1.33,
+      "w1": 1.64,
+      "ytd": 11.13,
+      "as_of": "2026-12-29",
       "size_basis": "Yahoo Finance daily traded value (USD)",
       "source": "Yahoo Finance adjusted daily history"
     },
@@ -957,12 +957,12 @@
       "sector": "INDUSTRIALS",
       "ticker": "CAT",
       "name": "Caterpillar Inc",
-      "cap": 474378526.14,
-      "price": 572.47,
-      "d1": -1.97,
-      "w1": -0.32,
-      "ytd": -3.52,
-      "as_of": "2026-12-30",
+      "cap": 784370400.0,
+      "price": 584.0,
+      "d1": -0.39,
+      "w1": 0.44,
+      "ytd": -1.58,
+      "as_of": "2026-12-29",
       "size_basis": "Yahoo Finance daily traded value (USD)",
       "source": "Yahoo Finance adjusted daily history"
     },
@@ -970,12 +970,12 @@
       "sector": "ENERGY",
       "ticker": "XOM",
       "name": "Exxon Mobil",
-      "cap": 706456523.06,
-      "price": 161.71,
-      "d1": -0.69,
-      "w1": 1.92,
-      "ytd": 35.34,
-      "as_of": "2026-12-30",
+      "cap": 1620502223.56,
+      "price": 162.84,
+      "d1": 0.89,
+      "w1": 4.45,
+      "ytd": 36.29,
+      "as_of": "2026-12-29",
       "size_basis": "Yahoo Finance daily traded value (USD)",
       "source": "Yahoo Finance adjusted daily history"
     },
@@ -983,12 +983,12 @@
       "sector": "ENERGY",
       "ticker": "CVX",
       "name": "Chevron Corp",
-      "cap": 550946410.63,
-      "price": 213.22,
-      "d1": -0.89,
-      "w1": 2.37,
-      "ytd": 41.75,
-      "as_of": "2026-12-30",
+      "cap": 1228456866.88,
+      "price": 215.13,
+      "d1": 0.9,
+      "w1": 5.31,
+      "ytd": 43.02,
+      "as_of": "2026-12-29",
       "size_basis": "Yahoo Finance daily traded value (USD)",
       "source": "Yahoo Finance adjusted daily history"
     }
@@ -998,31 +998,31 @@
     "tw_m2": 6.1,
     "tw_spread": -1.41,
     "sp500": {
-      "price": 7310.0,
-      "d1": -1.13,
+      "price": 7331.44,
+      "d1": -0.84,
       "as_of": "2026-12-30",
       "source": "Yahoo Finance daily close (may be delayed)",
       "realtime": false,
       "validation": {
         "status": "valid",
-        "age_days": 0
+        "age_days": 1
       }
     },
     "nasdaq": {
-      "price": 24627.65,
-      "d1": -1.24,
+      "price": 24729.82,
+      "d1": -0.83,
       "as_of": "2026-12-30",
       "source": "Yahoo Finance daily close (may be delayed)",
       "realtime": false,
       "validation": {
         "status": "valid",
-        "age_days": 0
+        "age_days": 1
       }
     },
     "taiex": {
-      "price": 38774.44,
-      "d1": 2.39,
-      "as_of": "2026-12-29",
+      "price": 39075.91,
+      "d1": 0.78,
+      "as_of": "2026-12-30",
       "source": "TWSE official market index daily report",
       "realtime": false,
       "validation": {
@@ -1038,97 +1038,97 @@
       "realtime": false
     },
     "gold": {
-      "price": 3532.4,
-      "d1": -0.89,
+      "price": 3521.6,
+      "d1": -1.2,
       "as_of": "2026-12-30",
       "source": "Yahoo Finance daily close (may be delayed)",
       "realtime": false,
       "validation": {
         "status": "valid",
-        "age_days": 0
+        "age_days": 1
       }
     },
     "wti": {
-      "price": 76.35,
-      "d1": -3.27,
+      "price": 77.74,
+      "d1": -1.51,
       "as_of": "2026-12-30",
       "source": "Yahoo Finance daily close (may be delayed)",
       "realtime": false,
       "validation": {
         "status": "valid",
-        "age_days": 0
+        "age_days": 1
       }
     },
     "copper": {
-      "price": 5.48,
-      "d1": 1.84,
+      "price": 5.49,
+      "d1": 2.05,
       "as_of": "2026-12-30",
       "source": "Yahoo Finance daily close (may be delayed)",
       "realtime": false
     },
     "vix": {
-      "price": 17.31,
-      "d1": 11.32,
+      "price": 16.82,
+      "d1": 8.17,
       "as_of": "2026-12-30",
       "source": "Yahoo Finance daily close (may be delayed)",
       "realtime": false,
       "validation": {
         "status": "valid",
-        "age_days": 0
+        "age_days": 1
       }
     },
     "vix9d": {
-      "price": 15.47,
-      "d1": 18.27,
+      "price": 14.8,
+      "d1": 13.15,
       "as_of": "2026-12-30",
       "source": "Yahoo Finance daily close (may be delayed)",
       "realtime": false
     },
     "vix3m": {
-      "price": 19.41,
-      "d1": 5.2,
+      "price": 19.12,
+      "d1": 3.63,
       "as_of": "2026-12-30",
       "source": "Yahoo Finance daily close (may be delayed)",
       "realtime": false
     },
     "vix6m": {
-      "price": 21.6,
-      "d1": 3.05,
+      "price": 21.38,
+      "d1": 2.0,
       "as_of": "2026-12-30",
       "source": "Yahoo Finance daily close (may be delayed)",
       "realtime": false
     },
     "skew": {
-      "price": 149.95,
-      "d1": -2.46,
-      "as_of": "2026-12-29",
+      "price": 149.14,
+      "d1": -0.54,
+      "as_of": "2026-12-30",
       "source": "Yahoo Finance daily close (may be delayed)",
       "realtime": false
     },
     "move": {
-      "price": 89.72,
-      "d1": 0.65,
+      "price": 88.64,
+      "d1": -0.56,
       "as_of": "2026-12-30",
       "source": "Yahoo Finance daily close (may be delayed)",
       "realtime": false
     },
     "vxn": {
-      "price": 23.56,
-      "d1": 8.52,
+      "price": 23.05,
+      "d1": 6.17,
       "as_of": "2026-12-30",
       "source": "Yahoo Finance daily close (may be delayed)",
       "realtime": false
     },
     "ovx": {
-      "price": 39.4,
-      "d1": 2.39,
+      "price": 39.85,
+      "d1": 3.56,
       "as_of": "2026-12-30",
       "source": "Yahoo Finance daily close (may be delayed)",
       "realtime": false
     },
     "gvz": {
-      "price": 27.4,
-      "d1": 1.48,
+      "price": 27.18,
+      "d1": 0.67,
       "as_of": "2026-12-30",
       "source": "Yahoo Finance daily close (may be delayed)",
       "realtime": false
@@ -1155,16 +1155,16 @@
       "realtime": false
     },
     "dxy": {
-      "price": 106.96,
+      "price": 106.97,
       "d1": 0.15,
       "as_of": "2026-12-30",
       "source": "Yahoo Finance daily close (may be delayed)",
       "realtime": false
     },
     "usdtwd": {
-      "price": 33.05,
-      "d1": -0.04,
-      "as_of": "2026-12-30",
+      "price": 33.09,
+      "d1": 0.25,
+      "as_of": "2026-12-31",
       "source": "Yahoo Finance daily close (may be delayed)",
       "realtime": false
     },
@@ -1173,10 +1173,10 @@
     "ndc_score": 39,
     "tw_export_orders_yoy": 79.42,
     "tw_export_orders_amount": 1309.76,
-    "erp": -0.53,
+    "erp": -0.54,
     "fed_net_liquidity": 5.857,
     "sahm_rule": -0.03,
-    "spread_10y2y": 0.22,
+    "spread_10y2y": 0.23,
     "spread_10y3m": 0.6,
     "fed_funds_rate": 4.14,
     "fed_target_upper": 4.25,
@@ -1190,9 +1190,9 @@
     "buffett_rating": "顯著高估 (泡沫警戒)",
     "us_total_market_cap": 73.77,
     "us_nominal_gdp": 33.07,
-    "tips_10y_real": 2.87,
-    "breakeven_10y": 2.18,
-    "nominal_10y": 5.04,
+    "tips_10y_real": 2.89,
+    "breakeven_10y": 2.16,
+    "nominal_10y": 5.07,
     "real_rate_rating": "限制性緊縮 (估值重力)",
     "global_cb_total": 20.49,
     "global_cb_fed": 6.76,
@@ -1788,7 +1788,6 @@
       "name": "美國 10 年期公債殖利率 [FRED]",
       "unit": "%",
       "labels": [
-        "2026-11-23",
         "2026-11-24",
         "2026-11-25",
         "2026-11-27",
@@ -1811,10 +1810,10 @@
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "data": [
-        4.92,
         4.91,
         4.85,
         4.94,
@@ -1837,73 +1836,15 @@
         5.02,
         5.03,
         5.04,
-        5.04
+        5.04,
+        5.07
       ],
       "source": "Federal Reserve Bank of St. Louis (FRED)",
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
-      "as_of": "2026-12-28"
+      "as_of": "2026-12-29"
     },
     "us_2y": {
       "name": "美國 2 年期公債殖利率 [FRED]",
-      "unit": "%",
-      "labels": [
-        "2026-11-23",
-        "2026-11-24",
-        "2026-11-25",
-        "2026-11-27",
-        "2026-11-30",
-        "2026-12-01",
-        "2026-12-02",
-        "2026-12-03",
-        "2026-12-04",
-        "2026-12-07",
-        "2026-12-08",
-        "2026-12-09",
-        "2026-12-10",
-        "2026-12-11",
-        "2026-12-14",
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-21",
-        "2026-12-22",
-        "2026-12-23",
-        "2026-12-24",
-        "2026-12-28"
-      ],
-      "data": [
-        4.63,
-        4.63,
-        4.61,
-        4.69,
-        4.74,
-        4.84,
-        4.86,
-        4.86,
-        4.79,
-        4.79,
-        4.83,
-        4.78,
-        4.78,
-        4.74,
-        4.72,
-        4.67,
-        4.71,
-        4.81,
-        4.81,
-        4.86,
-        4.85,
-        4.86,
-        4.85,
-        4.85
-      ],
-      "source": "Federal Reserve Bank of St. Louis (FRED)",
-      "source_url": "https://fred.stlouisfed.org/series/DGS2",
-      "as_of": "2026-12-28"
-    },
-    "us_10y2y": {
-      "name": "美債 10Y－2Y 利差 [FRED]",
       "unit": "%",
       "labels": [
         "2026-11-24",
@@ -1932,7 +1873,65 @@
         "2026-12-29"
       ],
       "data": [
-        0.28,
+        4.63,
+        4.61,
+        4.69,
+        4.74,
+        4.84,
+        4.86,
+        4.86,
+        4.79,
+        4.79,
+        4.83,
+        4.78,
+        4.78,
+        4.74,
+        4.72,
+        4.67,
+        4.71,
+        4.81,
+        4.81,
+        4.86,
+        4.85,
+        4.86,
+        4.85,
+        4.85,
+        4.85
+      ],
+      "source": "Federal Reserve Bank of St. Louis (FRED)",
+      "source_url": "https://fred.stlouisfed.org/series/DGS2",
+      "as_of": "2026-12-29"
+    },
+    "us_10y2y": {
+      "name": "美債 10Y－2Y 利差 [FRED]",
+      "unit": "%",
+      "labels": [
+        "2026-11-25",
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30"
+      ],
+      "data": [
         0.24,
         0.25,
         0.19,
@@ -1955,11 +1954,12 @@
         0.17,
         0.19,
         0.19,
-        0.22
+        0.22,
+        0.23
       ],
       "source": "Federal Reserve Bank of St. Louis (FRED)",
       "source_url": "https://fred.stlouisfed.org/series/T10Y2Y",
-      "as_of": "2026-12-29"
+      "as_of": "2026-12-30"
     },
     "wb_us_gdp_growth": {
       "name": "美國 實質 GDP 成長率 [World Bank]",
@@ -2384,7 +2384,7 @@
         7651.54,
         7580.07,
         7344.73,
-        7310.0
+        7331.44
       ],
       "source": "Yahoo Finance monthly history",
       "as_of": "2026-12"
@@ -2442,7 +2442,7 @@
         26861.06,
         25437.0,
         24479.21,
-        24627.65
+        24729.82
       ],
       "source": "Yahoo Finance monthly history",
       "as_of": "2026-12"
@@ -2500,7 +2500,7 @@
         47940.13,
         45211.83,
         41119.55,
-        39075.91
+        38792.74
       ],
       "source": "Yahoo Finance monthly history",
       "as_of": "2026-12"
@@ -2550,7 +2550,7 @@
         4481.5,
         4186.7,
         3898.9,
-        3532.4
+        3521.6
       ],
       "source": "Yahoo Finance monthly history",
       "as_of": "2026-12"
@@ -2600,7 +2600,7 @@
         85.76,
         90.42,
         104.12,
-        76.35
+        77.74
       ],
       "source": "Yahoo Finance monthly history",
       "as_of": "2026-12"
@@ -2774,7 +2774,7 @@
         31.85,
         32.61,
         32.99,
-        33.05
+        33.13
       ],
       "source": "Yahoo Finance monthly history",
       "as_of": "2026-12"
@@ -2783,7 +2783,6 @@
       "name": "台灣 景氣對策信號綜合分數 (9-45) [國發會官方]",
       "unit": "分",
       "labels": [
-        "2025-11",
         "2025-12",
         "2026-01",
         "2026-02",
@@ -2798,7 +2797,6 @@
         "2026-11"
       ],
       "data": [
-        37,
         38,
         39,
         41,
@@ -3246,7 +3244,7 @@
         2.93,
         2.6,
         2.78,
-        2.87
+        2.89
       ]
     },
     "breakevenInflation": {
@@ -3302,7 +3300,7 @@
         2.36,
         2.34,
         2.15,
-        2.18
+        2.16
       ]
     },
     "globalCbAssets": {
@@ -3524,7 +3522,7 @@
         -0.58,
         -0.58,
         -0.58,
-        -0.53
+        -0.54
       ]
     }
   },
@@ -3534,11 +3532,11 @@
     "EUR": 0.94366,
     "GBP": 0.78747,
     "JPY": 162.53,
-    "TWD": 33.05
+    "TWD": 33.11
   },
   "crypto": {
-    "btc_price": 48386,
-    "stablecoin_market_cap_b": 238.2
+    "btc_price": 50795,
+    "stablecoin_market_cap_b": 238.4
   },
   "macro_indicators": {
     "us_cpi_yoy": {
@@ -3554,7 +3552,7 @@
       "evidence": "official_observation",
       "validation": {
         "status": "valid",
-        "age_days": 59,
+        "age_days": 60,
         "freshness_limit_days": 150,
         "expected_range": [
           -10,
@@ -3575,7 +3573,7 @@
       "evidence": "official_observation",
       "validation": {
         "status": "valid",
-        "age_days": 59,
+        "age_days": 60,
         "freshness_limit_days": 150,
         "expected_range": [
           -10,
@@ -3596,7 +3594,7 @@
       "evidence": "official_observation",
       "validation": {
         "status": "valid",
-        "age_days": 59,
+        "age_days": 60,
         "freshness_limit_days": 150,
         "expected_range": [
           0,
@@ -3617,7 +3615,7 @@
       "evidence": "official_observation",
       "validation": {
         "status": "valid",
-        "age_days": 59,
+        "age_days": 60,
         "freshness_limit_days": 150,
         "expected_range": [
           -2,
@@ -3638,7 +3636,7 @@
       "evidence": "official_observation",
       "validation": {
         "status": "valid",
-        "age_days": 59,
+        "age_days": 60,
         "freshness_limit_days": 150,
         "expected_range": [
           -50,
@@ -3659,7 +3657,7 @@
       "evidence": "official_observation",
       "validation": {
         "status": "valid",
-        "age_days": 59,
+        "age_days": 60,
         "freshness_limit_days": 150,
         "expected_range": [
           -30,
@@ -3680,7 +3678,7 @@
       "evidence": "official_observation",
       "validation": {
         "status": "valid",
-        "age_days": 59,
+        "age_days": 60,
         "freshness_limit_days": 150,
         "expected_range": [
           -5000,
@@ -3690,9 +3688,9 @@
     },
     "us_10y": {
       "label": "美國 10 年期公債殖利率",
-      "value": 5.04,
+      "value": 5.07,
       "unit": "%",
-      "period": "2026-12-28",
+      "period": "2026-12-29",
       "frequency": "daily",
       "previous": 5.04,
       "source": "Federal Reserve Bank of St. Louis (FRED)",
@@ -3713,7 +3711,7 @@
       "label": "美國 2 年期公債殖利率",
       "value": 4.85,
       "unit": "%",
-      "period": "2026-12-28",
+      "period": "2026-12-29",
       "frequency": "daily",
       "previous": 4.85,
       "source": "Federal Reserve Bank of St. Louis (FRED)",
@@ -3732,11 +3730,11 @@
     },
     "us_10y2y": {
       "label": "美債 10Y－2Y 利差",
-      "value": 0.22,
+      "value": 0.23,
       "unit": "%",
-      "period": "2026-12-29",
+      "period": "2026-12-30",
       "frequency": "daily",
-      "previous": 0.19,
+      "previous": 0.22,
       "source": "Federal Reserve Bank of St. Louis (FRED)",
       "source_url": "https://fred.stlouisfed.org/series/T10Y2Y",
       "series_id": "T10Y2Y",
@@ -3769,7 +3767,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 728,
+            "age_days": 729,
             "freshness_limit_days": 1200,
             "expected_range": [
               -30,
@@ -3790,7 +3788,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 1094,
+            "age_days": 1095,
             "freshness_limit_days": 1200,
             "expected_range": [
               -20,
@@ -3811,7 +3809,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 728,
+            "age_days": 729,
             "freshness_limit_days": 1200,
             "expected_range": [
               0,
@@ -3837,7 +3835,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 728,
+            "age_days": 729,
             "freshness_limit_days": 1200,
             "expected_range": [
               -30,
@@ -3858,7 +3856,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 728,
+            "age_days": 729,
             "freshness_limit_days": 1200,
             "expected_range": [
               -20,
@@ -3879,7 +3877,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 728,
+            "age_days": 729,
             "freshness_limit_days": 1200,
             "expected_range": [
               0,
@@ -3905,7 +3903,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 728,
+            "age_days": 729,
             "freshness_limit_days": 1200,
             "expected_range": [
               -30,
@@ -3926,7 +3924,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 728,
+            "age_days": 729,
             "freshness_limit_days": 1200,
             "expected_range": [
               -20,
@@ -3947,7 +3945,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 728,
+            "age_days": 729,
             "freshness_limit_days": 1200,
             "expected_range": [
               0,
@@ -3973,7 +3971,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 728,
+            "age_days": 729,
             "freshness_limit_days": 1200,
             "expected_range": [
               -30,
@@ -3994,7 +3992,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 728,
+            "age_days": 729,
             "freshness_limit_days": 1200,
             "expected_range": [
               -20,
@@ -4015,7 +4013,7 @@
           "evidence": "official_international_observation",
           "validation": {
             "status": "valid",
-            "age_days": 728,
+            "age_days": 729,
             "freshness_limit_days": 1200,
             "expected_range": [
               0,
@@ -4035,13 +4033,6 @@
       "desc": "景氣熱絡"
     },
     "history": [
-      {
-        "date": "2025-11",
-        "score": 37,
-        "light": "黃紅燈",
-        "color": "yellow-red",
-        "desc": "轉向熱絡"
-      },
       {
         "date": "2025-12",
         "score": 38,
@@ -4170,12 +4161,12 @@
   },
   "equity_risk_premium": {
     "as_of": "2026-12-30",
-    "sp500_price": 7310.0,
-    "sp500_forward_pe": 22.09,
+    "sp500_price": 7331.44,
+    "sp500_forward_pe": 22.13,
     "pe_basis": "SPY trailingPE (Yahoo Finance)",
-    "earnings_yield": 4.53,
+    "earnings_yield": 4.52,
     "us10y_yield": 5.06,
-    "erp": -0.53,
+    "erp": -0.54,
     "regime": "債券極具性價比 (ERP < 0%)",
     "regime_key": "bonds_preferred",
     "color": "rose",
@@ -4337,24 +4328,24 @@
       },
       {
         "date": "2026-12-30",
-        "erp": -0.53,
+        "erp": -0.54,
         "us10y": 5.06,
-        "ey": 4.53,
-        "pe": 22.09
+        "ey": 4.52,
+        "pe": 22.13
       }
     ],
     "source": "Yahoo Finance (SPY Trailing P/E) & CBOE ^TNX",
     "source_url": "https://finance.yahoo.com/quote/SPY/",
     "_quality_metadata": {
       "model_type": "Earnings_Yield_Spread_Model",
-      "trailing_pe_used": 22.09,
+      "trailing_pe_used": 22.13,
       "benchmark": "SPY Trailing P/E vs 10Y US Treasury Yield",
       "calculation": "Earnings_Yield (1/PE * 100) - US10Y"
     }
   },
   "corporate_bonds": {
     "as_of": "2026-12-29",
-    "updated_at": "2026-12-30T20:16:05Z",
+    "updated_at": "2026-12-31T01:43:44Z",
     "frequency": "daily_business_day",
     "source": "ICE Data Indices, LLC via FRED",
     "source_url": "https://fred.stlouisfed.org/categories/32348",
@@ -5390,7 +5381,7 @@
   },
   "data_quality": {
     "status": "valid",
-    "validated_at": "2026-12-30T20:16:49Z",
+    "validated_at": "2026-12-31T01:44:13Z",
     "errors": [],
     "warnings": [
       "市場價格為來源最新日線，不是券商即時報價",
@@ -5435,87 +5426,87 @@
     ]
   },
   "etf_monitor": {
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "sox": {
       "ticker": "^SOX",
-      "price": 9451.88,
-      "d1": -1.9,
-      "w1": -2.18,
-      "ytd": 28.29,
+      "price": 9491.35,
+      "d1": -1.49,
+      "w1": -1.77,
+      "ytd": 28.83,
       "as_of": "2026-12-30",
       "source": "Yahoo Finance daily close"
     },
     "etfs": [
       {
         "ticker": "SMH",
-        "price": 435.75,
-        "d1": -1.86,
-        "w1": -1.79,
-        "ytd": 17.08,
-        "as_of": "2026-12-30",
-        "source": "Yahoo Finance daily close"
-      },
-      {
-        "ticker": "SOXQ",
-        "price": 74.4,
-        "d1": -1.92,
-        "w1": -2.18,
-        "ytd": 28.8,
-        "as_of": "2026-12-30",
-        "source": "Yahoo Finance daily close"
-      },
-      {
-        "ticker": "SOXX",
-        "price": 137.27,
-        "d1": -1.93,
-        "w1": -2.37,
-        "ytd": 31.71,
-        "as_of": "2026-12-30",
-        "source": "Yahoo Finance daily close"
-      },
-      {
-        "ticker": "SPY",
-        "price": 727.97,
-        "d1": -1.13,
-        "w1": -0.1,
-        "ytd": 7.74,
-        "as_of": "2026-12-30",
-        "source": "Yahoo Finance daily close"
-      },
-      {
-        "ticker": "QQQ",
-        "price": 667.16,
-        "d1": -1.12,
-        "w1": -0.3,
-        "ytd": 9.38,
-        "as_of": "2026-12-30",
-        "source": "Yahoo Finance daily close"
-      },
-      {
-        "ticker": "0050.TW",
-        "price": 90.8,
-        "d1": 2.19,
-        "w1": -2.52,
-        "ytd": 38.37,
+        "price": 444.03,
+        "d1": -1.7,
+        "w1": -4.66,
+        "ytd": 19.31,
         "as_of": "2026-12-29",
         "source": "Yahoo Finance daily close"
       },
       {
+        "ticker": "SOXQ",
+        "price": 75.86,
+        "d1": -1.88,
+        "w1": -4.81,
+        "ytd": 31.32,
+        "as_of": "2026-12-29",
+        "source": "Yahoo Finance daily close"
+      },
+      {
+        "ticker": "SOXX",
+        "price": 139.97,
+        "d1": -1.85,
+        "w1": -5.12,
+        "ytd": 34.3,
+        "as_of": "2026-12-29",
+        "source": "Yahoo Finance daily close"
+      },
+      {
+        "ticker": "SPY",
+        "price": 736.27,
+        "d1": -0.31,
+        "w1": 0.65,
+        "ytd": 8.97,
+        "as_of": "2026-12-29",
+        "source": "Yahoo Finance daily close"
+      },
+      {
+        "ticker": "QQQ",
+        "price": 674.72,
+        "d1": -0.58,
+        "w1": -0.48,
+        "ytd": 10.61,
+        "as_of": "2026-12-29",
+        "source": "Yahoo Finance daily close"
+      },
+      {
+        "ticker": "0050.TW",
+        "price": 90.7,
+        "d1": -0.11,
+        "w1": 0.28,
+        "ytd": 38.22,
+        "as_of": "2026-12-31",
+        "source": "Yahoo Finance daily close"
+      },
+      {
         "ticker": "TLT",
-        "price": 79.22,
+        "price": 79.45,
         "d1": -0.28,
-        "w1": -0.82,
-        "ytd": -4.63,
-        "as_of": "2026-12-30",
+        "w1": -0.66,
+        "ytd": -4.36,
+        "as_of": "2026-12-29",
         "source": "Yahoo Finance daily close"
       },
       {
         "ticker": "GLD",
-        "price": 322.22,
-        "d1": -0.62,
-        "w1": -2.26,
-        "ytd": -19.1,
-        "as_of": "2026-12-30",
+        "price": 324.24,
+        "d1": -1.45,
+        "w1": -2.13,
+        "ytd": -18.59,
+        "as_of": "2026-12-29",
         "source": "Yahoo Finance daily close"
       }
     ],
@@ -5665,7 +5656,7 @@
       "data_status": "published_official",
       "unit": "億美元 (USD 100M)",
       "is_projected": false,
-      "retrieved_at": "2026-12-30T20:16:34.266290+00:00"
+      "retrieved_at": "2026-12-31T01:44:00.235409+00:00"
     }
   },
   "macro_calendar": [
@@ -6006,16 +5997,16 @@
       "sahm_badge_class": "bg-emerald-500/15 text-emerald-600 dark:text-emerald-400",
       "sahm_level": "safe",
       "unemployment_rate": 4.0,
-      "spread_10y2y": 0.22,
-      "spread_10y2y_date": "2026-12-29",
+      "spread_10y2y": 0.23,
+      "spread_10y2y_date": "2026-12-30",
       "spread_10y3m": 0.6,
-      "us_10y": 5.04,
+      "us_10y": 5.07,
       "us_2y": 4.85,
       "curve_status": "倒掛解除·走向陡峭化 (Steepening)",
       "curve_badge_class": "bg-emerald-500/15 text-emerald-600 dark:text-emerald-400",
       "curve_type": "steepening",
-      "curve_desc": "10Y-2Y 利差已修復至正值 (+0.22%)，10Y-3M 利差亦擴大至 +0.6%。殖利率曲線由倒掛進入陡峭化正常階段。",
-      "desc": "薩姆規則最新值為 -0.03%（門檻 0.50% 未觸發），官方失業率維持在 4.0%；美債 10Y-2Y 利差處於「倒掛解除·走向陡峭化 (Steepening)」階段 (+0.22%)。依歷史量化經驗，倒掛解除至陡峭化過程常伴隨景氣週期轉換，需持續追蹤 10Y-3M 與信用利差。"
+      "curve_desc": "10Y-2Y 利差已修復至正值 (+0.23%)，10Y-3M 利差亦擴大至 +0.6%。殖利率曲線由倒掛進入陡峭化正常階段。",
+      "desc": "薩姆規則最新值為 -0.03%（門檻 0.50% 未觸發），官方失業率維持在 4.0%；美債 10Y-2Y 利差處於「倒掛解除·走向陡峭化 (Steepening)」階段 (+0.23%)。依歷史量化經驗，倒掛解除至陡峭化過程常伴隨景氣週期轉換，需持續追蹤 10Y-3M 與信用利差。"
     },
     "history": [
       {
@@ -6636,16 +6627,16 @@
   },
   "tips_breakeven": {
     "latest": {
-      "real_yield": 2.87,
-      "nominal_yield": 5.04,
-      "breakeven_inflation": 2.18,
-      "as_of": "2026-12-29",
+      "real_yield": 2.89,
+      "nominal_yield": 5.07,
+      "breakeven_inflation": 2.16,
+      "as_of": "2026-12-30",
       "rating": "限制性緊縮 (估值重力)",
       "rating_key": "restrictive",
       "color": "#ef4444",
       "prev_1m_real": 2.78,
       "prev_1y_real": 1.93,
-      "desc": "美國 10 年期 TIPS 實質利率最新讀數為 2.87%，處於「限制性緊縮 (估值重力)」區間；10 年期名目公債殖利率為 5.04%，市場隱含 10 年期平衡通膨率 (Breakeven Inflation) 為 2.18%。費雪方程式拆解顯示名目利率主要受高達 2.87% 的實質融資成本驅動，通膨預期緊貼 Fed 2% 長期目標，無風險實質報酬高達 2% 以上，對高本益比成長股形成嚴重折現壓力，資金傾向配置優質債券。"
+      "desc": "美國 10 年期 TIPS 實質利率最新讀數為 2.89%，處於「限制性緊縮 (估值重力)」區間；10 年期名目公債殖利率為 5.07%，市場隱含 10 年期平衡通膨率 (Breakeven Inflation) 為 2.16%。費雪方程式拆解顯示名目利率主要受高達 2.89% 的實質融資成本驅動，通膨預期緊貼 Fed 2% 長期目標，無風險實質報酬高達 2% 以上，對高本益比成長股形成嚴重折現壓力，資金傾向配置優質債券。"
     },
     "history_24m": {
       "labels": [
@@ -6698,7 +6689,7 @@
         2.93,
         2.6,
         2.78,
-        2.87
+        2.89
       ],
       "nominal_yields": [
         4.58,
@@ -6724,7 +6715,7 @@
         5.29,
         4.94,
         4.93,
-        5.04
+        5.07
       ],
       "breakeven_rates": [
         2.42,
@@ -6750,12 +6741,11 @@
         2.36,
         2.34,
         2.15,
-        2.18
+        2.16
       ]
     },
     "history_30d": {
       "labels": [
-        "11/16",
         "11/17",
         "11/18",
         "11/19",
@@ -6784,10 +6774,10 @@
         "12/23",
         "12/24",
         "12/28",
-        "12/29"
+        "12/29",
+        "12/30"
       ],
       "real_yields": [
-        2.92,
         2.89,
         2.88,
         2.88,
@@ -6816,10 +6806,10 @@
         2.86,
         2.87,
         2.87,
-        2.87
+        2.89,
+        2.89
       ],
       "nominal_yields": [
-        5.12,
         5.1,
         5.07,
         5.04,
@@ -6848,10 +6838,10 @@
         5.03,
         5.04,
         5.04,
-        5.04
+        5.07,
+        5.07
       ],
       "breakeven_rates": [
-        2.2,
         2.21,
         2.19,
         2.16,
@@ -6880,7 +6870,8 @@
         2.17,
         2.17,
         2.17,
-        2.18
+        2.18,
+        2.16
       ]
     },
     "zones": [
@@ -7229,15 +7220,15 @@
         0.79,
         -0.06,
         -0.05,
-        -0.34,
+        -0.35,
         0.26,
-        -0.2
+        -0.21
       ],
       [
         0.82,
         1.0,
         0.95,
-        -0.02,
+        -0.01,
         -0.15,
         -0.51,
         0.17,
@@ -7247,16 +7238,16 @@
         0.79,
         0.95,
         1.0,
-        0.15,
+        0.16,
         -0.07,
         -0.56,
-        0.1,
+        0.09,
         -0.16
       ],
       [
         -0.06,
-        -0.02,
-        0.15,
+        -0.01,
+        0.16,
         1.0,
         0.27,
         -0.03,
@@ -7274,7 +7265,7 @@
         0.08
       ],
       [
-        -0.34,
+        -0.35,
         -0.51,
         -0.56,
         -0.03,
@@ -7286,7 +7277,7 @@
       [
         0.26,
         0.17,
-        0.1,
+        0.09,
         -0.36,
         -0.58,
         -0.19,
@@ -7294,7 +7285,7 @@
         -0.16
       ],
       [
-        -0.2,
+        -0.21,
         -0.16,
         -0.16,
         0.4,
@@ -7313,7 +7304,7 @@
         -0.01,
         0.32,
         0.57,
-        0.66
+        0.67
       ],
       [
         0.94,
@@ -7323,7 +7314,7 @@
         -0.14,
         0.14,
         0.63,
-        0.53
+        0.54
       ],
       [
         0.92,
@@ -7343,7 +7334,7 @@
         0.44,
         0.43,
         -0.08,
-        0.6
+        0.61
       ],
       [
         -0.01,
@@ -7352,8 +7343,8 @@
         0.44,
         1.0,
         0.73,
-        -0.59,
-        0.14
+        -0.6,
+        0.15
       ],
       [
         0.32,
@@ -7363,48 +7354,48 @@
         0.73,
         1.0,
         -0.11,
-        0.39
+        0.4
       ],
       [
         0.57,
         0.63,
         0.64,
         -0.08,
-        -0.59,
+        -0.6,
         -0.11,
         1.0,
-        0.32
+        0.31
       ],
       [
-        0.66,
-        0.53,
+        0.67,
+        0.54,
         0.49,
-        0.6,
-        0.14,
-        0.39,
-        0.32,
+        0.61,
+        0.15,
+        0.4,
+        0.31,
         1.0
       ]
     ],
     "matrix_returns_12m": [
       [
         1.0,
-        0.86,
+        0.85,
         0.81,
         -0.19,
         -0.55,
-        -0.75,
+        -0.76,
         0.51,
-        -0.3
+        -0.31
       ],
       [
-        0.86,
+        0.85,
         1.0,
         0.94,
         -0.09,
-        -0.67,
-        -0.72,
-        0.38,
+        -0.66,
+        -0.73,
+        0.37,
         -0.28
       ],
       [
@@ -7412,10 +7403,10 @@
         0.94,
         1.0,
         0.13,
-        -0.47,
+        -0.46,
         -0.74,
         0.25,
-        -0.26
+        -0.27
       ],
       [
         -0.19,
@@ -7423,44 +7414,44 @@
         0.13,
         1.0,
         0.11,
-        0.17,
+        0.18,
         -0.29,
         0.39
       ],
       [
         -0.55,
-        -0.67,
-        -0.47,
+        -0.66,
+        -0.46,
         0.11,
         1.0,
-        0.41,
-        -0.66,
+        0.42,
+        -0.67,
         -0.21
       ],
       [
-        -0.75,
-        -0.72,
+        -0.76,
+        -0.73,
         -0.74,
-        0.17,
-        0.41,
+        0.18,
+        0.42,
         1.0,
         -0.67,
         0.4
       ],
       [
         0.51,
-        0.38,
+        0.37,
         0.25,
         -0.29,
-        -0.66,
+        -0.67,
         -0.67,
         1.0,
         -0.02
       ],
       [
-        -0.3,
+        -0.31,
         -0.28,
-        -0.26,
+        -0.27,
         0.39,
         -0.21,
         0.4,
@@ -7475,7 +7466,7 @@
         0.93,
         0.62,
         0.26,
-        0.15,
+        0.14,
         -0.45,
         0.18
       ],
@@ -7484,69 +7475,69 @@
         1.0,
         0.96,
         0.66,
-        0.28,
+        0.3,
         0.19,
-        -0.5,
+        -0.51,
         0.09
       ],
       [
         0.93,
         0.96,
         1.0,
-        0.55,
-        0.16,
-        0.0,
+        0.56,
+        0.17,
+        0.01,
         -0.38,
         0.09
       ],
       [
         0.62,
         0.66,
-        0.55,
+        0.56,
         1.0,
         0.72,
         0.67,
         -0.8,
-        0.3
+        0.31
       ],
       [
         0.26,
-        0.28,
-        0.16,
+        0.3,
+        0.17,
         0.72,
         1.0,
         0.9,
         -0.9,
-        0.03
+        0.05
       ],
       [
-        0.15,
+        0.14,
         0.19,
-        0.0,
+        0.01,
         0.67,
         0.9,
         1.0,
         -0.9,
-        0.19
+        0.2
       ],
       [
         -0.45,
-        -0.5,
+        -0.51,
         -0.38,
         -0.8,
         -0.9,
         -0.9,
         1.0,
-        -0.11
+        -0.13
       ],
       [
         0.18,
         0.09,
         0.09,
-        0.3,
-        0.03,
-        0.19,
-        -0.11,
+        0.31,
+        0.05,
+        0.2,
+        -0.13,
         1.0
       ]
     ],
@@ -7575,7 +7566,7 @@
         47940.13,
         45211.83,
         41119.55,
-        38774.44
+        38784.9
       ],
       "sp500": [
         6040.53,
@@ -7601,7 +7592,7 @@
         7651.54,
         7580.07,
         7344.73,
-        7311.76
+        7331.44
       ],
       "nasdaq": [
         19627.44,
@@ -7627,7 +7618,7 @@
         26861.06,
         25437.0,
         24479.21,
-        24632.97
+        24729.82
       ],
       "us10y": [
         4.57,
@@ -7705,7 +7696,7 @@
         31.85,
         32.57,
         32.99,
-        33.05
+        33.08
       ],
       "gold": [
         2812.5,
@@ -7731,7 +7722,7 @@
         4186.7,
         3898.9,
         3665.8,
-        3532.4
+        3521.6
       ],
       "wti": [
         72.53,
@@ -7757,7 +7748,7 @@
         90.42,
         104.12,
         82.4,
-        76.35
+        77.74
       ]
     },
     "source": "Yahoo Finance (日線月結重採樣)",
