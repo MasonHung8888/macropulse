@@ -461,6 +461,26 @@
         "move_index": 24.8,
         "us10y_mom": 39.3
       },
+      "verified": true,
+      "hit": true,
+      "miss_reason": null,
+      "actual_spy_d1": -0.91,
+      "actual_hy_oas_chg_bps": 5.0
+    },
+    {
+      "date": "2026-12-31",
+      "stress_score": 48.7,
+      "regime": "挑客戶（信用分層、只針對弱借款人收費）",
+      "regime_key": "selective_credit",
+      "signal_scores": {
+        "ccc_yield": 100.0,
+        "hy_oas_mom": 22.2,
+        "ig_oas_mom": 20.0,
+        "sofr_iorb": 50.0,
+        "fed_reserves": 45.6,
+        "move_index": 46.0,
+        "us10y_mom": 41.5
+      },
       "verified": false,
       "hit": null,
       "miss_reason": null
