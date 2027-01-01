@@ -481,9 +481,11 @@
         "move_index": 46.0,
         "us10y_mom": 41.5
       },
-      "verified": false,
-      "hit": null,
-      "miss_reason": null
+      "verified": true,
+      "hit": true,
+      "miss_reason": null,
+      "actual_spy_d1": -0.9,
+      "actual_hy_oas_chg_bps": 5.0
     }
   ],
   "evolution_log": [
