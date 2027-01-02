@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T03:38:18Z",
+  "updated_at": "2027-01-02T11:31:12Z",
   "market_date": "20261231",
   "market_status": "觀察階段 (初步止跌徵兆浮現)",
   "model_score": {
@@ -53037,6 +53037,6 @@
   "_quality_metadata": {
     "engine_version": "2.0-verified",
     "fallback_used": false,
-    "timestamp": "2027-01-02 03:38:19"
+    "timestamp": "2027-01-02 11:31:12"
   }
 }
